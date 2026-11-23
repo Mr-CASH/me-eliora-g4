@@ -1,0 +1,28 @@
+chemin_ou_famille;livrable;statut;action_ou_reserve
+notebooks/01_exploration_analyse_corpus_G4.ipynb;Notebook exploration;Réalisé / validé par le porteur;Revoir uniquement si reproductibilité requise
+outputs/publications_g4_nettoyees_anonymisees.csv;Corpus nettoyé anonymisé;Disponible / validé;1 835 publications, base du graphe RDF
+outputs/mots_cles_publications_g4.csv;Relations publication-mot-clé;Disponible / validé;7 380 associations, 4 645 mots-clés distincts
+outputs/top_100_mots_cles_g4.csv;Top 100 mots-clés;Disponible / validé;Entrée pré-alignement et thésaurus
+outputs/statistiques_disciplines_g4.csv;Statistiques disciplines G4;Disponible / validé;Répartition par discipline du corpus G4
+outputs/bilan_qualite_g4.csv;Bilan qualité;Disponible / documenté;Indicateurs d'anomalies et complétude
+outputs/questions_competence_g4.csv;10 questions de compétence;Disponible / validé;Déclinées en requêtes SPARQL opérationnelles
+outputs/correspondance_disciplines_g4_validee.csv;Mapping disciplines G4 validé;Disponible / validé;10 disciplines G4 validées par le porteur avec codes FORD
+outputs/discipline_progres_to_oecd_ford.csv;Mapping complet 45 thématiques vers OECD FORD;Disponible / validé;45 thématiques documentées, relations SKOS et statuts
+outputs/comparaison_vocabulaires_g4.csv;Matrice comparative des vocabulaires externes;Disponible / validé;10 référentiels analysés (licences, formats, APIs)
+outputs/test_couverture_35_termes.csv;Test de couverture de 35 termes clés;Disponible / validé;Alignements vérifiés avec URIs et relations SKOS
+data/discipline_mapping/progres_thematiques_home_2026-11-09(1).csv;45 thématiques ProGRES brutes;Disponible;Source courante d'extraction du portail ProGRES
+docker-compose.yml;Fuseki + Skosmos + VocBench;Opérationnel et testé de bout en bout;Fuseki 6.2.0, Skosmos 3.5, VocBench 3 (distribution 15.2.0 fournie)
+docker/skosmos/config.ttl;Configuration Skosmos;Mis à jour et testé;Namespace durable https://data.ujkz.bf/eliora/thesaurus/
+ontology/eliora_g4.ttl;Ontologie applicative OWL ÉLIORA G4;Disponible / validé;Classes Publication, Author, Discipline, Topic, SpatialEntity, etc.
+thesaurus/thesaurus_g4.ttl;Thésaurus SKOS ÉLIORA G4;Disponible / validé;10 disciplines FORD + 100 topics avec hiérarchies et matches
+scripts/generate_rdf_graph.py;Script reproductible de génération RDF;Disponible / validé;Générateur Python du graphe complet
+graph/graphe_g4.ttl;Graphe RDF ÉLIORA G4;Disponible / validé;57 579 triplets RDF avec ontologie et thésaurus dans Fuseki
+scripts/load_fuseki.sh;Script de chargement automatisé Fuseki;Disponible / validé;Chargement automatisé idempotent du thésaurus, de l'ontologie et du graphe
+scripts/test_sparql_fuseki.py;Suite de tests SPARQL HTTP;Disponible / validé;Validation 10/10 des requêtes de compétence en direct sur Fuseki
+sparql/qc*.rq;10 requêtes SPARQL (QC1 à QC10);Disponible / validé;10 fichiers .rq exécutés avec 100% de succès sur le point d'accès Fuseki
+validation/shapes_g4.ttl;Formes de validation SHACL;Disponible / validé;Shapes Publication, Author anonymisé, Discipline, Topic
+validation/RAPPORT_QUALITE_FAIR.md;Rapport d'évaluation FAIR et qualité SKOS;Disponible / validé;Diagnostic FAIR (92%), absence de cycles SKOS
+publication/jsonld_5_publications.json;5 exemples JSON-LD Schema.org;Disponible / validé;ScholarlyArticle JSON-LD pour 5 disciplines du G4
+publication/article_scientifique_eliora_g4.md;Article scientifique complet;Disponible / validé;Article académique format LNCS/CEUR (6-8 pages)
+publication/slides_presentation_eliora_g4.md;Support de soutenance 15 min;Disponible / validé;Slides détaillés, minutage et script de démonstration en direct
+README.md;Documentation et guide utilisateur;Disponible / mis à jour;Guide d'installation, reproduction et d'interrogation pas à pas

@@ -1,0 +1,19 @@
+PREFIX eliora: <https://data.ujkz.bf/ontology/eliora#>
+PREFIX eldis: <https://data.ujkz.bf/eliora/thesaurus/discipline/>
+PREFIX eltop: <https://data.ujkz.bf/eliora/thesaurus/topic/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+# QC2 : Publications portant sur l'informatique, le génie logiciel ou l'intelligence artificielle
+SELECT DISTINCT ?publication ?progresId ?titre ?annee ?motCleLabel
+WHERE {
+    ?publication a eliora:Publication ;
+                 eliora:progresId ?progresId ;
+                 dcterms:title ?titre ;
+                 eliora:publicationYear ?annee ;
+                 eliora:hasKeyword ?keyword .
+    ?keyword skos:prefLabel ?motCleLabel .
+    FILTER (?keyword IN (eltop:deep_learning, eltop:machine_learning, eltop:artificial_intelligence,
+                         eltop:computer_science, eltop:cybersecurity, eltop:security, eltop:iot, eltop:iaas))
+}
+ORDER BY DESC(?annee)

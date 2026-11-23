@@ -1,0 +1,216 @@
+@prefix : <https://data.ujkz.bf/ontology/eliora#> .
+@prefix eliora: <https://data.ujkz.bf/ontology/eliora#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix schema: <https://schema.org/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<https://data.ujkz.bf/ontology/eliora> a owl:Ontology ;
+    dc:title "ÉLIORA-G4 : Ontologie applicative des publications scientifiques du Groupe 4 (Sciences exactes et ingénierie)"@fr ,
+             "ELIORA-G4: Application ontology for Group 4 scientific publications (Exact sciences and engineering)"@en ;
+    dc:description "Ontologie applicative développée dans le cadre du projet ÉLIORA pour l'Université Joseph Ki-Zerbo (Ouagadougou, Burkina Faso). Elle modélise les métadonnées bibliographiques, les disciplines académiques, les auteurs anonymisés et les concepts thématiques du dépôt institutionnel ProGRES pour les sciences exactes et l'ingénierie (G4)."@fr ,
+                   "Application ontology developed within the ELIORA project for Joseph Ki-Zerbo University (Ouagadougou, Burkina Faso). It models bibliographic metadata, academic disciplines, anonymized authors and thematic concepts from the ProGRES institutional repository for exact sciences and engineering (G4)."@en ;
+    dc:creator "Porteur du projet ÉLIORA G4 (Université Joseph Ki-Zerbo)" ;
+    dc:publisher "Université Joseph Ki-Zerbo — Master 2 ILSII" ;
+    dcterms:created "2026-11-11"^^xsd:date ;
+    dcterms:modified "2026-11-11"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:conformsTo <http://www.w3.org/2004/02/skos/core> ,
+                       <http://purl.org/ontology/bibo/> ;
+    rdfs:seeAlso <https://progres.ujkz.gov.bf/> .
+
+#################################################################
+#    Classes
+#################################################################
+
+eliora:Publication a owl:Class ;
+    rdfs:label "Publication scientifique"@fr ,
+               "Scientific Publication"@en ;
+    rdfs:comment "Article ou document scientifique publié et répertorié dans le dépôt institutionnel ProGRES de l'Université Joseph Ki-Zerbo."@fr ,
+                 "Scientific paper or document published and indexed in the ProGRES institutional repository of Joseph Ki-Zerbo University."@en ;
+    rdfs:subClassOf bibo:AcademicArticle ,
+                    fabio:ResearchPaper ,
+                    schema:ScholarlyArticle .
+
+eliora:Author a owl:Class ;
+    rdfs:label "Auteur (identifiant pseudonymisé)"@fr ,
+               "Author (pseudonymized identifier)"@en ;
+    rdfs:comment "Auteur ou co-auteur scientifique représenté exclusivement par son identifiant numérique interne anonymisé conformément aux règles RGPD et d'éthique de recherche."@fr ,
+                 "Scientific author or co-author represented exclusively by their internal pseudonymized numeric identifier in accordance with privacy rules."@en ;
+    rdfs:subClassOf foaf:Person ,
+                    prov:Agent .
+
+eliora:Institution a owl:Class ;
+    rdfs:label "Institution académique ou universitaire"@fr ,
+               "Academic or University Institution"@en ;
+    rdfs:comment "Établissement d'enseignement supérieur et de recherche (ex. Université Joseph Ki-Zerbo)."@fr ,
+                 "Higher education and research institution (e.g. Joseph Ki-Zerbo University)."@en ;
+    rdfs:subClassOf foaf:Organization ,
+                    org:FormalOrganization .
+
+eliora:Laboratory a owl:Class ;
+    rdfs:label "Laboratoire ou unité de recherche"@fr ,
+               "Laboratory or Research Unit"@en ;
+    rdfs:comment "Laboratoire, centre ou équipe de recherche affilié à une institution académique."@fr ,
+                 "Laboratory, research center or team affiliated with an academic institution."@en ;
+    rdfs:subClassOf org:OrganizationalUnit ,
+                    foaf:Group .
+
+eliora:Discipline a owl:Class ;
+    rdfs:label "Discipline académique ProGRES"@fr ,
+               "ProGRES Academic Discipline"@en ;
+    rdfs:comment "Champ disciplinaire institutionnel attribué à une publication dans ProGRES, aligné sur la classification internationale OECD FORD."@fr ,
+                 "Institutional disciplinary field assigned to a publication in ProGRES, mapped to the international OECD FORD classification."@en ;
+    rdfs:subClassOf skos:Concept .
+
+eliora:Topic a owl:Class ;
+    rdfs:label "Concept thématique / Mot-clé"@fr ,
+               "Thematic Concept / Keyword"@en ;
+    rdfs:comment "Concept thématique ou mot-clé décrivant le contenu scientifique d'une publication, aligné sur des ontologies de domaine (MSC2020, ACM CCS, PhySH, ChEBI, etc.)."@fr ,
+                 "Thematic concept or keyword describing the scientific content of a publication, mapped to domain vocabularies."@en ;
+    rdfs:subClassOf skos:Concept .
+
+eliora:SpatialEntity a owl:Class ;
+    rdfs:label "Entité spatiale / Lieu"@fr ,
+               "Spatial Entity / Place"@en ;
+    rdfs:comment "Zone géographique, pays, région ou localité d'étude mentionnée dans les publications (ex. Burkina Faso, Afrique de l'Ouest)."@fr ,
+                 "Geographic area, country, region or locality of study mentioned in publications (e.g. Burkina Faso, West Africa)."@en ;
+    rdfs:subClassOf dcterms:Location ,
+                    schema:Place .
+
+eliora:PhysicalQuantity a owl:Class ;
+    rdfs:label "Grandeur ou propriété physique"@fr ,
+               "Physical Quantity or Property"@en ;
+    rdfs:comment "Grandeur physique mesurable ou modélisée dans les travaux de physique et d'ingénierie (ex. température, énergie, rendement)."@fr ,
+                 "Measurable physical quantity or modeled property in physics and engineering papers."@en ;
+    rdfs:subClassOf qudt:QuantityKind .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+eliora:hasDiscipline a owl:ObjectProperty ;
+    rdfs:label "a pour discipline"@fr ,
+               "has discipline"@en ;
+    rdfs:comment "Relie une publication scientifique à sa discipline académique principale dans ProGRES."@fr ;
+    rdfs:domain eliora:Publication ;
+    rdfs:range eliora:Discipline ;
+    rdfs:subPropertyOf dcterms:subject .
+
+eliora:hasKeyword a owl:ObjectProperty ;
+    rdfs:label "a pour mot-clé / concept"@fr ,
+               "has keyword / concept"@en ;
+    rdfs:comment "Relie une publication à un concept thématique ou mot-clé décrivant son sujet."@fr ;
+    rdfs:domain eliora:Publication ;
+    rdfs:range eliora:Topic ;
+    rdfs:subPropertyOf dcterms:subject .
+
+eliora:hasAuthor a owl:ObjectProperty ;
+    rdfs:label "a pour auteur"@fr ,
+               "has author"@en ;
+    rdfs:comment "Relie une publication à un auteur pseudonymisé."@fr ;
+    rdfs:domain eliora:Publication ;
+    rdfs:range eliora:Author ;
+    rdfs:subPropertyOf dcterms:creator .
+
+eliora:affiliatedWith a owl:ObjectProperty ;
+    rdfs:label "est affilié à"@fr ,
+               "is affiliated with"@en ;
+    rdfs:comment "Relie un auteur ou chercheur à son laboratoire ou institution de rattachement."@fr ;
+    rdfs:domain eliora:Author ;
+    rdfs:range org:Organization ;
+    rdfs:subPropertyOf org:memberOf .
+
+eliora:hasSpatialCoverage a owl:ObjectProperty ;
+    rdfs:label "a pour couverture spatiale"@fr ,
+               "has spatial coverage"@en ;
+    rdfs:comment "Relie une publication au lieu ou à la région géographique couverte par l'étude."@fr ;
+    rdfs:domain eliora:Publication ;
+    rdfs:range eliora:SpatialEntity ;
+    rdfs:subPropertyOf dcterms:spatial .
+
+eliora:mappedToFord a owl:ObjectProperty ;
+    rdfs:label "aligné sur OECD FORD"@fr ,
+               "mapped to OECD FORD"@en ;
+    rdfs:comment "Relie une discipline locale ProGRES à un concept ou groupe de la classification OECD FORD."@fr ;
+    rdfs:domain eliora:Discipline ;
+    rdfs:range skos:Concept ;
+    rdfs:subPropertyOf skos:mappingRelation .
+
+#################################################################
+#    Datatype Properties
+#################################################################
+
+eliora:progresId a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "identifiant ProGRES"@fr ,
+               "ProGRES identifier"@en ;
+    rdfs:comment "Identifiant numérique unique de la publication dans le système ProGRES."@fr ;
+    rdfs:domain eliora:Publication ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf dcterms:identifier .
+
+eliora:anonymizedId a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "identifiant anonymisé d'auteur"@fr ,
+               "anonymized author identifier"@en ;
+    rdfs:comment "Numéro anonymisé attribué à un chercheur, sans données à caractère personnel."@fr ;
+    rdfs:domain eliora:Author ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf dcterms:identifier .
+
+eliora:publicationYear a owl:DatatypeProperty ;
+    rdfs:label "année de publication"@fr ,
+               "publication year"@en ;
+    rdfs:comment "Année civile de parution de la publication."@fr ;
+    rdfs:domain eliora:Publication ;
+    rdfs:range xsd:gYear ;
+    rdfs:subPropertyOf dcterms:date .
+
+eliora:articleDoi a owl:DatatypeProperty ;
+    rdfs:label "Digital Object Identifier (DOI)"@fr ,
+               "Digital Object Identifier (DOI)"@en ;
+    rdfs:comment "Identifiant pérenne DOI de la publication lorsqu'il est disponible."@fr ;
+    rdfs:domain eliora:Publication ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bibo:doi .
+
+eliora:articleUrl a owl:DatatypeProperty ;
+    rdfs:label "URL de l'article"@fr ,
+               "Article URL"@en ;
+    rdfs:comment "Lien hypertexte vers le texte intégral ou la page éditeur de l'article."@fr ;
+    rdfs:domain eliora:Publication ;
+    rdfs:range xsd:anyURI ;
+    rdfs:subPropertyOf bibo:uri .
+
+eliora:progresRecordUrl a owl:DatatypeProperty ;
+    rdfs:label "URL de la fiche ProGRES"@fr ,
+               "ProGRES record URL"@en ;
+    rdfs:comment "URL de la notice détaillée sur le portail ProGRES."@fr ;
+    rdfs:domain eliora:Publication ;
+    rdfs:range xsd:anyURI .
+
+eliora:journalReference a owl:DatatypeProperty ;
+    rdfs:label "référence de la revue / volume / pages"@fr ,
+               "journal reference / volume / pages"@en ;
+    rdfs:comment "Titre de la revue scientifique, numéro de volume et pagination."@fr ;
+    rdfs:domain eliora:Publication ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bibo:issue .
+
+eliora:frequency a owl:DatatypeProperty ;
+    rdfs:label "fréquence d'occurrence"@fr ,
+               "occurrence frequency"@en ;
+    rdfs:comment "Nombre d'occurrences d'un mot-clé ou concept dans le corpus G4."@fr ;
+    rdfs:domain skos:Concept ;
+    rdfs:range xsd:integer .
+

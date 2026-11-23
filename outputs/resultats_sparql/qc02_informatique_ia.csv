@@ -1,0 +1,298 @@
+id_progres,titre,annee,discipline_progres,mots_cles_ia_reconnus
+15111,Towards Innovative Intelligent Cyber Defense Approach Based on Deceptive Security and Deep Learning Techniques,2026,Informatique et sciences de l'information,cybersecurity; deep learning
+15383,LongTest: Test Prioritization for Long Text Files,2026,Informatique et sciences de l'information,
+15381,Evaluating LLM-Based Test Refactoring with a Behavior-Preserving Composite Metric,2026,Informatique et sciences de l'information,
+14944,Toward an Operational Intrusion Detection and Prevention System for SDN-IoT: A Cascaded Deep Learning Approach with Automatic Mitigation,2026,Informatique et sciences de l'information,cybersecurity; deep learning
+15382,Replacing Training with Reasoning: Reinterpreting Classic ML Pipelines with LLMs,2026,Informatique et sciences de l'information,
+14877,IoT Systems Security Enhanced Based on Federated Learning and Blockchain Technology,2026,Informatique et sciences de l'information,cybersecurity; iot
+15384,On the Diffusion of Test Smells in LLM-Generated Unit Tests,2026,Informatique et sciences de l'information,
+14853,Enhanced Private key Synchronization Mechanism Security in Passkeys System Based on Elliptic Curve Diffie-Hellman and Zero-Knowledge Proofs,2026,Informatique et sciences de l'information,security
+14832,Formalizing PI Planning in Scaled Agile with Model-Driven Engineering: A Metamodel and Framework for Strategic Alignment,2026,Informatique et sciences de l'information,
+14725,Public key Integrity Verification and Restoration Approach in Passkeys Based on Blockchain and Security Analysis Under Dolev-Yao Model Using ProVerif,2026,Informatique et sciences de l'information,
+14724,MITRE-CAPE-2026: A Novel Dataset for Cyber Attackers Profiling Enhancement,2026,Informatique et sciences de l'information,cybersecurity
+14723,GeoTwins: Uncovering Hidden Geographic Disparities in Android Apps,2026,Informatique et sciences de l'information,
+14599,LPWAN Localization via RSSI/SNR Fingerprinting and Lightweight Machine Learning,2026,Informatique et sciences de l'information,machine learning; iot
+14590,Innovative and Secure Private Key Synchronization Mechanism Between Devices Using Peer-to-Peer Approach in Passkeys System,2026,Informatique et sciences de l'information,security
+15258,TaskFlow: LLMs for Android Taint Specification,2026,Informatique et sciences de l'information,machine learning; iot
+13682,Ville intelligente et parking intelligent : enjeux et perspectives,2026,Informatique et sciences de l'information,
+13854,Assessing the clinical reasoning of large language models on complex rheumatology cases: A multidimensional evaluation of four artificial intelligence,2026,Informatique et sciences de l'information,artificial intelligence
+12536,Contributing to Speech-to-Speech Translation for African Low-Resource Languages : Study of French-Mooré Pair,2026,Informatique et sciences de l'information,
+12537,Neural Machine Translation for French–Mooré: Adapting Large Language Models to Low-Resource Languages,2026,Informatique et sciences de l'information,
+12241,"A Novel Reference Model for Intelligent and Comfortable Longitudinal Vehicle Control: Theory, Optimization, and Validation",2026,Informatique et sciences de l'information,
+14215,Multi-label Classification of Plant Diseases Using the Binary Relevance Approach: An Application for Tomato,2026,Informatique et sciences de l'information,
+12338,Emergency Severity Index Protocol with Machine Learning,2026,Informatique et sciences de l'information,machine learning
+12335,Vehicle Routing Optimization for Medical Product Distribution in Regional Capitals of Burkina Faso: A Linear Programming Approach with Gurobi,2026,Informatique et sciences de l'information,
+12337,5G-NR PRACH Detection Using an AutoEncoder Under Interference,2026,Informatique et sciences de l'information,machine learning; deep learning
+12339,A Comparative Study of CDL/TDL Channel Models in 5G-mmWave Networks,2026,Informatique et sciences de l'information,
+12144,"Comparative study of the performance of ChatGPT-4, Claude, Gemini, Mistral, and perplexity on multiple-choice questions in cardiology",2026,Informatique et sciences de l'information,artificial intelligence
+14502,SpreadSentinel: A Forward-Chaining Approach to Early and Adaptive DDoS Mitigation,2026,Informatique et sciences de l'information,deep learning
+13179,Recommendation Generation Justified for Information Access Assistance Service (IAAS): Study of Architectural Approaches and Post-Hoc Algorithm,2026,Informatique et sciences de l'information,iaas
+11804,Recommendation of Documentary Units in a Progressively Intelligent City,2026,Informatique et sciences de l'information,iaas
+11754,Ouagadougou SUMO traffic scenarios for urban mobility.,2026,Informatique et sciences de l'information,
+13521,"Numerical Assessment of Hydrodynamic Trends on Dam Stability, and Groundwater Prediction in the Bagré Dam, Burkina Faso: Implications for Climate Change",2026,Informatique et sciences de l'information,
+12253,When Fine-Tuning LLMs Meets Data Privacy: An Empirical Study of Federated Learning in LLM-Based Program Repair,2026,Informatique et sciences de l'information,
+11807,A Robust Crop Recommendation System Leveraging Soil and Climate Parameters,2026,Informatique et sciences de l'information,
+11662,A Survey on Deep Learning Techniques for Malaria Detection: Datasets Architectures and Future Perspectives,2026,Informatique et sciences de l'information,
+13177,Which approach of evolution for a service of document units recommendation?,2026,Informatique et sciences de l'information,iaas
+12255,<scp>MORepair</scp> : Teaching LLMs to Repair Code via Multi-Objective Fine-Tuning,2026,Informatique et sciences de l'information,
+12609,PriCod: Prioritizing Test Inputs for Compressed Deep Neural Networks,2026,Informatique et sciences de l'information,
+12313,Towards an Ontology and Knowledge Graph-Based Recommendation Approach Enhanced with Large Language Models for Civil Service Recruitment in Burkina Faso,2026,Informatique et sciences de l'information,
+11655,"Towards An Ecore-Based, Uncertainty-Aware Metamodel for Auditable Geopolitical Decision Support",2026,Informatique et sciences de l'information,security
+12038,"Mapping the COVID-19 pandemic in Burkina Faso: spatial patterns, socioeconomic factors, and public health implications",2026,Informatique et sciences de l'information,
+15369,Quantifying Memorization Advantage in Code LLMs,2026,Informatique et sciences de l'information,
+15380,Correctness isn’t Efficiency: Runtime Memory Divergence in LLM-Generated Code,2026,Informatique et sciences de l'information,
+12258,Resolving Conditional Implicit Calls to Improve Static and Dynamic Analysis in Android Apps,2026,Informatique et sciences de l'information,
+11635,Optimizing the 4G--5G Migration: A Simulation-Driven Roadmap for Emerging Markets,2025,Informatique et sciences de l'information,
+12249,Privacy-Preserving Android Malware Detection Using Deep Federated Learning,2025,Informatique et sciences de l'information,
+12240,AI4DVault: A Registry Architecture for Securing the AI4D Supply Chain,2025,Informatique et sciences de l'information,
+12257,"CallNavi, A challenge and empirical study on LLM function calling and routing",2025,Informatique et sciences de l'information,
+11617,Private Key Fragments Secure Recovery Approach in Passkeys System Based on Blockchain Technology and Error-Correcting Codes,2025,Informatique et sciences de l'information,security
+11618,BF-WeakWeb-2025: A Novel Dataset and LLM Benchmark for Web Vulnerability Detection in Burkina Faso,2025,Informatique et sciences de l'information,
+11750,Big data analytics in healthcare: machine learning-based cardiac disease prediction in West Africa,2025,Informatique et sciences de l'information,
+11601,Optimization and comparison of Deep Learning architectures for multi class classification of DDoS attacks in enterprise networks,2025,Informatique et sciences de l'information,deep learning
+12035,"African digital health strategic plans analysis: key weaknesses in contextualization, intervention focus, and technological foresight",2025,Informatique et sciences de l'information,
+11666,A Metamodel for Simplifying Infrastructure Deployment Using Vagrant,2025,Informatique et sciences de l'information,
+11581,Deep learning models for binary ddos attack detection in enterprise environments,2025,Informatique et sciences de l'information,cybersecurity; deep learning
+11564,A Hybrid Optimization Framework for Emergency Resource Allocation in Low-Resource Settings: Application to Burkina Faso,2025,Informatique et sciences de l'information,
+11866,Network Optimization for Data Flow Control in a Security-Challenged Country: The Case of Burkina Faso,2025,Informatique et sciences de l'information,
+11751,Deep Learning Approach for Optimized DDoS Detection in SDN,2025,Informatique et sciences de l'information,deep learning
+11749,Literature review on classification model for human skin disease,2025,Informatique et sciences de l'information,deep learning; artificial intelligence
+12248,Improving Web User Tracking Systems Through Browser Fingerprinting,2025,Informatique et sciences de l'information,
+12246,Optimizing Real-Time Video Analytics for Resource-Constrained Environments,2025,Informatique et sciences de l'information,computer science
+12247,Text Mining for Thematic Keyword Extraction: Enriching a French Lexicon on Food Security,2025,Informatique et sciences de l'information,
+11883,Text-to-OWL: Automated Ontology Construction for Tuberculosis Treatment Recommendation Using Generative AI,2025,Informatique et sciences de l'information,
+11884,Detection of Malicious Android Applications Based on Verification of Indicators of Compromise and Machine Learning Techniques,2025,Informatique et sciences de l'information,
+9057,A Structured Metamodel for Architecture Debt Management,2025,Informatique et sciences de l'information,
+9056,5G-NR PUSCH Receiver Optimization in Context of Intra/Inter Cell Interference,2025,Informatique et sciences de l'information,
+13679,Intelligence Artificielle et Apprentissage universitaire,2025,Informatique et sciences de l'information,
+12266,DamFlow: Preventing a Flood of Irrelevant Data Flows in Android Apps,2025,Informatique et sciences de l'information,
+11753,"Performance Analysis of Floodlight, ONOS, OpenDaylight and Ryu Controllers in Software-Defined Network",2025,Informatique et sciences de l'information,
+11568,Enhancing the security of the MQTT protocol in the Internet of Things using the Syracuse conjecture,2025,Informatique et sciences de l'information,security
+14216,Towards a Semantic Architecture for Data Lakes,2025,Informatique et sciences de l'information,
+11499,Data Search in Smart GIS Database Using Map Reduce Pattern and Bayesian Probability,2025,Informatique et sciences de l'information,
+12256,You Got Phished! Analyzing How to Provide Useful Feedback in Anti-Phishing Training with LLM Teacher Models,2025,Informatique et sciences de l'information,cybersecurity
+11445,Large Language Models Adaptation for Web Applications Attacks Detection,2025,Informatique et sciences de l'information,
+11752,Optimizing DDoS attack detection in SDN using machine learning,2025,Informatique et sciences de l'information,machine learning
+12264,Exploring the Role of Artificial Intelligence in Enhancing Security Operations: A Systematic Review,2025,Informatique et sciences de l'information,
+12262,Software Engineering for OpenHarmony: A Research Roadmap,2025,Informatique et sciences de l'information,
+11426,Health centers network analysis with Gephi and ForceAtlas2 approach: Case of Burkina Faso,2025,Informatique et sciences de l'information,
+12251,Do you have 5 min? Improving Call Graph Analysis with Runtime Information,2025,Informatique et sciences de l'information,
+11443,Artificial intelligence for IoT threat detection: Case of DDoS attacks,2025,Informatique et sciences de l'information,machine learning; deep learning; iot
+11346,DDoS Attacks Simulation on a Storage Cloud: Impacts and Appropriate Security Mechanisms,2025,Informatique et sciences de l'information,
+12539,ChatGPT Does Not Understand Moore,2025,Informatique et sciences de l'information,computer science
+12254,You Don’t Have to Say Where to Edit! jLED—Joint Learning to Localize and Edit Source Code,2025,Informatique et sciences de l'information,
+11155,Advancements in Deep Learning for Malaria Detection: A Comprehensive Overview,2025,Informatique et sciences de l'information,deep learning
+12265,AudioTest: Prioritizing Audio Test Cases,2025,Informatique et sciences de l'information,
+12260,The Struggles of LLMs in Cross-Lingual Code Clone Detection,2025,Informatique et sciences de l'information,
+11088,Assessing Robustness and Resistance to Attacks of an Authentication System Based on OpenID Connect Protocol and Ethereum Blockchain,2025,Informatique et sciences de l'information,
+12607,"Vulnerabilities in infrastructure as code: what, how many, and who?",2025,Informatique et sciences de l'information,
+12610,How Are We Detecting Inconsistent Method Names? An Empirical Study from Code Review Perspective,2025,Informatique et sciences de l'information,
+12535,Détection de communautés dans les graphes de connaissance d'activités,2025,Informatique et sciences de l'information,
+12259,Just-in-Time Detection of Silent Security Patches,2025,Informatique et sciences de l'information,
+12267,LLM for Mobile: An Initial Roadmap,2025,Informatique et sciences de l'information,
+12782,"Performance of the Large Language Models in African rheumatology: a diagnostic test accuracy study of ChatGPT-4, Gemini, Copilot, and Claude artificial intelligence.",2025,Informatique et sciences de l'information,artificial intelligence
+11569,A large-scale LPWAN Architecture for Multimedia Data Collection in High-security Challenge Areas,2025,Informatique et sciences de l'information,
+12261,Temporal-Incremental Learning for Android Malware Detection,2025,Informatique et sciences de l'information,
+12608,Drop-in efficient self-attention approximation method,2025,Informatique et sciences de l'information,
+12538,A Low-Resource Language Translation: French to Mooré,2025,Informatique et sciences de l'information,computer science
+9967,Towards a Single-Sign-On Authentication Architecture Based on OpenID Connect Protocol and Blockchain Technology,2025,Informatique et sciences de l'information,security
+9370,5G NR Uplink Performance Optimization: A Comprehensive Study on PRACH and PUSCH Interference Management,2025,Informatique et sciences de l'information,
+9603,5G NR Uplink Performance Optimization A Comprehensive Study on PRACH and PUSCH Interference Management,2025,Informatique et sciences de l'information,
+10397,Revisiting the Non-Determinism of Code Generation by the GPT-3.5 Large Language Model,2025,Informatique et sciences de l'information,
+9965,IoT Devices Security Improvement Based on Collaborative Intrusion Detection System and Blockchain Technology,2025,Informatique et sciences de l'information,
+12252,Enriching automatic test case generation by extracting relevant test inputs from bug reports,2025,Informatique et sciences de l'information,artificial intelligence; computer science
+9401,Création d’une carte de connaissances à partir d’un graphe de connaissance d’activités 2025,2025,Informatique et sciences de l'information,
+9400,Détection de communautés dans les graphes de connaissance d’activités 2025,2025,Informatique et sciences de l'information,
+10409,Beyond Syntax: Testing LLM Semantic Understanding of Code,2025,Informatique et sciences de l'information,
+9520,Data Search in Smart GIS Database using Map Reduce Pattern and Bayesian Probability,2025,Informatique et sciences de l'information,
+10608,Cross-Analysis of Social Media Opinions in a High-Security Challenge Context,2025,Informatique et sciences de l'information,
+10609,Towards a Framework for the Preparation of High Quality Data for Use by Machine Learning Algorithms,2025,Informatique et sciences de l'information,
+9059,"Impact of Interference and Mobility on MAC Layer Performance in VANETs, FANETs",2025,Informatique et sciences de l'information,
+9062,"Medium Access Control QoS Analysis in VANET, FANET Software Defined Radio Platform",2025,Informatique et sciences de l'information,
+9061,"Medium Access Control Rate Optimization in VANET, FANET Software Defined Radio Platform",2025,Informatique et sciences de l'information,
+9060,"Channel Prediction for MAC Optimization in VANET, FANET Software Defined Radio Platform",2025,Informatique et sciences de l'information,
+10014,Performance analysis of SDN controllers in various network topologies,2025,Informatique et sciences de l'information,
+11024,Activity knowledge graph (AKG),2025,Informatique et sciences de l'information,
+10432,Design and Implementation of a Microtransaction System Using the Lightning Network for Financial Inclusion in Developing Countries,2025,Informatique et sciences de l'information,
+9058,Addressing Challenges in Data Quality and Model Generalization for Malaria Detection,2024,Informatique et sciences de l'information,
+9977,Towards a Chatbot for Medical Diagnosis Based on Patient Symptoms,2024,Informatique et sciences de l'information,machine learning
+9976,Categorizing Approaches to Justify Recommendations,2024,Informatique et sciences de l'information,
+9250,Transcription-Based on Pitches an Ontology for the System Knowledge Representation,2024,Informatique et sciences de l'information,
+10412,ChatGPT Does Not Understand Moore: On the Challenges of Integrating African Languages in Large Language Models,2024,Informatique et sciences de l'information,
+8977,Accessibilité aux technologies de l'information et de la communication des étudiants en licence de l'UFR Sciences de la Santé (SDS) de l'Université Joseph KI-ZERBO de Ouagadougou,2024,Informatique et sciences de l'information,
+9452,Ameliorating Energy Efficiency in Wireless Sensor Networks: Integrating the Syracuse Algorithm with K-MEAN for Enhanced Base Station Mobile Management,2024,Informatique et sciences de l'information,
+9220,AI-BASED APPROACH FOR EARLY DIAGNOSIS SUPPORT IN HEMORRHAGIC STROKE,2024,Informatique et sciences de l'information,machine learning
+9456,Integrating the Syracuse Algorithm with K-MEAN: A Comprehensive Approach to Energy Optimization in Wireless Sensor Networks,2024,Informatique et sciences de l'information,
+9987,The Personalization of Justified Recommendations Using the Users Profile Interest and Reviews,2024,Informatique et sciences de l'information,
+10204,Optimizing Real-time Video Analytics for Resource-Constrained Environments,2024,Informatique et sciences de l'information,
+8855,Enhancing 5G-NR mm Wave: Phase Noise Models Evaluation with MMSE for CPE Compensation,2024,Informatique et sciences de l'information,
+8860,Enhancing Connectivity and Energy Efficiency in Mobile Wireless Sensor Networks with SHEM,2024,Informatique et sciences de l'information,
+8823,5G NR PRACH Detection with Convolutional Neural Networks (CNN): Overcoming Cell Interference Challenges,2024,Informatique et sciences de l'information,
+10649,5G NR PRACH Detection with Convolutional Neural Networks (CNN): Overcoming Cell Interferences Challenges,2024,Informatique et sciences de l'information,
+8778,Deep Learning and Web Applications Vulnerabilities Detection: An Approach Based on Large Language Models,2024,Informatique et sciences de l'information,deep learning
+8824,Deep Learning and Web Applications Vulnerabilities Detection: An Approach Based on Large Language Models,2024,Informatique et sciences de l'information,deep learning
+8586,A comparison of AI methods for Groundwater Level Prediction in Burkina Faso,2024,Informatique et sciences de l'information,
+8317,Detecting Illicit Data Leaks on Android Smartphones Using an Artificial Intelligence Models,2024,Informatique et sciences de l'information,
+6669,A Metamodel for Enhancing Program Increment (PI) Planning: Towards a Framework for Modeling and Impact Analysis,2024,Informatique et sciences de l'information,
+8659,5G-NR PRACH Detection Performance Optimization in Context of Intra/Inter-Cell Interference,2024,Informatique et sciences de l'information,
+8002,Convolutional Neural Networks Deep Learning Based for Malaria Detection and Diagnosis,2024,Informatique et sciences de l'information,deep learning
+7812,5G-NR PRACH Detection Performance Optimization in Context of Intra/Inter-Cell Interference,2024,Informatique et sciences de l'information,
+8583,Is it better to bring digital health tools together? Where Burkina Faso is going with a minimal digital ecosystem (MDE),2024,Informatique et sciences de l'information,
+8587,"FRAGILE BASE-CLASS PROBLEM, PROBLEM?",2024,Informatique et sciences de l'information,
+8666,ICT emerging technologies context and possibilities of applications in GIST,2024,Informatique et sciences de l'information,
+13496,Quantifying Ruin Metrics in a Diffusion-Driven Erlang (2) Risk Model with Dependency Modeled using the Spearman Copula.,2024,Informatique et sciences de l'information,
+8662,Using QoE Metric as a Decision Criterion in Multimedia Heterogeneous Network Optimization: Challenges and Research Perspectives,2024,Informatique et sciences de l'information,
+4401,Convolutional Neural Networks Deep Learning Based for Malaria Detection and Diagnosis,2024,Informatique et sciences de l'information,deep learning
+7206,Towards a More Generic and Elastic Metadata Management Model in a Data Lake Environment,2024,Informatique et sciences de l'information,
+7888,Characterization of Malicious URLs Using Machine Learning and Feature Engineering,2024,Informatique et sciences de l'information,
+10206,Fakipedia: Building and exploiting an AI model for detecting online fake news in Burkina Faso,2024,Informatique et sciences de l'information,machine learning; artificial intelligence
+8478,Voice Interaction in Moore Language Study on Isolated Word Recognition in Audio Samples,2024,Informatique et sciences de l'information,
+8480,"Neural Machine Translation for Mooré, a Low-Resource Language",2024,Informatique et sciences de l'information,
+13497,Analyzing Bankruptcy Probability under Partial Shareholder Payments and Dependent Claims via Spearman Copula,2024,Informatique et sciences de l'information,
+11881,Special Issue of PPAP 2013: Preface,2013,Informatique et sciences de l'information,computer science
+11879,AI-driven Generation of News Summaries Leveraging GPT and Pegasus Summarizer for Efficient Information Extraction,2024,Informatique et sciences de l'information,artificial intelligence; computer science
+12048,Cross-lingual Code Clone Detection: When LLMs Fail Short Against Embedding-based Classifier,2024,Informatique et sciences de l'information,
+11880,A Comparison of AI Methods for Groundwater Level Prediction in Burkina Faso,2024,Informatique et sciences de l'information,
+6199,Automédication à l’ère du numérique: enquête auprès de la population de la ville de Ouagadougou (Burkina Faso),2023,Informatique et sciences de l'information,
+8664,Study and design of a multi-user detection based radio platform in vehicular ad hoc networks,2023,Informatique et sciences de l'information,
+8665,Speed and Interference Effect Analysis in Multiuser Detection Based Radio Platform for Vehicular Ad Hoc Network,2023,Informatique et sciences de l'information,
+7360,Measures To Enhance The Characterization Of Internet Exchange Points,2023,Informatique et sciences de l'information,
+8318,Evaluating Acoustic Parameters for DeepFake Audio Identification,2023,Informatique et sciences de l'information,security; deep learning
+7811,Enhancing Power Efficiency in NB-IoT Networks: PAPR Reduction in SC-FDMA,2023,Informatique et sciences de l'information,
+7770,Emergency Severity Index (ESI) a more suitable system for emergencies in Burkina Faso,2023,Informatique et sciences de l'information,
+10413,Leveraging Conversational AI for Accelerating User-Driven Software Testing,2023,Informatique et sciences de l'information,
+8661,Enhancing Power Efficiency in NB-IoT Networks: PAPR Reduction in SC-FDMA,2023,Informatique et sciences de l'information,
+8657,"Emergency Severity Index (ESI), a more suitable system for emergencies in Burkina Faso",2023,Informatique et sciences de l'information,
+7199,Indexing and Searching Visual Content in a Data Lake Context,2023,Informatique et sciences de l'information,
+8581,Characterization of Malicious URLs Using Machine Learning and Feature Engineering,2023,Informatique et sciences de l'information,
+7202,Early alert of an outbreak based on event detection and tracking on social networks: The case of Covid-19 and meningitis,2023,Informatique et sciences de l'information,
+9974,Automatic Graphical User Interface aesthetic evaluation tool using the UIED segmentation algorithm,2023,Informatique et sciences de l'information,
+3223,Software Vulnerabilities’ Detection by analysing application execution traces,2023,Informatique et sciences de l'information,
+3224,Software Vulnerabilities Detection Using a Trace-Based Analysis Model,2023,Informatique et sciences de l'information,
+8606,Construction of a Core Ontology of Endogenous Knowledge on Agricultural Techniques: OntoEndo,2023,Informatique et sciences de l'information,
+3483,Reliable Fix Patterns Inferred from Static Checkers for Automated Program Repair,2023,Informatique et sciences de l'information,
+8658,Machine learning based Quality of Experience (QoE) Prediction Approach in Enterprise Multimedia Networks,2023,Informatique et sciences de l'information,
+3722,Design of an IoT Platform for a Precision Agriculture (PA) in Burkina Faso,2023,Informatique et sciences de l'information,iot
+3468,Construire une intelligence artificielle de confiance en santé,2023,Informatique et sciences de l'information,
+3473,Compétences numériques des étudiants de l’UFR/SDS,2023,Informatique et sciences de l'information,
+3474,Intelligence digitale des étudiants de l’UFR/SDS,2023,Informatique et sciences de l'information,
+3482,"MetaTPTrans: A Meta Learning Approach for Multilingual Code Representation Learning,",2023,Informatique et sciences de l'information,machine learning
+3225,Study of an Approach Based on the Analysis of Computer Program Execution Traces for the Detection of Vulnerabilities,2023,Informatique et sciences de l'information,
+8327,Interoperability approach for Hospital Information Systems based on the composition of web services,2023,Informatique et sciences de l'information,
+7362,Measures To Enhance The Characterization Of Internet Exchange Points,2023,Informatique et sciences de l'information,
+7364,The Status Of IXPs In Africa: Failure Or Success?,2023,Informatique et sciences de l'information,
+10683,SSPCatcher: Learning to catch security patches,2022,Informatique et sciences de l'information,
+9991,Data Classification Using Mesh Generation and Hough Transform,2022,Informatique et sciences de l'information,
+3475,Modelling a Decision-support System of High Blood Pressure With an Object Oriented Fuzzy Vectorial Space Model,2022,Informatique et sciences de l'information,
+4393,Comparison of Algorithms for the Detection of Plasmodium Falciparum: A Review of Machine Learning Based Approaches,2022,Informatique et sciences de l'information,deep learning
+8610,Termino ontology Resources of Endogenous Agro-Sylvo Pastoral Practices for the Adaptation to Climate Change,2022,Informatique et sciences de l'information,
+7363,Impact des points d'échange Internet sur les vitesses et la latence des FAI,2022,Informatique et sciences de l'information,
+7365,Improving the Linkage of Internet Exchange Points Through Connected ISPs ASes,2022,Informatique et sciences de l'information,
+10661,Preliminary Investigation of Mobile Banking Attacks in West Africa: Feedback from Orange Money Customers in Burkina Faso,2022,Informatique et sciences de l'information,cybersecurity
+3713,The design and implementation of an IoT-based health monitoring system in Burkina Faso,2022,Informatique et sciences de l'information,
+3226,Towards a plant pathologies detection solution,2022,Informatique et sciences de l'information,
+3248,A Temporal Case-Based Reasoning Platform Relying on a Fuzzy Vector Spaces Object-Oriented Model and a Method to Design Knowledge Bases and Decision Support Systems in Multiple Domains,2022,Informatique et sciences de l'information,
+8328,Implementation of E-health in Burkina Faso : A Status Report,2022,Informatique et sciences de l'information,
+9975,RECOMMENDATION GENERATION JUSTIFIED FOR INFORMATION ACCESS ASSISTANCE SERVICE (IAAS) : STUDY OF ARCHITECTURAL APPROACHES,2021,Informatique et sciences de l'information,iaas
+9983,Study of the migration of a Document Unit Recommendation Service to Cloud Computing»,2021,Informatique et sciences de l'information,iaas
+9982,Towards an Ontology for Islamic Finance,2021,Informatique et sciences de l'information,
+10685,Early Detection of Security-Relevant Bug Reports using Machine Learning: How Far Are We?,2021,Informatique et sciences de l'information,
+9985,Comparative study of justification Methods in recommender systems: Example of information access Assistance service (IAAS),2021,Informatique et sciences de l'information,iaas
+3227,Intrusions Detection and Classification Using Deep Learning Approach,2021,Informatique et sciences de l'information,
+3228,Hybrid Approach to Cross-Platform Mobile Interface Development for IAAS,2021,Informatique et sciences de l'information,iaas
+3229,IA et Afrique: quel développement?,2021,Informatique et sciences de l'information,
+8332,Current Status of e-Health in Burkina Faso,2021,Informatique et sciences de l'information,
+10684,Revisiting the VCCFinder approach for the identification of vulnerability-contributing commits,2021,Informatique et sciences de l'information,
+3230,Detection of Vulnerabilities Related to Permissions Requests for Android Apps Using Machine Learning Techniques,2021,Informatique et sciences de l'information,machine learning
+12122,Rebooting Research on Detecting Repackaged Android Apps: Literature Review and Benchmark,2021,Informatique et sciences de l'information,
+9775,An Agent-Based Study of the Impact of Sensitization on the Spread of Covid 19 in Burkina Faso,2021,Informatique et sciences de l'information,
+12049,Automated Comment Update: How Far are We?,2021,Informatique et sciences de l'information,deep learning
+3231,A Framework for Data Research in GIS Database using Meshing Techniques and the Map-Reduce Algorithm,2021,Informatique et sciences de l'information,
+3232,Détection des vulnérabilités liées aux permissions des applications Android à l’aide des techniques de Machine Learning,2020,Informatique et sciences de l'information,
+9777,Toward a Data Fusion Based Framework to Predict Schistosomiasis Infection,2020,Informatique et sciences de l'information,
+8611,Architecture of a Platform on Sharing Endogenous Knowledge to Adapt to Climate Change,2020,Informatique et sciences de l'information,
+3235,Vulnerability analysis in mobile banking and payment applications on android in African Countries,2020,Informatique et sciences de l'information,security
+8612,Towards a Social and Semantic Web Platform for Sharing Endogenous Knowledge to Adapt to Climate Change,2020,Informatique et sciences de l'information,
+9776,Extraction of Relevant Data from SocialMedia Based on Termino-OntologicalResources: Application to MeningitisSurveillance via Twitter,2020,Informatique et sciences de l'information,
+8380,Towards an Architecture for the Interoperability of Hospital Information Systems in Burkina Faso,2020,Informatique et sciences de l'information,
+10942,Patterns for African smart cities semantic data integration,2020,Informatique et sciences de l'information,
+10946,Mobile Health Applications Future Trends and Challenges,2020,Informatique et sciences de l'information,
+11810,Analysis of the Impact of Permissions on the Vulnerability of Mobile Applications,2020,Informatique et sciences de l'information,
+3712,The Statistical Correlation between Distortion and Adding Signal for PAPR Reduction in OFDM based Communication Systems,2019,Informatique et sciences de l'information,
+3239,Design and implementation of secure communication protocols for Internet of Things systems,2019,Informatique et sciences de l'information,
+9779,IDOMEN: An Extension of Infectious Disease Ontology for MENingitis,2019,Informatique et sciences de l'information,
+3714,Gaussian Tone Reservation Clipping and Filtering for PAPR Mitigation,2019,Informatique et sciences de l'information,
+10945,Towards a conceptual framework for African smart cities semantic data integration,2019,Informatique et sciences de l'information,
+3240,Multi-Label Classification using an Ontology,2019,Informatique et sciences de l'information,
+2957,Packet Microwave Layer 1 and Layer 2 Throughput in E-band for Mobile Broadband Communications,2018,Informatique et sciences de l'information,
+13764,Ontologies-based Architecture for Sociocultural Knowledge Co-Construction Systems,2018,Informatique et sciences de l'information,
+3710,Tone Reservation Based Gaussian Clipping and Filtering for OFDM PAPR Mitigation,2018,Informatique et sciences de l'information,
+3709,A New Clipping Function for PAPR Mitigation: The Gaussian Clipping Function,2018,Informatique et sciences de l'information,
+10746,Défauts de sécurité dans les applications Android : approche pour leur détection et leur correction,2018,Informatique et sciences de l'information,
+10943,Reutilization and adaptation of a mobile architecture for Diabetes self-management,2018,Informatique et sciences de l'information,
+9781,Towards Meningitis Ontology for the Annotation of Text Corpora,2018,Informatique et sciences de l'information,
+10944,A mobile cloud-based application for renal insufficiency patient monitoring,2018,Informatique et sciences de l'information,
+1904,G-Cloud: Opportunities and Security Challenges for Burkina Faso,2017,Informatique et sciences de l'information,
+3241,Accessibility of the ccTLDs Name Servers of West African Countries,2016,Informatique et sciences de l'information,
+9784,Motifs fréquents pour améliorer la catégorisation dans un wiki sémantique,2016,Informatique et sciences de l'information,
+1905,Impact of Small-World Effect on the ip-level Routing Dynamics,2016,Informatique et sciences de l'information,
+3237,"Arnaoudova Venera, Giuliano Antoniol. Fragile base-class problem, problem?",2016,Informatique et sciences de l'information,
+13761,Towards Smart City Implementations in Sub-Saharan Africa,2016,Informatique et sciences de l'information,
+3316,Finding the best compromise between design quality and testing eort during refactoring,2016,Informatique et sciences de l'information,
+9783,Découverte de motifs fréquents guidée par une ontologie,2016,Informatique et sciences de l'information,
+2150,Empirical assessment of machine learning-based malware detectors for Android,2016,Informatique et sciences de l'information,
+3242,Évaluation de l’impact de fautes matérielles sur le logiciel par Model Checking.,2015,Informatique et sciences de l'information,
+9980,Implementing the Information Access Assistant Service (IAAS) for an evaluation,2015,Informatique et sciences de l'information,
+10947,Deployment of a WiMAX Solution in a Rural Remote Region of Burkina Faso,2015,Informatique et sciences de l'information,
+10205,Thoughts on 3D Digital Subplane Recognition and Minimum-Maximum of a Bilinear Congruence Sequence,2015,Informatique et sciences de l'information,
+7153,Energy-free Security in Wireless Sensor Networks,2015,Informatique et sciences de l'information,
+10948,How to take pedagogical requirements into account to design e-learning platforms by using patterns?,2015,Informatique et sciences de l'information,
+8491,Energy-free Security in Wireless Sensor Networks,2015,Informatique et sciences de l'information,security
+9785,Approche de découverte de nouvelles catégories dans un wiki sémantique basée sur les motifs fréquents,2015,Informatique et sciences de l'information,
+1906,Évaluation de l’impact de fautes matérielles sur le logiciel par Model Checking,2015,Informatique et sciences de l'information,
+10949,Toward a Pattern-based e-learning software design approach,2015,Informatique et sciences de l'information,
+8484,Three Thresholds for the Efficiency in Energy Management in WSN,2015,Informatique et sciences de l'information,
+7148,Three Thresholds for the Efficiency in Energy Management in WSN,2015,Informatique et sciences de l'information,
+10200,Remainder approach for the computation of digital straight line subsegment characteristics,2015,Informatique et sciences de l'information,
+11882,Reducing Object-Oriented Testing Cost Through the Analysis of Antipatterns,2015,Informatique et sciences de l'information,computer science
+9786,Extraction des connaissances dans un wiki sémantique : apport des ontologies dans le prétraitement,2014,Informatique et sciences de l'information,
+3317,"Domain matters : bringing further evidence of the relationships among anti-patterns, application domains, and quality-related metrics in Java mobile apps.",2014,Informatique et sciences de l'information,
+9979,Information Access Assistant Service (IAAS),2013,Informatique et sciences de l'information,
+2959,Performances of neural networks and LDPC decoders for OFDM high speed transmission in optical fiber,2013,Informatique et sciences de l'information,
+2963,"BER reduction for mQAM high-speed transmission in optical fiber networks using convolutional, BCH, RS and LDPC error correcting codes",2013,Informatique et sciences de l'information,
+3318,A Study on the relation between antipatterns and the cost of class unit testing,2013,Informatique et sciences de l'information,
+15261,Contributions for improving debugging of kernel-level services in a monolithic operating system,2013,Informatique et sciences de l'information,
+3320,A SVM-based incremental anti-pattern detection approach.,2012,Informatique et sciences de l'information,
+3321,Support vector machines for anti-pattern detection,2012,Informatique et sciences de l'information,
+2962,"OFDM codé pour le haut débit en fibre optique avec les codes correcteurs convolutifs, BCH, RS et LDPC",2012,Informatique et sciences de l'information,
+3319,Improving bug location using binary class relationships,2012,Informatique et sciences de l'information,
+3718,PAPR Distribution Analysis at the Output of Nonlinear PAPR Reducers,2012,Informatique et sciences de l'information,
+10203,Properties and applications of the simplified generalized perpendicular bisector,2011,Informatique et sciences de l'information,
+3720,Transformation of any Adding Signal Technique in Tone Reservation Technique for PAPR Mitigation thanks to Frequency Domain Filtering,2011,Informatique et sciences de l'information,
+3322,Improving system testability and testing with microarchitectures,2010,Informatique et sciences de l'information,
+3721,Tone reservation technique based on geometric method for orthogonal frequency division multiplexing peak to- average power ratio reduction,2010,Informatique et sciences de l'information,
+3708,Performance comparison of PRC based PAPR reduction schemes for WiLAN Systems,2009,Informatique et sciences de l'information,
+3707,FFT/IFFT Pair Based Digital Filtering for the Transformation of Adding Signal PAPR Reduction Techniques in Tone Reservation Techniques,2009,Informatique et sciences de l'information,
+3706,A Figure-of-Merit for Evaluating the Overall Performance of OFDM PAPR Reduction Techniques in the Presence of High Power Amplifier,2009,Informatique et sciences de l'information,
+3697,"Transformation grâce à un Filtrage Numérique des techniques ""Ajout de Signal"" en techniques ""Tone Reservation"" pour la Réduction du PAPR des Signaux OFDM",2009,Informatique et sciences de l'information,
+3705,Analysis and comparison of clipping techniques for OFDM Peak-to-Average Power Ratio reduction,2009,Informatique et sciences de l'information,
+3704,OFDM PAPR Reduction Based on Nonlinear Functions without BER Degradation and Out-of-Band Emission,2009,Informatique et sciences de l'information,
+3703,Clipping Formulated As an Adding Signal Technique for OFDM Peak Power Reduction,2009,Informatique et sciences de l'information,
+3702,Artificial signals addition for reducing PAPR of OFDM systems,2008,Informatique et sciences de l'information,
+3700,Approximation of the average power variation for Geometric adding signal approach of PAPR reduction in context of OFDM signals,2008,Informatique et sciences de l'information,
+3701,Frequency based asymptotic distribution of the PAPR for geometric adding signal approach in OFDM signals context,2008,Informatique et sciences de l'information,
+3696,Réduction du PAPR par Ajout de Signal hors bande dans un contexte de Signaux Multiporteuses,2007,Informatique et sciences de l'information,
+3698,A Geometric Method for PAPR Reduction in a Signal Adding Context for OFDM Signals,2007,Informatique et sciences de l'information,
+11867,Performance Study and Implementation of Accurate Solar PV Power Prediction Methods for the Nagréongo Power Plant in Burkina Faso,2025,Sciences physiques,deep learning
+11739,Advanced IoT-AI Integration for Predictive Management of Positive Temperature Cold Storage Systems,2025,Sciences physiques,iot
+9621,Enhancing Broadband Access in Urban Burkina Faso: A GIS and Machine Learning-Based Geomarketing Approach to FTTx Potential and Alternatives,2024,Sciences physiques,machine learning
+10106,Intelligent Energy Metering in the Smart Grid: A Review,2024,Sciences physiques,security
+13402,Revisiting the innermost kinematics of M31 galaxy with the OMM Fabry-Perot interferometer,2019,Sciences physiques,computer science
+13403,A PV System for Remote Power and Shea Nut Processing in Burkina Faso,2019,Sciences physiques,computer science
+13371,"VizieR Online Data Catalog: Rotational velocities of M33 (Kam+, 2017)",2017,Sciences physiques,computer science
+10587,Comparative Analysis of Deep Neural Network and Artificial Neural Network for Predicting Wheat Water Content Using UAV Multispectral and Thermal Imagers,2024,Sciences de la Terre,machine learning
+8798,Differentiation of Sahelian aquifers from chemical and isotopic composition using linear statistics and machine learning,2023,Sciences de la Terre,machine learning
+8797,Differentiation of Multi-Parametric Groups of Groundwater Bodies through Discriminant Analysis and Machine Learning,2023,Sciences de la Terre,machine learning
+8800,"Surface Formations Salinity Survey in an Estuarine Area of Northern Morocco, by Crossing Satellite Imagery, Discriminant Analysis, and Machine Learning",2023,Sciences de la Terre,machine learning
+8915,Predicting Equivalent Water Thickness in Wheat Using UAV Mounted Multispectral Sensor through Deep Learning Techniques,2021,Sciences de la Terre,deep learning
+8381,Using Artificial Intelligence Models to Predict the Wind Power to be fed into the Grid,2024,"Génie électrique, électroniques",machine learning

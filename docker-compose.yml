@@ -1,0 +1,59 @@
+name: eliora-g4
+
+services:
+  fuseki:
+    image: eliora-g4-fuseki:latest
+    build:
+      context: ./docker/fuseki
+      args:
+        FUSEKI_VERSION: "6.2.0"
+    container_name: eliora-fuseki
+    entrypoint: ["sh", "-c", "mkdir -p /fuseki/databases/eliora && exec /opt/fuseki/fuseki-server --tdb2 --update --loc=/fuseki/databases/eliora /eliora"]
+    environment:
+      JAVA_OPTIONS: "-Xms512m -Xmx2g"
+    ports:
+      - "${FUSEKI_PORT:-3030}:3030"
+    volumes:
+      - fuseki_data:/fuseki/databases
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:3030/ >/dev/null || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+    restart: unless-stopped
+
+  skosmos:
+    platform: linux/amd64
+    image: quay.io/natlibfi/skosmos:latest
+    container_name: eliora-skosmos
+    depends_on:
+      fuseki:
+        condition: service_healthy
+    ports:
+      - "${SKOSMOS_PORT:-9090}:80"
+    volumes:
+      - ./docker/skosmos/config.ttl:/var/www/html/config.ttl:ro
+    restart: unless-stopped
+
+  # VocBench est optionnel au premier démarrage, car le paquet complet
+  # VocBench 3 doit être téléchargé séparément et placé dans distribution/.
+  vocbench:
+    profiles: ["vocbench"]
+    image: eliora-g4-vocbench:latest
+    build:
+      context: ./docker/vocbench
+      dockerfile: Dockerfile
+    container_name: eliora-vocbench
+    depends_on:
+      fuseki:
+        condition: service_healthy
+    ports:
+      - "${VOCBENCH_PORT:-1979}:1979"
+    volumes:
+      - vocbench_data:/opt/vocbench3/data
+    restart: unless-stopped
+
+volumes:
+  fuseki_data:
+  vocbench_data:

@@ -1,0 +1,18 @@
+PREFIX eliora: <https://data.ujkz.bf/ontology/eliora#>
+PREFIX eldis: <https://data.ujkz.bf/eliora/thesaurus/discipline/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+# QC6 : Publications relevant du génie civil ou du génie électrique
+SELECT DISTINCT ?publication ?progresId ?titre ?disciplineLabel ?annee
+WHERE {
+    ?publication a eliora:Publication ;
+                 eliora:progresId ?progresId ;
+                 dcterms:title ?titre ;
+                 eliora:publicationYear ?annee ;
+                 eliora:hasDiscipline ?discipline .
+    ?discipline skos:prefLabel ?disciplineLabel .
+    FILTER (?discipline IN (eldis:genie_civil, eldis:genie_electrique_electroniques))
+    FILTER (lang(?disciplineLabel) = "fr")
+}
+ORDER BY ?disciplineLabel DESC(?annee)

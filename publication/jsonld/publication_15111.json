@@ -1,0 +1,57 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "eliora": "https://data.ujkz.bf/ontology/eliora#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@type": "ScholarlyArticle",
+  "@id": "https://data.ujkz.bf/eliora/g4/publication/15111",
+  "identifier": "15111",
+  "headline": "Towards Innovative Intelligent Cyber Defense Approach Based on Deceptive Security and Deep Learning Techniques",
+  "name": "Towards Innovative Intelligent Cyber Defense Approach Based on Deceptive Security and Deep Learning Techniques",
+  "datePublished": "2026",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering (LNICST)"
+  },
+  "sameAs": "https://doi.org/10.1007/978-3-032-38682-3_5",
+  "url": "https://progres.ujkz.gov.bf/publications/15111/details",
+  "description": "In this paper, we propose a critical analysis of recent advances in cybersecurity, particularly the application of deep learning, cyber threat intelligence, and deceptive security. Building on this analysis, we introduce an integrated and innovative approach that combines the collection of attacker traces through deception systems (honeypots) with deep learning techniques, in order to enhance the resilience of cyber defense strategies. Our methodology is structured around three components: (1) constructing a labeled dataset from the traces collected on the T-Pot deception platform, based on the MITRE ATT&CK framework; (2) developing a deep learning model capable of identifying attacker profiles in real time; and (3) integrating an automated incident response mechanism that can trigger countermeasures tailored to the identified profile. This approach seeks to overcome the limitations of current solutions by providing an adaptive, intelligent and automated cyber defense system.",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://data.ujkz.bf/eliora/g4/author/891",
+      "identifier": "891",
+      "name": "Auteur pseudonymisé #891"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://data.ujkz.bf/eliora/g4/author/146",
+      "identifier": "146",
+      "name": "Auteur pseudonymisé #146"
+    }
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Informatique et sciences de l'information",
+      "inDefinedTermSet": "https://data.ujkz.bf/eliora/thesaurus/DisciplineScheme"
+    }
+  ],
+  "keywords": [
+    "Cybersecurity",
+    "Deceptive Security",
+    "Deep Learning",
+    "Real Time"
+  ],
+  "publisher": {
+    "@type": "EducationalOrganization",
+    "name": "Université Joseph Ki-Zerbo",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ouagadougou",
+      "addressCountry": "Burkina Faso"
+    }
+  }
+}

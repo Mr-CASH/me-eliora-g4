@@ -1,0 +1,20 @@
+PREFIX eliora: <https://data.ujkz.bf/ontology/eliora#>
+PREFIX eltop: <https://data.ujkz.bf/eliora/thesaurus/topic/>
+PREFIX elthes: <https://data.ujkz.bf/eliora/thesaurus/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+# QC9 : Mots-clés sans correspondance externe identifiée dans le thésaurus
+SELECT ?concept ?label (COUNT(?pub) AS ?nbOccurrences)
+WHERE {
+    ?concept a skos:Concept ;
+             skos:inScheme elthes:TopicScheme ;
+             skos:prefLabel ?label .
+    ?pub eliora:hasKeyword ?concept .
+    # Absence de tout lien d'alignement skos match
+    FILTER NOT EXISTS { ?concept skos:exactMatch ?ext }
+    FILTER NOT EXISTS { ?concept skos:closeMatch ?ext }
+    FILTER NOT EXISTS { ?concept skos:broadMatch ?ext }
+}
+GROUP BY ?concept ?label
+HAVING (COUNT(?pub) >= 5)
+ORDER BY DESC(?nbOccurrences)

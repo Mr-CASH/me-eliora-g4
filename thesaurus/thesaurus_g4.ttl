@@ -1,0 +1,886 @@
+@prefix : <https://data.ujkz.bf/eliora/thesaurus/> .
+@prefix elthes: <https://data.ujkz.bf/eliora/thesaurus/> .
+@prefix eldis: <https://data.ujkz.bf/eliora/thesaurus/discipline/> .
+@prefix eltop: <https://data.ujkz.bf/eliora/thesaurus/topic/> .
+@prefix ford: <http://www.oecd.org/science/inno/38235147.pdf#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix qudt: <http://qudt.org/vocab/quantitykind/> .
+@prefix msc: <https://mathscinet.ams.org/msc/msc2020.html?t=> .
+@prefix acm: <http://dl.acm.org/ccs/ccs.cfm?id=> .
+@prefix physh: <https://physh.aps.org/concepts/> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix gn: <https://sws.geonames.org/> .
+@prefix unesco: <http://vocabularies.unesco.org/thesaurus/> .
+
+<https://data.ujkz.bf/eliora/thesaurus> a owl:Ontology, skos:ConceptScheme ;
+    dc:title "Thésaurus ÉLIORA-G4 : Disciplines et vocabulaires contrôlés ProGRES"@fr ,
+             "ELIORA-G4 Thesaurus: ProGRES disciplines and controlled vocabularies"@en ;
+    dc:description "Thésaurus SKOS regroupant les 10 disciplines du Groupe 4 (Sciences exactes et ingénierie) de l'Université Joseph Ki-Zerbo alignées sur OECD FORD, ainsi que les 100 mots-clés scientifiques les plus fréquents alignés sur les classifications internationales (MSC2020, ACM CCS, PhySH, ChEBI, QUDT, GeoNames, etc.)."@fr ,
+                   "SKOS thesaurus gathering the 10 disciplines of Group 4 (Exact sciences and engineering) mapped to OECD FORD, and the top 100 scientific keywords mapped to international vocabularies."@en ;
+    dc:creator "Porteur du projet ÉLIORA G4 (Université Joseph Ki-Zerbo)" ;
+    dc:publisher "Université Joseph Ki-Zerbo" ;
+    dcterms:created "2026-11-11"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    skos:hasTopConcept eldis:sciences_physiques ,
+                       eldis:mathematiques ,
+                       eldis:informatique_et_sciences_de_l_information ,
+                       eldis:chimie ,
+                       eldis:sciences_de_la_terre ,
+                       eldis:genie_civil ,
+                       eldis:genie_electrique_electroniques ,
+                       eldis:science_des_materiaux ,
+                       eldis:materials_science ,
+                       eldis:statistiques_et_probabilites .
+
+#################################################################
+#    ConceptScheme 1 : Disciplines G4 et Alignements OECD FORD
+#################################################################
+
+elthes:DisciplineScheme a skos:ConceptScheme ;
+    skos:prefLabel "Classification des disciplines ProGRES — Groupe G4"@fr ,
+                   "ProGRES Disciplines Classification — Group G4"@en ;
+    skos:hasTopConcept eldis:sciences_physiques ,
+                       eldis:mathematiques ,
+                       eldis:informatique_et_sciences_de_l_information ,
+                       eldis:chimie ,
+                       eldis:sciences_de_la_terre ,
+                       eldis:genie_civil ,
+                       eldis:genie_electrique_electroniques ,
+                       eldis:science_des_materiaux ,
+                       eldis:materials_science ,
+                       eldis:statistiques_et_probabilites .
+
+eldis:sciences_physiques a skos:Concept ;
+    skos:topConceptOf elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:inScheme elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Sciences physiques"@fr ,
+                   "Physical Sciences"@en ;
+    skos:notation "1.3" ;
+    skos:closeMatch <http://www.oecd.org/science/inno/38235147.pdf#1.3> ;
+    skos:scopeNote "OECD FORD code 1.3 (Sciences physiques / Physical Sciences). Le libellé « Sciences physiques » correspond au groupe FORD 1.3 « Physical Sciences » qui couvre physique atomique, moléculaire, nucléaire, fluides, plasma, optique, acoustique, thermodynamique. closeMatch car le périmètre exact peut différer (ex. physique appliquée classée en 2.x dans FORD)."@fr ;
+    dcterms:relation <http://www.oecd.org/science/inno/38235147.pdf#1.3> .
+
+eldis:mathematiques a skos:Concept ;
+    skos:topConceptOf elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:inScheme elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Mathématiques"@fr ,
+                   "Mathematics"@en ;
+    skos:notation "1.1" ;
+    skos:closeMatch <http://www.oecd.org/science/inno/38235147.pdf#1.1> ;
+    skos:scopeNote "OECD FORD code 1.1 (Mathématiques / Mathematics). Correspondance directe avec FORD 1.1 « Mathematics » : mathématiques pures, appliquées, statistiques, probabilités, analyse numérique."@fr ;
+    dcterms:relation <http://www.oecd.org/science/inno/38235147.pdf#1.1> .
+
+eldis:informatique_et_sciences_de_l_information a skos:Concept ;
+    skos:topConceptOf elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:inScheme elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Informatique et sciences de l'information"@fr ,
+                   "Computer and Information Sciences"@en ;
+    skos:notation "1.2" ;
+    skos:closeMatch <http://www.oecd.org/science/inno/38235147.pdf#1.2> ;
+    skos:scopeNote "OECD FORD code 1.2 (Informatique et sciences de l'information / Computer and Information Sciences). Correspondance directe avec FORD 1.2 « Computer and Information Sciences » : informatique, sciences de l'information, bioinformatique, IA."@fr ;
+    dcterms:relation <http://www.oecd.org/science/inno/38235147.pdf#1.2> .
+
+eldis:chimie a skos:Concept ;
+    skos:topConceptOf elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:inScheme elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Chimie"@fr ,
+                   "Chemical Sciences"@en ;
+    skos:notation "1.4" ;
+    skos:closeMatch <http://www.oecd.org/science/inno/38235147.pdf#1.4> ;
+    skos:scopeNote "OECD FORD code 1.4 (Chimie / Chemical Sciences). Correspondance directe avec FORD 1.4 « Chemical Sciences » : chimie organique, inorganique, analytique, physique, macromoléculaire."@fr ;
+    dcterms:relation <http://www.oecd.org/science/inno/38235147.pdf#1.4> .
+
+eldis:sciences_de_la_terre a skos:Concept ;
+    skos:topConceptOf elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:inScheme elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Sciences de la Terre"@fr ,
+                   "Earth and Related Environmental Sciences"@en ;
+    skos:notation "1.5" ;
+    skos:closeMatch <http://www.oecd.org/science/inno/38235147.pdf#1.5> ;
+    skos:scopeNote "OECD FORD code 1.5 (Sciences de la Terre et de l'environnement / Earth and Related Environmental Sciences). Le libellé « Sciences de la Terre » correspond au cœur de FORD 1.5 « Earth and Related Environmental Sciences » : géologie, minéralogie, géophysique, géochimie, hydrologie, etc."@fr ;
+    dcterms:relation <http://www.oecd.org/science/inno/38235147.pdf#1.5> .
+
+eldis:science_des_materiaux a skos:Concept ;
+    skos:topConceptOf elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:inScheme elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Science des matériaux"@fr ,
+                   "Materials Engineering"@en ;
+    skos:notation "2.5" ;
+    skos:closeMatch <http://www.oecd.org/science/inno/38235147.pdf#2.5> ;
+    skos:scopeNote "OECD FORD code 2.5 (Science des matériaux / Materials Engineering). FORD 2.5 « Materials Engineering » couvre la science et l'ingénierie des matériaux : céramiques, composites, polymères, biomatériaux. closeMatch car le périmètre est très proche."@fr ;
+    dcterms:relation <http://www.oecd.org/science/inno/38235147.pdf#2.5> .
+
+eldis:genie_civil a skos:Concept ;
+    skos:topConceptOf elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:inScheme elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Génie civil"@fr ,
+                   "Civil Engineering"@en ;
+    skos:notation "2.1" ;
+    skos:closeMatch <http://www.oecd.org/science/inno/38235147.pdf#2.1> ;
+    skos:scopeNote "OECD FORD code 2.1 (Génie civil / Civil Engineering). Correspondance directe avec FORD 2.1 « Civil Engineering »."@fr ;
+    dcterms:relation <http://www.oecd.org/science/inno/38235147.pdf#2.1> .
+
+eldis:materials_science a skos:Concept ;
+    skos:topConceptOf elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:inScheme elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Materials Science"@fr ,
+                   "Materials Engineering"@en ;
+    skos:notation "2.5" ;
+    skos:closeMatch <http://www.oecd.org/science/inno/38235147.pdf#2.5> ;
+    skos:scopeNote "OECD FORD code 2.5 (Science des matériaux / Materials Engineering). Même mapping que « Science des matériaux » (ligne 28). Ce libellé anglais désigne le même sujet mais est enregistré comme thématique distincte dans ProGRES."@fr ;
+    dcterms:relation <http://www.oecd.org/science/inno/38235147.pdf#2.5> .
+
+eldis:statistiques_et_probabilites a skos:Concept ;
+    skos:topConceptOf elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:inScheme elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Statistiques et Probabilités"@fr ,
+                   "Mathematics"@en ;
+    skos:notation "1.1" ;
+    skos:broadMatch <http://www.oecd.org/science/inno/38235147.pdf#1.1> ;
+    skos:scopeNote "OECD FORD code 1.1 (Mathématiques / Mathematics). Les statistiques et probabilités sont une branche des mathématiques dans FORD 1.1. broadMatch car 1.1 est plus large (inclut toutes les mathématiques)."@fr ;
+    dcterms:relation <http://www.oecd.org/science/inno/38235147.pdf#1.1> .
+
+eldis:genie_electrique_electroniques a skos:Concept ;
+    skos:topConceptOf elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:inScheme elthes:DisciplineScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Génie électrique, électroniques"@fr ,
+                   "Electrical Engineering, Electronic Engineering, Information Engineering"@en ;
+    skos:notation "2.2" ;
+    skos:closeMatch <http://www.oecd.org/science/inno/38235147.pdf#2.2> ;
+    skos:scopeNote "OECD FORD code 2.2 (Génie électrique, électronique et informatique / Electrical Engineering, Electronic Engineering, Information Engineering). Le libellé ProGRES « Génie électrique, électroniques » correspond au cœur de FORD 2.2 (génie électrique, électronique). FORD 2.2 inclut aussi l'informatique industrielle, mais le mapping reste closeMatch."@fr ;
+    dcterms:relation <http://www.oecd.org/science/inno/38235147.pdf#2.2> .
+
+
+#################################################################
+#    ConceptScheme 2 : Thésaurus des 100 mots-clés ProGRES G4
+#################################################################
+
+elthes:TopicScheme a skos:ConceptScheme ;
+    skos:prefLabel "Concepts thématiques et mots-clés du Top 100 G4"@fr ,
+                   "Thematic concepts and keywords from G4 Top 100"@en .
+
+eltop:burkina_faso a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Burkina faso"@en ;
+    skos:altLabel "burkina faso"@fr ;
+    skos:exactMatch <https://sws.geonames.org/2361809/> ;
+    skos:scopeNote "Alignement GeoNames : Toponyme national exact désignant l'État du Burkina Faso (code ISO BF)."@fr ;
+    skos:note "Fréquence d'apparition : 72 occurrences sur 72 publications."@fr .
+
+eltop:entropy_solution a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "entropy solution"@en ;
+    skos:altLabel "entropy solution"@fr ;
+    skos:broader eltop:weak_solution ;
+    skos:broadMatch <https://mathscinet.ams.org/msc/msc2020.html?t=35L65> ;
+    skos:scopeNote "Alignement MSC2020 : Les solutions entropiques sont une classe de solutions faibles pour les lois de conservation hyperboliques (MSC 35L65)."@fr ;
+    skos:note "Fréquence d'apparition : 40 occurrences sur 40 publications."@fr .
+
+eltop:temperature a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "temperature"@en ;
+    skos:altLabel "temperature"@fr ;
+    skos:exactMatch <http://qudt.org/vocab/quantitykind/ThermodynamicTemperature> ;
+    skos:scopeNote "Alignement QUDT : Grandeur physique fondamentale dans le système international modélisée par QUDT."@fr ;
+    skos:note "Fréquence d'apparition : 31 occurrences sur 31 publications."@fr .
+
+eltop:weak_solution a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "weak solution"@en ;
+    skos:altLabel "weak solution"@fr ;
+    skos:broader eltop:mathematical_model ;
+    skos:narrower eltop:entropy_solution ;
+    skos:narrower eltop:renormalized_solution ;
+    skos:narrower eltop:mild_solution ;
+    skos:exactMatch <https://mathscinet.ams.org/msc/msc2020.html?t=35D30> ;
+    skos:scopeNote "Alignement MSC2020 : Le code MSC 35D30 est spécifiquement intitulé \"Weak solutions to PDEs\"."@fr ;
+    skos:note "Fréquence d'apparition : 26 occurrences sur 26 publications."@fr .
+
+eltop:variable_exponent a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "variable exponent"@en ;
+    skos:altLabel "variable exponent"@fr ;
+    skos:broadMatch <https://mathscinet.ams.org/msc/msc2020.html?t=46E35> ;
+    skos:scopeNote "Alignement MSC2020 : Les espaces de Lebesgue et Sobolev à exposant variable L^{p(x)} relèvent de la classe MSC 46E35."@fr ;
+    skos:note "Fréquence d'apparition : 22 occurrences sur 22 publications."@fr .
+
+eltop:adsorption a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Adsorption"@en ;
+    skos:altLabel "adsorption"@fr ;
+    skos:exactMatch <https://doi.org/10.1351/goldbook.A00155> ;
+    skos:scopeNote "Alignement IUPAC Gold Book : Définition officielle IUPAC : accroissement de la concentration d'une substance à l'interface."@fr ;
+    skos:note "Fréquence d'apparition : 19 occurrences sur 19 publications."@fr .
+
+eltop:deep_learning a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Deep Learning"@en ;
+    skos:altLabel "deep learning"@fr ;
+    skos:broader eltop:machine_learning ;
+    skos:exactMatch <http://dl.acm.org/ccs/ccs.cfm?id=10010257> ;
+    skos:scopeNote "Alignement ACM CCS 2012 : Concept formel dans ACM CCS 2012 sous Computing methodologies > Machine learning."@fr ;
+    skos:note "Fréquence d'apparition : 19 occurrences sur 19 publications."@fr .
+
+eltop:conversion_efficiency a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Conversion efficiency"@en ;
+    skos:altLabel "conversion efficiency"@fr ;
+    skos:closeMatch <https://physh.aps.org/concepts/37e5c9f5-1c5c-4d8a-9861-f9fa31f13ceb> ;
+    skos:scopeNote "Alignement PhySH : Propriété de conversion énergétique photovoltaïque modélisée dans PhySH et IEEE."@fr ;
+    skos:note "Fréquence d'apparition : 18 occurrences sur 18 publications."@fr .
+
+eltop:stability a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Stability"@en ;
+    skos:altLabel "stability"@fr ;
+    skos:narrower eltop:lyapunov_function ;
+    skos:narrower eltop:global_stability ;
+    skos:closeMatch <https://mathscinet.ams.org/msc/msc2020.html?t=37C75> ;
+    skos:scopeNote "Alignement MSC2020 : Théorie de la stabilité des systèmes différentiels et dynamiques (Lyapunov)."@fr ;
+    skos:note "Fréquence d'apparition : 18 occurrences sur 18 publications."@fr .
+
+eltop:simulation a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "simulation"@en ;
+    skos:altLabel "simulation"@fr ;
+    skos:narrower eltop:numerical_simulations ;
+    skos:narrower eltop:numerical_simulation ;
+    skos:closeMatch <http://dl.acm.org/ccs/ccs.cfm?id=10010341> ;
+    skos:scopeNote "Alignement ACM CCS 2012 : Discipline méthodologique de modélisation et simulation dans ACM CCS 2012."@fr ;
+    skos:note "Fréquence d'apparition : 18 occurrences sur 18 publications."@fr .
+
+eltop:machine_learning a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Machine Learning"@en ;
+    skos:altLabel "machine learning"@fr ;
+    skos:broader eltop:artificial_intelligence ;
+    skos:narrower eltop:deep_learning ;
+    skos:exactMatch <http://dl.acm.org/ccs/ccs.cfm?id=10010257> ;
+    skos:scopeNote "Alignement ACM CCS 2012 : Nœud majeur de premier plan dans Computing methodologies > Machine learning."@fr ;
+    skos:note "Fréquence d'apparition : 17 occurrences sur 17 publications."@fr .
+
+eltop:numerical_simulations a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Numerical simulations"@en ;
+    skos:altLabel "numerical simulations"@fr ;
+    skos:broader eltop:simulation ;
+    skos:broadMatch <https://mathscinet.ams.org/msc/msc2020.html?t=65> ;
+    skos:scopeNote "Alignement MSC2020 : La simulation numérique est couverte par la classe générale 65 de l'analyse numérique."@fr ;
+    skos:note "Fréquence d'apparition : 17 occurrences sur 17 publications."@fr .
+
+eltop:modeling a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Modeling"@en ;
+    skos:altLabel "modeling"@fr ;
+    skos:note "Fréquence d'apparition : 16 occurrences sur 16 publications."@fr .
+
+eltop:plasma a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "plasma"@en ;
+    skos:altLabel "plasma"@fr ;
+    skos:exactMatch <https://physh.aps.org/concepts/5b8f60b6-1eb6-41e9-923f-e8b9ef77fa9c> ;
+    skos:scopeNote "Alignement PhySH : Discipline et état de la matière couverts comme domaine de recherche dans PhySH."@fr ;
+    skos:note "Fréquence d'apparition : 16 occurrences sur 16 publications."@fr .
+
+eltop:solar_energy a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "solar energy"@en ;
+    skos:altLabel "solar energy"@fr ;
+    skos:narrower eltop:solar_cell ;
+    skos:narrower eltop:solar_cooker ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept564> ;
+    skos:scopeNote "Alignement UNESCO Thesaurus : Concept multilingue parfaitement aligné dans UNESCO Thesaurus et IEEE Thesaurus."@fr ;
+    skos:note "Fréquence d'apparition : 16 occurrences sur 16 publications."@fr .
+
+eltop:characterization a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Characterization"@en ;
+    skos:altLabel "characterization"@fr ;
+    skos:note "Fréquence d'apparition : 14 occurrences sur 14 publications."@fr .
+
+eltop:efficiency a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Efficiency"@en ;
+    skos:altLabel "efficiency"@fr ;
+    skos:exactMatch <http://qudt.org/vocab/quantitykind/Efficiency> ;
+    skos:scopeNote "Alignement QUDT : Grandeur adimensionnelle de rendement modélisée dans QUDT."@fr ;
+    skos:note "Fréquence d'apparition : 14 occurrences sur 14 publications."@fr .
+
+eltop:energy a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Energy"@en ;
+    skos:altLabel "energy"@fr ;
+    skos:exactMatch <http://qudt.org/vocab/quantitykind/Energy> ;
+    skos:scopeNote "Alignement QUDT : Grandeur physique fondamentale (Joule) modélisée dans QUDT."@fr ;
+    skos:note "Fréquence d'apparition : 14 occurrences sur 14 publications."@fr .
+
+eltop:natural_convection a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Natural Convection"@en ;
+    skos:altLabel "natural convection"@fr ;
+    skos:broader eltop:thermal ;
+    skos:exactMatch <https://physh.aps.org/concepts/f98ea3eb-e945-4203-a201-92b67f13c230> ;
+    skos:scopeNote "Alignement PhySH : Phénomène de transfert thermique par fluide modélisé comme concept dans PhySH."@fr ;
+    skos:note "Fréquence d'apparition : 14 occurrences sur 14 publications."@fr .
+
+eltop:numerical_simulation a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Numerical simulation"@en ;
+    skos:altLabel "numerical simulation"@fr ;
+    skos:broader eltop:simulation ;
+    skos:note "Fréquence d'apparition : 14 occurrences sur 14 publications."@fr .
+
+eltop:basic_reproduction_number a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Basic reproduction number"@en ;
+    skos:altLabel "basic reproduction number"@fr ;
+    skos:note "Fréquence d'apparition : 13 occurrences sur 13 publications."@fr .
+
+eltop:fill_factor a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Fill factor"@en ;
+    skos:altLabel "fill factor"@fr ;
+    skos:note "Fréquence d'apparition : 13 occurrences sur 13 publications."@fr .
+
+eltop:optimal_control a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Optimal Control"@en ;
+    skos:altLabel "optimal control"@fr ;
+    skos:broader eltop:mathematical_model ;
+    skos:exactMatch <https://mathscinet.ams.org/msc/msc2020.html?t=49> ;
+    skos:scopeNote "Alignement MSC2020 : Branche entière 49 de la classification MSC2020 dédiée au contrôle optimal."@fr ;
+    skos:note "Fréquence d'apparition : 13 occurrences sur 13 publications."@fr .
+
+eltop:integro_differential_equation a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "integro-differential equation"@en ;
+    skos:altLabel "integro-differential equation"@fr ;
+    skos:exactMatch <https://mathscinet.ams.org/msc/msc2020.html?t=45J05> ;
+    skos:scopeNote "Alignement MSC2020 : Code de classification spécifique 45J05 dans MSC2020."@fr ;
+    skos:note "Fréquence d'apparition : 13 occurrences sur 13 publications."@fr .
+
+eltop:maximal_monotone_graph a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "maximal monotone graph"@en ;
+    skos:altLabel "maximal monotone graph"@fr ;
+    skos:closeMatch <https://mathscinet.ams.org/msc/msc2020.html?t=47H05> ;
+    skos:scopeNote "Alignement MSC2020 : Opérateurs et graphes maximaux monotones en analyse non-linéaire (MSC 47H05)."@fr ;
+    skos:note "Fréquence d'apparition : 13 occurrences sur 13 publications."@fr .
+
+eltop:performance a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "performance"@en ;
+    skos:altLabel "performance"@fr ;
+    skos:note "Fréquence d'apparition : 13 occurrences sur 13 publications."@fr .
+
+eltop:lyapunov_function a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Lyapunov function"@en ;
+    skos:altLabel "lyapunov function"@fr ;
+    skos:broader eltop:stability ;
+    skos:exactMatch <https://mathscinet.ams.org/msc/msc2020.html?t=34D20> ;
+    skos:scopeNote "Alignement MSC2020 : Code spécifique 34D20 \"Lyapunov stability and functions\" dans MSC2020."@fr ;
+    skos:note "Fréquence d'apparition : 12 occurrences sur 12 publications."@fr .
+
+eltop:magnetic_field a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Magnetic Field"@en ;
+    skos:altLabel "magnetic field"@fr ;
+    skos:exactMatch <https://physh.aps.org/concepts/8eb5e1d4-8d99-4c1d-85fa-7f8a928e0766> ;
+    skos:scopeNote "Alignement PhySH : Concept physique universel sous Physical Systems / Fields dans PhySH."@fr ;
+    skos:note "Fréquence d'apparition : 12 occurrences sur 12 publications."@fr .
+
+eltop:pollution a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Pollution"@en ;
+    skos:altLabel "pollution"@fr ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept507> ;
+    skos:scopeNote "Alignement UNESCO Thesaurus : Concept d'impact environnemental modélisé dans UNESCO Thesaurus et ENVO."@fr ;
+    skos:note "Fréquence d'apparition : 12 occurrences sur 12 publications."@fr .
+
+eltop:optimization a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "optimization"@en ;
+    skos:altLabel "optimization"@fr ;
+    skos:note "Fréquence d'apparition : 12 occurrences sur 12 publications."@fr .
+
+eltop:crystal_structure a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "crystal structure"@en ;
+    skos:altLabel "crystal structure"@fr ;
+    skos:exactMatch <https://doi.org/10.1351/goldbook.C01429> ;
+    skos:scopeNote "Alignement IUPAC Gold Book : Définition officielle IUPAC pour l'agencement géométrique périodique des atomes."@fr ;
+    skos:note "Fréquence d'apparition : 11 occurrences sur 11 publications."@fr .
+
+eltop:renormalized_solution a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "renormalized solution"@en ;
+    skos:altLabel "renormalized solution"@fr ;
+    skos:broader eltop:weak_solution ;
+    skos:broadMatch <https://mathscinet.ams.org/msc/msc2020.html?t=35D99> ;
+    skos:scopeNote "Alignement MSC2020 : Solutions renormalisées au sens de DiPerna-Lions pour EDP non-linéaires."@fr ;
+    skos:note "Fréquence d'apparition : 11 occurrences sur 11 publications."@fr .
+
+eltop:computer_science a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Computer science"@en ;
+    skos:altLabel "computer science"@fr ;
+    skos:narrower eltop:artificial_intelligence ;
+    skos:narrower eltop:security ;
+    skos:narrower eltop:iaas ;
+    skos:narrower eltop:iot ;
+    skos:closeMatch <http://dl.acm.org/ccs/ccs.cfm?id=10010787> ;
+    skos:scopeNote "Alignement ACM CCS 2012 : Racine conceptuelle et champ d'étude général dans ACM CCS."@fr ;
+    skos:note "Fréquence d'apparition : 10 occurrences sur 10 publications."@fr .
+
+eltop:diesel_engine a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Diesel Engine"@en ;
+    skos:altLabel "diesel engine"@fr ;
+    skos:note "Fréquence d'apparition : 10 occurrences sur 10 publications."@fr .
+
+eltop:flavonoids a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Flavonoids"@en ;
+    skos:altLabel "flavonoids"@fr ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/CHEBI_47916> ;
+    skos:scopeNote "Alignement ChEBI : Classe moléculaire exacte de métabolites secondaires végétaux modélisée dans ChEBI (CHEBI:47916)."@fr ;
+    skos:note "Fréquence d'apparition : 10 occurrences sur 10 publications."@fr .
+
+eltop:security a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Security"@en ;
+    skos:altLabel "security"@fr ;
+    skos:broader eltop:computer_science ;
+    skos:narrower eltop:cybersecurity ;
+    skos:exactMatch <http://dl.acm.org/ccs/ccs.cfm?id=10002978> ;
+    skos:scopeNote "Alignement ACM CCS 2012 : Branche de premier niveau dans ACM CCS 2012 \"Security and privacy\"."@fr ;
+    skos:note "Fréquence d'apparition : 10 occurrences sur 10 publications."@fr .
+
+eltop:solar_cell a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Solar Cell"@en ;
+    skos:altLabel "solar cell"@fr ;
+    skos:broader eltop:solar_energy ;
+    skos:exactMatch <https://physh.aps.org/concepts/efd11d2e-071a-42c6-932f-4a34bcf84bdf> ;
+    skos:scopeNote "Alignement PhySH : Dispositif photovoltaïque modélisé dans PhySH sous Physical Systems."@fr ;
+    skos:note "Fréquence d'apparition : 10 occurrences sur 10 publications."@fr .
+
+eltop:west_africa a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "West Africa"@en ;
+    skos:altLabel "west africa"@fr ;
+    skos:note "Fréquence d'apparition : 10 occurrences sur 10 publications."@fr .
+
+eltop:biomass a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "biomass"@en ;
+    skos:altLabel "biomass"@fr ;
+    skos:note "Fréquence d'apparition : 10 occurrences sur 10 publications."@fr .
+
+eltop:laterite a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "laterite"@en ;
+    skos:altLabel "laterite"@fr ;
+    skos:exactMatch <http://resource.geosciml.org/classifier/cgi/lithology/laterite> ;
+    skos:scopeNote "Alignement CGI / GeoSciML : Type lithologique et produit d'altération tropicale reconnu dans le vocabulaire CGI Lithology."@fr ;
+    skos:note "Fréquence d'apparition : 10 occurrences sur 10 publications."@fr .
+
+eltop:light_concentration a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "light concentration"@en ;
+    skos:altLabel "light concentration"@fr ;
+    skos:note "Fréquence d'apparition : 10 occurrences sur 10 publications."@fr .
+
+eltop:modelling a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "modelling"@en ;
+    skos:altLabel "modelling"@fr ;
+    skos:note "Fréquence d'apparition : 10 occurrences sur 9 publications."@fr .
+
+eltop:corrosion a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Corrosion"@en ;
+    skos:altLabel "corrosion"@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:evaporation a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Evaporation"@en ;
+    skos:altLabel "evaporation"@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:generalized_lebesgue_sobolev_spaces a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Generalized Lebesgue-Sobolev spaces"@en ;
+    skos:altLabel "generalized lebesgue-sobolev spaces"@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:global_stability a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Global Stability"@en ;
+    skos:altLabel "global stability"@fr ;
+    skos:broader eltop:stability ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:heavy_metals a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Heavy Metals"@en ;
+    skos:altLabel "heavy metals"@fr ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/CHEBI_24513> ;
+    skos:scopeNote "Alignement ChEBI : Classe d'éléments chimiques métalliques de densité élevée modélisée dans ChEBI."@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:leray_lions_operator a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Leray-Lions operator"@en ;
+    skos:altLabel "leray-lions operator"@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:peak_to_average_power_ratio_papr a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Peak-to-Average Power Ratio (PAPR)"@en ;
+    skos:altLabel "peak-to-average power ratio (papr)"@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:sba_method a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "SBA method"@en ;
+    skos:altLabel "sba method"@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:sensitivity_analysis a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Sensitivity analysis"@en ;
+    skos:altLabel "sensitivity analysis"@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:thermal a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Thermal"@en ;
+    skos:altLabel "thermal"@fr ;
+    skos:narrower eltop:natural_convection ;
+    skos:narrower eltop:thermal_performance ;
+    skos:narrower eltop:thermal_comfort ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:combustion a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "combustion"@en ;
+    skos:altLabel "combustion"@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:copula a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "copula"@en ;
+    skos:altLabel "copula"@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:groundwater a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "groundwater"@en ;
+    skos:altLabel "groundwater"@fr ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept520> ;
+    skos:scopeNote "Alignement UNESCO Thesaurus : Concept d'eau souterraine aligné dans UNESCO Thesaurus et GCMD Earth Science."@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:local_materials a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "local materials"@en ;
+    skos:altLabel "local materials"@fr ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:mathematical_model a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "mathematical model"@en ;
+    skos:altLabel "mathematical model"@fr ;
+    skos:narrower eltop:weak_solution ;
+    skos:narrower eltop:optimal_control ;
+    skos:narrower eltop:adomian_method ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:thermal_comfort a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "thermal comfort"@en ;
+    skos:altLabel "thermal comfort"@fr ;
+    skos:broader eltop:thermal ;
+    skos:note "Fréquence d'apparition : 9 occurrences sur 9 publications."@fr .
+
+eltop:aeronet a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "AERONET"@en ;
+    skos:altLabel "aeronet"@fr ;
+    skos:note "Fréquence d'apparition : 8 occurrences sur 8 publications."@fr .
+
+eltop:anisotropic_sobolev_spaces a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Anisotropic Sobolev spaces"@en ;
+    skos:altLabel "anisotropic sobolev spaces"@fr ;
+    skos:note "Fréquence d'apparition : 8 occurrences sur 8 publications."@fr .
+
+eltop:gerber_shiu_functions a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Gerber-Shiu Functions"@en ;
+    skos:altLabel "gerber-shiu functions"@fr ;
+    skos:note "Fréquence d'apparition : 8 occurrences sur 8 publications."@fr .
+
+eltop:electrorheological_fluids a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "electrorheological fluids"@en ;
+    skos:altLabel "electrorheological fluids"@fr ;
+    skos:note "Fréquence d'apparition : 8 occurrences sur 8 publications."@fr .
+
+eltop:yield a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "yield"@en ;
+    skos:altLabel "yield"@fr ;
+    skos:note "Fréquence d'apparition : 8 occurrences sur 8 publications."@fr .
+
+eltop:architecture a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Architecture"@en ;
+    skos:altLabel "architecture"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:cpc a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "CPC"@en ;
+    skos:altLabel "cpc"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:concentration a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Concentration"@en ;
+    skos:altLabel "concentration"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:cybersecurity a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Cybersecurity"@en ;
+    skos:altLabel "cybersecurity"@fr ;
+    skos:broader eltop:security ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:dependence a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Dependence"@en ;
+    skos:altLabel "dependence"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:detection a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Detection"@en ;
+    skos:altLabel "detection"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:experimental_study a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Experimental Study"@en ;
+    skos:altLabel "experimental study"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:iaas a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "IAAS"@en ;
+    skos:altLabel "iaas"@fr ;
+    skos:broader eltop:computer_science ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:kirchhoff_type_equation a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Kirchhoff type equation"@en ;
+    skos:altLabel "kirchhoff type equation"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:mapping a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Mapping"@en ;
+    skos:altLabel "mapping"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:orthogonal_frequency_division_multiplexing_ofdm a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Orthogonal Frequency Division Multiplexing (OFDM)"@en ;
+    skos:altLabel "orthogonal frequency division multiplexing (ofdm)"@fr ;
+    skos:broader eltop:5g_nr ;
+    skos:exactMatch <https://technav.ieee.org/tag/Orthogonal%20frequency%20division%20multiplexing> ;
+    skos:scopeNote "Alignement IEEE Thesaurus : Technique standard de modulation multi-porteuse modélisée dans IEEE."@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:quality_of_service_qos a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Quality of Service (QoS)"@en ;
+    skos:altLabel "quality of service (qos)"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:radon_measure a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Radon measure"@en ;
+    skos:altLabel "radon measure"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:vaporization a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Vaporization"@en ;
+    skos:altLabel "vaporization"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:vegetable_oil a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Vegetable Oil"@en ;
+    skos:altLabel "vegetable oil"@fr ;
+    skos:narrower eltop:jatropha_oil ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:artificial_intelligence a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "artificial intelligence"@en ;
+    skos:altLabel "artificial intelligence"@fr ;
+    skos:broader eltop:computer_science ;
+    skos:narrower eltop:machine_learning ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:clay a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "clay"@en ;
+    skos:altLabel "clay"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:critical_point a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "critical point"@en ;
+    skos:altLabel "critical point"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:gasification a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "gasification"@en ;
+    skos:altLabel "gasification"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:mild_solution a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "mild solution"@en ;
+    skos:altLabel "mild solution"@fr ;
+    skos:broader eltop:weak_solution ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:non_local_boundary_conditions a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "non-local boundary conditions"@en ;
+    skos:altLabel "non-local boundary conditions"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:reproduction_number a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "reproduction number"@en ;
+    skos:altLabel "reproduction number"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:solar_cooker a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "solar cooker"@en ;
+    skos:altLabel "solar cooker"@fr ;
+    skos:broader eltop:solar_energy ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:thermal_performance a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "thermal performance"@en ;
+    skos:altLabel "thermal performance"@fr ;
+    skos:broader eltop:thermal ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:thermodynamic_properties a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "thermodynamic properties"@en ;
+    skos:altLabel "thermodynamic properties"@fr ;
+    skos:note "Fréquence d'apparition : 7 occurrences sur 7 publications."@fr .
+
+eltop:5g_nr a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "5G-NR"@en ;
+    skos:altLabel "5g-nr"@fr ;
+    skos:narrower eltop:orthogonal_frequency_division_multiplexing_ofdm ;
+    skos:closeMatch <https://technav.ieee.org/tag/5G%20mobile%20communication> ;
+    skos:scopeNote "Alignement IEEE Thesaurus : Standard radio 5G New Radio indexé sous 5G Mobile Communication dans IEEE."@fr ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .
+
+eltop:adomian_decomposition_method a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Adomian decomposition method"@en ;
+    skos:altLabel "adomian decomposition method"@fr ;
+    skos:broader eltop:adomian_method ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .
+
+eltop:adomian_method a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Adomian method"@en ;
+    skos:altLabel "adomian method"@fr ;
+    skos:broader eltop:mathematical_model ;
+    skos:narrower eltop:adomian_decomposition_method ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .
+
+eltop:covid_19 a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "COVID-19"@en ;
+    skos:altLabel "covid-19"@fr ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .
+
+eltop:cauchy_problem a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Cauchy problem"@en ;
+    skos:altLabel "cauchy problem"@fr ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .
+
+eltop:circuit_breaker a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Circuit Breaker"@en ;
+    skos:altLabel "circuit breaker"@fr ;
+    skos:exactMatch <https://technav.ieee.org/tag/Circuit%20breakers> ;
+    skos:scopeNote "Alignement IEEE Thesaurus : Appareil de protection électrique modélisé dans IEEE Thesaurus et IEC 60050."@fr ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .
+
+eltop:design a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Design"@en ;
+    skos:altLabel "design"@fr ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .
+
+eltop:discrete_boundary_value_problem a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Discrete boundary value problem"@en ;
+    skos:altLabel "discrete boundary value problem"@fr ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .
+
+eltop:hirshfeld_surface_analysis a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Hirshfeld surface analysis"@en ;
+    skos:altLabel "hirshfeld surface analysis"@fr ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .
+
+eltop:iot a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "IoT"@en ;
+    skos:altLabel "iot"@fr ;
+    skos:broader eltop:computer_science ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .
+
+eltop:jatropha_oil a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Jatropha Oil"@en ;
+    skos:altLabel "jatropha oil"@fr ;
+    skos:broader eltop:vegetable_oil ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .
+
+eltop:laplace_transform a skos:Concept ;
+    skos:inScheme elthes:TopicScheme, <https://data.ujkz.bf/eliora/thesaurus> ;
+    skos:prefLabel "Laplace transform"@en ;
+    skos:altLabel "laplace transform"@fr ;
+    skos:note "Fréquence d'apparition : 6 occurrences sur 6 publications."@fr .

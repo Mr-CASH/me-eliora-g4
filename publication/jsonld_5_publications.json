@@ -1,0 +1,290 @@
+[
+  {
+    "@context": {
+      "@vocab": "https://schema.org/",
+      "eliora": "https://data.ujkz.bf/ontology/eliora#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "xsd": "http://www.w3.org/2001/XMLSchema#"
+    },
+    "@type": "ScholarlyArticle",
+    "@id": "https://data.ujkz.bf/eliora/g4/publication/15421",
+    "identifier": "15421",
+    "headline": "Mathematical Modeling and Optimal Control for Effective Border Management in Counterterrorism",
+    "name": "Mathematical Modeling and Optimal Control for Effective Border Management in Counterterrorism",
+    "datePublished": "2026",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "Journal of Applied Mathematics"
+    },
+    "sameAs": "https://doi.org/10.1155/jama/1953881",
+    "url": "https://progres.ujkz.gov.bf/publications/15421/details",
+    "description": "This paper presents a study focusing on border management in a counterterrorism context. It deals with a deterministic system of differential equations that explicitly includes a continuous function to model border management by dedicated armed forces. The barrier theorem and the Cauchy–Lipschitz theorem are used to show that the system is well‐posed. Then, a locally and globally asymptotically stable terrorism‐free equilibrium point is identified using the next‐generation matrix. A triple control, two for internal strategies and one for border management, is introduced in the model for the optimal control study. Clearly, this paper shows that border management is an imperative in the fight against terrorism. Particularly, even in a context where terrorism is supposed to spread like an epidemic, good border management can reverse the trend and eliminate the terrorist threat. In addition, it proves that joint actions modeled by triple control provide better results than isolated actions. This analysis is strongly supported by rigorous compartmental analyses and numerical simulations performed using MATLAB′s ODE45 solver, the gold standard for integrating ordinary differential equations. It is based on an explicit Runge–Kutta (4,5) formula.",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://data.ujkz.bf/eliora/g4/author/1287",
+        "identifier": "1287",
+        "name": "Auteur pseudonymisé #1287"
+      }
+    ],
+    "about": [
+      {
+        "@type": "DefinedTerm",
+        "name": "Mathématiques",
+        "inDefinedTermSet": "https://data.ujkz.bf/eliora/thesaurus/DisciplineScheme"
+      }
+    ],
+    "keywords": [
+      "Control",
+      "Modeling",
+      "Numerical simulation",
+      "Terrorism"
+    ],
+    "publisher": {
+      "@type": "EducationalOrganization",
+      "name": "Université Joseph Ki-Zerbo",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ouagadougou",
+        "addressCountry": "Burkina Faso"
+      }
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://schema.org/",
+      "eliora": "https://data.ujkz.bf/ontology/eliora#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "xsd": "http://www.w3.org/2001/XMLSchema#"
+    },
+    "@type": "ScholarlyArticle",
+    "@id": "https://data.ujkz.bf/eliora/g4/publication/15111",
+    "identifier": "15111",
+    "headline": "Towards Innovative Intelligent Cyber Defense Approach Based on Deceptive Security and Deep Learning Techniques",
+    "name": "Towards Innovative Intelligent Cyber Defense Approach Based on Deceptive Security and Deep Learning Techniques",
+    "datePublished": "2026",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering (LNICST)"
+    },
+    "sameAs": "https://doi.org/10.1007/978-3-032-38682-3_5",
+    "url": "https://progres.ujkz.gov.bf/publications/15111/details",
+    "description": "In this paper, we propose a critical analysis of recent advances in cybersecurity, particularly the application of deep learning, cyber threat intelligence, and deceptive security. Building on this analysis, we introduce an integrated and innovative approach that combines the collection of attacker traces through deception systems (honeypots) with deep learning techniques, in order to enhance the resilience of cyber defense strategies. Our methodology is structured around three components: (1) constructing a labeled dataset from the traces collected on the T-Pot deception platform, based on the MITRE ATT&CK framework; (2) developing a deep learning model capable of identifying attacker profiles in real time; and (3) integrating an automated incident response mechanism that can trigger countermeasures tailored to the identified profile. This approach seeks to overcome the limitations of current solutions by providing an adaptive, intelligent and automated cyber defense system.",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://data.ujkz.bf/eliora/g4/author/891",
+        "identifier": "891",
+        "name": "Auteur pseudonymisé #891"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://data.ujkz.bf/eliora/g4/author/146",
+        "identifier": "146",
+        "name": "Auteur pseudonymisé #146"
+      }
+    ],
+    "about": [
+      {
+        "@type": "DefinedTerm",
+        "name": "Informatique et sciences de l'information",
+        "inDefinedTermSet": "https://data.ujkz.bf/eliora/thesaurus/DisciplineScheme"
+      }
+    ],
+    "keywords": [
+      "Cybersecurity",
+      "Deceptive Security",
+      "Deep Learning",
+      "Real Time"
+    ],
+    "publisher": {
+      "@type": "EducationalOrganization",
+      "name": "Université Joseph Ki-Zerbo",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ouagadougou",
+        "addressCountry": "Burkina Faso"
+      }
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://schema.org/",
+      "eliora": "https://data.ujkz.bf/ontology/eliora#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "xsd": "http://www.w3.org/2001/XMLSchema#"
+    },
+    "@type": "ScholarlyArticle",
+    "@id": "https://data.ujkz.bf/eliora/g4/publication/15153",
+    "identifier": "15153",
+    "headline": "Photovoltaic Individual Conversion Steps Study in Poly-Si Silicon Solar Cell Under High Voltage Transmission Line",
+    "name": "Photovoltaic Individual Conversion Steps Study in Poly-Si Silicon Solar Cell Under High Voltage Transmission Line",
+    "datePublished": "2026",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "Silicon"
+    },
+    "sameAs": "https://doi.org/10.1007/s12633-026-03802-4",
+    "url": "https://progres.ujkz.gov.bf/publications/15153/details",
+    "description": "This study addresses the insufficient understanding of the impact of high-voltage (HV) transmission line electric fields on photovoltaic (PV) conversion mechanisms, a critical issue for the deployment of PV systems in constrained land-use environments. Using a theoretical framework based on semiconductor physics and the Charge Simulation Method (CSM), we analyze the influence of external electric fields on the individual conversion processes of a polycrystalline silicon solar cell. Results show that the electric field enhances carrier kinetic energy, leading to increased current but reduced voltage near the HV line. A non-linear behavior of overall efficiency is observed, with a maximum at approximately 85m from a 225kV line. This work identifies an optimal installation zone (80-100m) and provides new insight into the coupling between external electric fields and PV conversion processes. These findings are relevant for optimizing PV deployment near transmission infrastructures.",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://data.ujkz.bf/eliora/g4/author/943",
+        "identifier": "943",
+        "name": "Auteur pseudonymisé #943"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://data.ujkz.bf/eliora/g4/author/580",
+        "identifier": "580",
+        "name": "Auteur pseudonymisé #580"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://data.ujkz.bf/eliora/g4/author/85",
+        "identifier": "85",
+        "name": "Auteur pseudonymisé #85"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://data.ujkz.bf/eliora/g4/author/854",
+        "identifier": "854",
+        "name": "Auteur pseudonymisé #854"
+      }
+    ],
+    "about": [
+      {
+        "@type": "DefinedTerm",
+        "name": "Sciences physiques",
+        "inDefinedTermSet": "https://data.ujkz.bf/eliora/thesaurus/DisciplineScheme"
+      }
+    ],
+    "keywords": [
+      "Crystalline silicon",
+      "PV cell",
+      "Charge Simulation Method (CSM)",
+      "HV line electric field",
+      "Thermodynamic process",
+      "Fill factor",
+      "Conversion efficiency"
+    ],
+    "publisher": {
+      "@type": "EducationalOrganization",
+      "name": "Université Joseph Ki-Zerbo",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ouagadougou",
+        "addressCountry": "Burkina Faso"
+      }
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://schema.org/",
+      "eliora": "https://data.ujkz.bf/ontology/eliora#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "xsd": "http://www.w3.org/2001/XMLSchema#"
+    },
+    "@type": "ScholarlyArticle",
+    "@id": "https://data.ujkz.bf/eliora/g4/publication/14843",
+    "identifier": "14843",
+    "headline": "Synthesis and structural characterisation of 6-hydroxycoumarin derivatives",
+    "name": "Synthesis and structural characterisation of 6-hydroxycoumarin derivatives",
+    "datePublished": "2026",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "Earthline Journal of Chemical Sciences"
+    },
+    "sameAs": "https://doi.org/10.34198/ejcs.13226.16.211216",
+    "url": "https://progres.ujkz.gov.bf/publications/14843/details",
+    "description": "This work involved the synthesis and structural characterisation of two O-acylated derivatives of 6-hydroxycoumarin (6-coumarinyl 4-chlorobenzoate and 6-coumarinyl 4-tert-butylbenzoate). The structure of the synthesised product was confirmed by various spectroscopic techniques, notably infrared (IR) spectroscopy, proton (¹H) nuclear magnetic resonance (NMR), carbon-13 (¹³C) NMR, and mass spectrometry. The appearance of new IR vibrational bands, attributed to the new bonds formed, and the good correlation between the proton (¹H) NMR and carbon-13 (¹³C) NMR results confirm this conclusion.",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://data.ujkz.bf/eliora/g4/author/174",
+        "identifier": "174",
+        "name": "Auteur pseudonymisé #174"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://data.ujkz.bf/eliora/g4/author/364",
+        "identifier": "364",
+        "name": "Auteur pseudonymisé #364"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://data.ujkz.bf/eliora/g4/author/597",
+        "identifier": "597",
+        "name": "Auteur pseudonymisé #597"
+      }
+    ],
+    "about": [
+      {
+        "@type": "DefinedTerm",
+        "name": "Chimie",
+        "inDefinedTermSet": "https://data.ujkz.bf/eliora/thesaurus/DisciplineScheme"
+      }
+    ],
+    "keywords": [
+      "6-hydroxycoumarin",
+      "O-acylation",
+      "6-coumarinyl benzoate"
+    ],
+    "publisher": {
+      "@type": "EducationalOrganization",
+      "name": "Université Joseph Ki-Zerbo",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ouagadougou",
+        "addressCountry": "Burkina Faso"
+      }
+    }
+  },
+  {
+    "@context": {
+      "@vocab": "https://schema.org/",
+      "eliora": "https://data.ujkz.bf/ontology/eliora#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "xsd": "http://www.w3.org/2001/XMLSchema#"
+    },
+    "@type": "ScholarlyArticle",
+    "@id": "https://data.ujkz.bf/eliora/g4/publication/15412",
+    "identifier": "15412",
+    "headline": "Multi-Scale Lineament Mapping and Fracture Network Characterization in the Tenkodogo Square Degree (Burkina Faso): Hydrogeological Implications",
+    "name": "Multi-Scale Lineament Mapping and Fracture Network Characterization in the Tenkodogo Square Degree (Burkina Faso): Hydrogeological Implications",
+    "datePublished": "2026",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "International Journal of Geosciences"
+    },
+    "sameAs": "https://doi.org/10.4236/ijg.2026.1710037",
+    "url": "https://progres.ujkz.gov.bf/publications/15412/details",
+    "description": "Groundwater development in crystalline and metamorphic basement terrains is hampered by the difficulty of locating productive fractures from optical lineament mapping alone, even when it is combined with surface geophysics. This study assesses the influence of geological structures on the geometry and functioning of the aquifers of the Tenkodogo square degree (Burkina Faso) through a multi-scale, multi-sensor approach combining aeromagnetic data, radar imagery and multispectral optical imagery. Magnetic lineaments were extracted manually from derived products and the analytic signal, whereas optical and radar lineaments were extracted automatically (PCI Geomatica) after enhancement (PCA, Laplacian, directional and Lee filters). In total, 502 aeromagnetic, 4476 optical and 39,764 radar lineaments were corrected for anthropogenic and topographic biases, then validated against existing geological data and checked locally through structural measurements at 17 field stations. The three networks were then merged, and the lineament intersection node density, an indicator of fracture network connectivity, was computed by quartic kernel estimation with a search radius of 5 km and a cell size of 100 m. Fracturing displays a scale-dependent hierarchical organization: aeromagnetic lineaments (median lengths of 7 to 16 km, locally exceeding 100 km) delineate regional structural corridors, whereas the shorter and denser optical and radar networks, the latter consisting of surface linear features potentially associated with shallow fracturing, provide local connectivity. The 192,030 retained nodes yield densities of 1.2 to 31.6 nodes/km2. Of the 1307 existing boreholes in the study area with a known yield, only 80 (6.1%) exceed 15 m3/h at the end of drilling. The proportion of boreholes yielding 3 m3/h or less decreases from 64.1% where node density is below 15 nodes/km2 to 45.1% where it exceeds 20 nodes/km2, but the rank correlation between node density and yield remains weak (Spearman’s ρ = 0.13). Two boreholes sited at Tenkodogo (23.5 nodes/km2) and Garango (23.7 nodes/km2), i.e., within the densest 6% of the study area, yielded 50 and 18 m3/h (airlift), respectively. These results argue for integrating multi-source structural analysis upstream of drilling campaigns in basement areas.",
+    "author": [],
+    "about": [
+      {
+        "@type": "DefinedTerm",
+        "name": "Sciences de la Terre",
+        "inDefinedTermSet": "https://data.ujkz.bf/eliora/thesaurus/DisciplineScheme"
+      }
+    ],
+    "keywords": [
+      "Tenkodogo",
+      "Crystalline Basement",
+      "Fissured Aquifer",
+      "Lineament",
+      "Multi-Sensor Remote Sensing",
+      "High-Yield Borehole"
+    ],
+    "publisher": {
+      "@type": "EducationalOrganization",
+      "name": "Université Joseph Ki-Zerbo",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ouagadougou",
+        "addressCountry": "Burkina Faso"
+      }
+    }
+  }
+]

@@ -1,0 +1,22 @@
+PREFIX eliora: <https://data.ujkz.bf/ontology/eliora#>
+PREFIX eltop: <https://data.ujkz.bf/eliora/thesaurus/topic/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+# QC7 : Publications traitant d'un concept donné ou de ses concepts plus spécifiques (ex. Intelligence Artificielle et ses sous-concepts)
+SELECT DISTINCT ?publication ?titre ?conceptLabel ?sousConceptLabel
+WHERE {
+    # Concept racine : Artificial Intelligence
+    BIND(eltop:artificial_intelligence AS ?conceptRacine)
+    ?conceptRacine skos:prefLabel ?conceptLabel .
+    
+    # Exploration transitive descendante (skos:narrower*)
+    ?sousConcept skos:broader* ?conceptRacine .
+    ?sousConcept skos:prefLabel ?sousConceptLabel .
+    
+    # Publication indexée avec ce concept ou sous-concept
+    ?publication a eliora:Publication ;
+                 dcterms:title ?titre ;
+                 eliora:hasKeyword ?sousConcept .
+}
+ORDER BY ?sousConceptLabel ?titre

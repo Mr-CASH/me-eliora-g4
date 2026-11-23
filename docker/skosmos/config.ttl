@@ -1,0 +1,50 @@
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix skosmos: <http://purl.org/net/skosmos#> .
+@prefix mdrtype: <http://publications.europa.eu/resource/authority/dataset-type/> .
+@prefix : <#> .
+
+:config a skosmos:Configuration ;
+    skosmos:sparqlEndpoint <http://fuseki:3030/eliora/sparql> ;
+    skosmos:sparqlDialect "Generic" ;
+    skosmos:sparqlCollationEnabled false ;
+    skosmos:sparqlTimeout 30 ;
+    skosmos:httpTimeout 10 ;
+    skosmos:serviceName "ÉLIORA — ProGRES (G4)" ;
+    skosmos:baseHref "http://localhost:9090/" ;
+    skosmos:languages (
+        [ rdfs:label "fr" ; rdf:value "fr-FR" ]
+        [ rdfs:label "en" ; rdf:value "en-GB" ]
+    ) ;
+    skosmos:searchResultsSize 20 ;
+    skosmos:transitiveLimit 1000 ;
+    skosmos:logCaughtExceptions true ;
+    skosmos:globalPlugins () .
+
+:categories a skos:ConceptScheme ;
+    skos:prefLabel "Catégories des vocabulaires"@fr,
+                   "Vocabulary categories"@en .
+
+:cat_sciences a skos:Concept ;
+    skos:topConceptOf :categories ;
+    skos:inScheme :categories ;
+    skos:prefLabel "Sciences exactes et ingénierie"@fr,
+                   "Exact sciences and engineering"@en .
+
+:g4 a skosmos:Vocabulary, void:Dataset ;
+    dc:title "Sciences exactes et ingénierie — G4"@fr,
+             "Exact sciences and engineering — G4"@en ;
+    dc:subject :cat_sciences ;
+    dc:type mdrtype:THESAURUS ;
+    void:uriSpace "https://data.ujkz.bf/eliora/thesaurus/" ;
+    void:sparqlEndpoint <http://fuseki:3030/eliora/sparql> ;
+    skosmos:shortName "ELIORA-G4" ;
+    skosmos:language "fr", "en" ;
+    skosmos:defaultLanguage "fr" ;
+    skosmos:showTopConcepts "true" ;
+    skosmos:showStatistics "true" ;
+    skosmos:sparqlGraph <https://data.ujkz.bf/eliora/thesaurus> ;
+    skosmos:mainConceptScheme <https://data.ujkz.bf/eliora/thesaurus> .

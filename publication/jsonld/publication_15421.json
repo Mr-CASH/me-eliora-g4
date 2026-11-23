@@ -1,0 +1,51 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "eliora": "https://data.ujkz.bf/ontology/eliora#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@type": "ScholarlyArticle",
+  "@id": "https://data.ujkz.bf/eliora/g4/publication/15421",
+  "identifier": "15421",
+  "headline": "Mathematical Modeling and Optimal Control for Effective Border Management in Counterterrorism",
+  "name": "Mathematical Modeling and Optimal Control for Effective Border Management in Counterterrorism",
+  "datePublished": "2026",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Journal of Applied Mathematics"
+  },
+  "sameAs": "https://doi.org/10.1155/jama/1953881",
+  "url": "https://progres.ujkz.gov.bf/publications/15421/details",
+  "description": "This paper presents a study focusing on border management in a counterterrorism context. It deals with a deterministic system of differential equations that explicitly includes a continuous function to model border management by dedicated armed forces. The barrier theorem and the Cauchy–Lipschitz theorem are used to show that the system is well‐posed. Then, a locally and globally asymptotically stable terrorism‐free equilibrium point is identified using the next‐generation matrix. A triple control, two for internal strategies and one for border management, is introduced in the model for the optimal control study. Clearly, this paper shows that border management is an imperative in the fight against terrorism. Particularly, even in a context where terrorism is supposed to spread like an epidemic, good border management can reverse the trend and eliminate the terrorist threat. In addition, it proves that joint actions modeled by triple control provide better results than isolated actions. This analysis is strongly supported by rigorous compartmental analyses and numerical simulations performed using MATLAB′s ODE45 solver, the gold standard for integrating ordinary differential equations. It is based on an explicit Runge–Kutta (4,5) formula.",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://data.ujkz.bf/eliora/g4/author/1287",
+      "identifier": "1287",
+      "name": "Auteur pseudonymisé #1287"
+    }
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Mathématiques",
+      "inDefinedTermSet": "https://data.ujkz.bf/eliora/thesaurus/DisciplineScheme"
+    }
+  ],
+  "keywords": [
+    "Control",
+    "Modeling",
+    "Numerical simulation",
+    "Terrorism"
+  ],
+  "publisher": {
+    "@type": "EducationalOrganization",
+    "name": "Université Joseph Ki-Zerbo",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ouagadougou",
+      "addressCountry": "Burkina Faso"
+    }
+  }
+}

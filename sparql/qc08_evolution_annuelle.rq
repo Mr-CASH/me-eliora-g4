@@ -1,0 +1,15 @@
+PREFIX eliora: <https://data.ujkz.bf/ontology/eliora#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+# QC8 : Évolution de la production scientifique du G4 par discipline et par année
+SELECT ?disciplineLabel ?annee (COUNT(DISTINCT ?publication) AS ?nbPublications)
+WHERE {
+    ?publication a eliora:Publication ;
+                 eliora:publicationYear ?annee ;
+                 eliora:hasDiscipline ?discipline .
+    ?discipline skos:prefLabel ?disciplineLabel .
+    FILTER (lang(?disciplineLabel) = "fr" || lang(?disciplineLabel) = "")
+}
+GROUP BY ?disciplineLabel ?annee
+ORDER BY ?disciplineLabel ?annee

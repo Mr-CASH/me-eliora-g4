@@ -1,0 +1,72 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "eliora": "https://data.ujkz.bf/ontology/eliora#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@type": "ScholarlyArticle",
+  "@id": "https://data.ujkz.bf/eliora/g4/publication/15153",
+  "identifier": "15153",
+  "headline": "Photovoltaic Individual Conversion Steps Study in Poly-Si Silicon Solar Cell Under High Voltage Transmission Line",
+  "name": "Photovoltaic Individual Conversion Steps Study in Poly-Si Silicon Solar Cell Under High Voltage Transmission Line",
+  "datePublished": "2026",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Silicon"
+  },
+  "sameAs": "https://doi.org/10.1007/s12633-026-03802-4",
+  "url": "https://progres.ujkz.gov.bf/publications/15153/details",
+  "description": "This study addresses the insufficient understanding of the impact of high-voltage (HV) transmission line electric fields on photovoltaic (PV) conversion mechanisms, a critical issue for the deployment of PV systems in constrained land-use environments. Using a theoretical framework based on semiconductor physics and the Charge Simulation Method (CSM), we analyze the influence of external electric fields on the individual conversion processes of a polycrystalline silicon solar cell. Results show that the electric field enhances carrier kinetic energy, leading to increased current but reduced voltage near the HV line. A non-linear behavior of overall efficiency is observed, with a maximum at approximately 85m from a 225kV line. This work identifies an optimal installation zone (80-100m) and provides new insight into the coupling between external electric fields and PV conversion processes. These findings are relevant for optimizing PV deployment near transmission infrastructures.",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://data.ujkz.bf/eliora/g4/author/943",
+      "identifier": "943",
+      "name": "Auteur pseudonymisé #943"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://data.ujkz.bf/eliora/g4/author/580",
+      "identifier": "580",
+      "name": "Auteur pseudonymisé #580"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://data.ujkz.bf/eliora/g4/author/85",
+      "identifier": "85",
+      "name": "Auteur pseudonymisé #85"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://data.ujkz.bf/eliora/g4/author/854",
+      "identifier": "854",
+      "name": "Auteur pseudonymisé #854"
+    }
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Sciences physiques",
+      "inDefinedTermSet": "https://data.ujkz.bf/eliora/thesaurus/DisciplineScheme"
+    }
+  ],
+  "keywords": [
+    "Crystalline silicon",
+    "PV cell",
+    "Charge Simulation Method (CSM)",
+    "HV line electric field",
+    "Thermodynamic process",
+    "Fill factor",
+    "Conversion efficiency"
+  ],
+  "publisher": {
+    "@type": "EducationalOrganization",
+    "name": "Université Joseph Ki-Zerbo",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ouagadougou",
+      "addressCountry": "Burkina Faso"
+    }
+  }
+}

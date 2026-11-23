@@ -1,0 +1,9 @@
+Extraction effectuée à partir de la rubrique « Thématiques » de la page d'accueil ProGRES :
+https://www.progres.ujkz.gov.bf/
+Date : 2026-11-09
+Nombre de libellés visibles : 43
+
+Le sujet pédagogique mentionne 45 disciplines. Cette extraction de la page d'accueil ne prouve donc pas que le référentiel complet en contient 43 : il faut comparer avec la page ou le référentiel officiel utilisé par l'enseignant et retrouver les deux entrées absentes avant de valider le schéma transversal.
+
+Les nombres enregistrés sont les compteurs affichés à côté des thématiques au moment de l'extraction ; ils peuvent évoluer.
+Les affectations G4 provisoires ne sont pas des décisions de classification et doivent être validées.

@@ -1,0 +1,13 @@
+PREFIX eliora: <https://data.ujkz.bf/ontology/eliora#>
+PREFIX elthes: <https://data.ujkz.bf/eliora/thesaurus/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+# QC10 : Concepts spécifiques du Top 100 n'ayant pas d'alignement direct exact (exactMatch)
+SELECT ?concept ?labelEn
+WHERE {
+    ?concept a skos:Concept ;
+             skos:inScheme elthes:TopicScheme ;
+             skos:prefLabel ?labelEn .
+    FILTER NOT EXISTS { ?concept skos:exactMatch ?extMatch }
+}
+ORDER BY ?labelEn

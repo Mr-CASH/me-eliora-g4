@@ -1,0 +1,62 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "eliora": "https://data.ujkz.bf/ontology/eliora#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@type": "ScholarlyArticle",
+  "@id": "https://data.ujkz.bf/eliora/g4/publication/14843",
+  "identifier": "14843",
+  "headline": "Synthesis and structural characterisation of 6-hydroxycoumarin derivatives",
+  "name": "Synthesis and structural characterisation of 6-hydroxycoumarin derivatives",
+  "datePublished": "2026",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Earthline Journal of Chemical Sciences"
+  },
+  "sameAs": "https://doi.org/10.34198/ejcs.13226.16.211216",
+  "url": "https://progres.ujkz.gov.bf/publications/14843/details",
+  "description": "This work involved the synthesis and structural characterisation of two O-acylated derivatives of 6-hydroxycoumarin (6-coumarinyl 4-chlorobenzoate and 6-coumarinyl 4-tert-butylbenzoate). The structure of the synthesised product was confirmed by various spectroscopic techniques, notably infrared (IR) spectroscopy, proton (¹H) nuclear magnetic resonance (NMR), carbon-13 (¹³C) NMR, and mass spectrometry. The appearance of new IR vibrational bands, attributed to the new bonds formed, and the good correlation between the proton (¹H) NMR and carbon-13 (¹³C) NMR results confirm this conclusion.",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://data.ujkz.bf/eliora/g4/author/174",
+      "identifier": "174",
+      "name": "Auteur pseudonymisé #174"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://data.ujkz.bf/eliora/g4/author/364",
+      "identifier": "364",
+      "name": "Auteur pseudonymisé #364"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://data.ujkz.bf/eliora/g4/author/597",
+      "identifier": "597",
+      "name": "Auteur pseudonymisé #597"
+    }
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Chimie",
+      "inDefinedTermSet": "https://data.ujkz.bf/eliora/thesaurus/DisciplineScheme"
+    }
+  ],
+  "keywords": [
+    "6-hydroxycoumarin",
+    "O-acylation",
+    "6-coumarinyl benzoate"
+  ],
+  "publisher": {
+    "@type": "EducationalOrganization",
+    "name": "Université Joseph Ki-Zerbo",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ouagadougou",
+      "addressCountry": "Burkina Faso"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+PREFIX eliora: <https://data.ujkz.bf/ontology/eliora#>
+PREFIX eldis: <https://data.ujkz.bf/eliora/thesaurus/discipline/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+# QC3 : Publications concernant la physique et ses sous-domaines
+SELECT DISTINCT ?publication ?progresId ?titre ?annee ?disciplineLabel
+WHERE {
+    ?publication a eliora:Publication ;
+                 eliora:progresId ?progresId ;
+                 dcterms:title ?titre ;
+                 eliora:publicationYear ?annee ;
+                 eliora:hasDiscipline eldis:sciences_physiques .
+    eldis:sciences_physiques skos:prefLabel ?disciplineLabel .
+    FILTER (lang(?disciplineLabel) = "fr")
+}
+ORDER BY DESC(?annee)

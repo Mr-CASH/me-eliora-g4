@@ -1,0 +1,100 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix eliora: <https://data.ujkz.bf/ontology/eliora#> .
+@prefix elthes: <https://data.ujkz.bf/eliora/thesaurus/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+#################################################################
+#    SHACL Shapes pour la validation du graphe ÉLIORA G4
+#################################################################
+
+eliora:PublicationShape a sh:NodeShape ;
+    sh:targetClass eliora:Publication ;
+    rdfs:label "Validation de la forme d'une publication"@fr ;
+    
+    # 1. Identifiant ProGRES obligatoire et unique
+    sh:property [
+        sh:path eliora:progresId ;
+        sh:datatype xsd:integer ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Chaque publication doit posséder exactement un identifiant ProGRES entier."@fr ;
+    ] ;
+    
+    # 2. Titre obligatoire
+    sh:property [
+        sh:path dcterms:title ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:minLength 3 ;
+        sh:message "Chaque publication doit posséder un titre d'au moins 3 caractères."@fr ;
+    ] ;
+    
+    # 3. Discipline obligatoire
+    sh:property [
+        sh:path eliora:hasDiscipline ;
+        sh:nodeKind sh:IRI ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Chaque publication doit être rattachée à exactement une discipline ProGRES."@fr ;
+    ] ;
+    
+    # 4. Année de publication (si présente, doit être un xsd:gYear)
+    sh:property [
+        sh:path eliora:publicationYear ;
+        sh:datatype xsd:gYear ;
+        sh:maxCount 1 ;
+        sh:message "L'année de publication doit être de type xsd:gYear."@fr ;
+    ] ;
+    
+    # 5. URL de fiche ProGRES valide
+    sh:property [
+        sh:path eliora:progresRecordUrl ;
+        sh:datatype xsd:anyURI ;
+        sh:pattern "^https://progres\\.ujkz\\.gov\\.bf/publications/[0-9]+/details$" ;
+        sh:message "L'URL de la fiche ProGRES doit respecter le format officiel de l'université."@fr ;
+    ] .
+
+eliora:AuthorShape a sh:NodeShape ;
+    sh:targetClass eliora:Author ;
+    rdfs:label "Validation de l'anonymisation et intégrité de l'auteur"@fr ;
+    
+    # Identifiant pseudonymisé obligatoire, numérique uniquement (protection de la vie privée)
+    sh:property [
+        sh:path eliora:anonymizedId ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:pattern "^[0-9]+$" ;
+        sh:message "L'auteur doit obligatoirement posséder un identifiant numérique anonymisé, sans nom en clair."@fr ;
+    ] .
+
+eliora:DisciplineShape a sh:NodeShape ;
+    sh:targetClass eliora:Discipline ;
+    rdfs:label "Validation des disciplines académiques"@fr ;
+    
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 1 ;
+        sh:message "Chaque discipline doit posséder au moins un libellé préférentiel skos:prefLabel."@fr ;
+    ] ;
+    sh:property [
+        sh:path skos:inScheme ;
+        sh:hasValue elthes:DisciplineScheme ;
+        sh:message "Chaque discipline G4 doit être rattachée au schéma elthes:DisciplineScheme."@fr ;
+    ] .
+
+eliora:TopicShape a sh:NodeShape ;
+    sh:targetClass eliora:Topic ;
+    rdfs:label "Validation des concepts thématiques"@fr ;
+    
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 1 ;
+        sh:message "Chaque mot-clé ou concept thématique doit avoir un libellé préférentiel."@fr ;
+    ] .
+

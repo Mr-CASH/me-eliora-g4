@@ -1,0 +1,19 @@
+PREFIX eliora: <https://data.ujkz.bf/ontology/eliora#>
+PREFIX eldis: <https://data.ujkz.bf/eliora/thesaurus/discipline/>
+PREFIX eltop: <https://data.ujkz.bf/eliora/thesaurus/topic/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+# QC1 : Publications portant sur les mathématiques et leurs sous-domaines
+SELECT DISTINCT ?publication ?progresId ?titre ?annee ?disciplineLabel
+WHERE {
+    ?publication a eliora:Publication ;
+                 eliora:progresId ?progresId ;
+                 dcterms:title ?titre ;
+                 eliora:publicationYear ?annee ;
+                 eliora:hasDiscipline ?discipline .
+    ?discipline skos:prefLabel ?disciplineLabel .
+    FILTER (?discipline IN (eldis:mathematiques, eldis:statistiques_et_probabilites))
+    FILTER (lang(?disciplineLabel) = "fr")
+}
+ORDER BY DESC(?annee) ?progresId

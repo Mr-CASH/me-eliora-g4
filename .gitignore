@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+# Le CSV brut fourni peut contenir des noms d'auteurs : ne pas le pousser sur Git.
+data/raw/*.csv
+# Exports et journaux locaux générés à l'exécution.
+outputs/notebook_execution/
+volumes/
+docker/vocbench/distribution/*
+!docker/vocbench/distribution/.gitkeep

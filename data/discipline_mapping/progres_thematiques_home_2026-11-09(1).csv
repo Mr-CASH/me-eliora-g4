@@ -1,0 +1,46 @@
+﻿ordre_affichage,thematique_progres,nombre_publications_affiche,affectation_g4_provisoire,source_url,date_extraction
+1,Sciences biologiques,2310,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+2,Médecine clinique,2195,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+3,Langues et littératures,696,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+4,Sciences physiques,541,G4 — à confirmer dans le mapping,https://www.progres.ujkz.gov.bf/,2026-11-09
+5,Mathématiques,484,G4 — confirmé par le CSV fourni,https://www.progres.ujkz.gov.bf/,2026-11-09
+6,Sciences sanitaires,478,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+7,Géographie,393,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+8,Sociologie,385,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+9,Histoire & Archéologie,285,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+10,Informatique et sciences de l'information,284,G4 — confirmé par le CSV fourni,https://www.progres.ujkz.gov.bf/,2026-11-09
+11,Chimie,262,G4 — confirmé par le CSV fourni,https://www.progres.ujkz.gov.bf/,2026-11-09
+12,Sciences pharmaceutiques,234,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+13,Médecine fondamentale,220,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+14,Sciences de la Terre,219,G4 — confirmé par le CSV fourni,https://www.progres.ujkz.gov.bf/,2026-11-09
+15,Autres,190,À examiner,https://www.progres.ujkz.gov.bf/,2026-11-09
+16,"Agriculture, sylviculture et pêche",184,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+17,"Philosophie, morale et politique",143,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+18,Economie,120,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+19,Entomologie,114,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+20,Démographie,114,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+21,Psychologie,111,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+22,Environnement,104,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+23,Lettres,96,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+24,Sciences de l'éducation,95,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+25,Médias et Communication,91,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+26,Phytopathologie,59,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+27,Arts,50,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+28,Science des matériaux,43,G4 potentiel — à confirmer avec l'enseignant,https://www.progres.ujkz.gov.bf/,2026-11-09
+29,Génie civil,41,G4 — confirmé par le CSV fourni,https://www.progres.ujkz.gov.bf/,2026-11-09
+30,Materials Science,25,G4 potentiel — à vérifier (doublon/traduction possible de Science des matériaux),https://www.progres.ujkz.gov.bf/,2026-11-09
+31,Gestion,25,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+32,Statistiques et Probabilités,23,G4 potentiel — à confirmer avec l'enseignant,https://www.progres.ujkz.gov.bf/,2026-11-09
+33,Sciences et techniques des activités physiques et sportives,13,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+34,Sciences vétérinaires,12,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+35,"Génie électrique, électroniques",12,G4 — confirmé par le CSV fourni,https://www.progres.ujkz.gov.bf/,2026-11-09
+36,Droit & Sciences politiques,5,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+37,Sciences politiques,5,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+38,Sociologie du sport,3,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+39,Activités Physiques et Santé,2,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+40,Biomécanique du geste,2,À examiner,https://www.progres.ujkz.gov.bf/,2026-11-09
+41,Psychologie du sport,1,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+42,Physiologie de l'effort,1,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+43,Sciences et techniques des activités socio- Éducatives,1,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-09
+44,Management du sport,0,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-10
+45,Psychomotricité,0,Hors périmètre G4 présumé,https://www.progres.ujkz.gov.bf/,2026-11-10
