@@ -1,7 +1,7 @@
 # Rapport d'Évaluation de la Qualité Sémantique et des Principes FAIR — ÉLIORA G4
 
 **Date :** 11 novembre 2026  
-**Auteur :** Assistant technique ÉLIORA G4  
+**Auteur :** Membres du groupe 4 du projet ÉLIORA  
 **Projet :** Vocabulaires et ontologies FAIR sur la base de ProGRES (Université Joseph Ki-Zerbo)
 
 ---
@@ -47,14 +47,17 @@ L'évaluation des principes FAIR (Findable, Accessible, Interoperable, Reusable)
 
 ### 2.4 Réutilisable (Reusable)
 - **R1.1 (Licence claire) :** Attribution CC BY 4.0 attachée à l'ontologie, au thésaurus et au jeu de données RDF.
-- **R1.2 (Provenance) :** Dates d'extraction (9-10 novembre 2026), validation explicite par le porteur (11 novembre 2026), URL source ProGRES d'origine.
+- **R1.2 (Provenance) :** Dates d'extraction (9-10 novembre 2026), validation explicite par les membres (11 novembre 2026), URL source ProGRES d'origine.
 - **R1.3 (Conformité aux standards de la communauté) :** Respect des recommandations W3C Linked Data et des profils d'application bibliographiques.
 
 ---
 
-## 3. Contrôle de Qualité du Thésaurus SKOS
+## 3. Contrôle de Qualité du Thésaurus SKOS et Validation SHACL
 
-L'analyse des règles qSKOS / Skosify sur `thesaurus/thesaurus_g4.ttl` montre :
+Les contrôles exécutés par programme sur [`thesaurus/thesaurus_g4.ttl`](../thesaurus/thesaurus_g4.ttl), [`ontology/eliora_g4.ttl`](../ontology/eliora_g4.ttl) et [`graph/graphe_g4.ttl`](graphe_g4.ttl) confirment :
+- **Validation pySHACL (`graph/shapes_g4.ttl`) :** **`Conforms: True`** (0 violation sur l'ensemble des 1 835 publications, 207 auteurs anonymisés, 10 disciplines et 4 645 concepts ; cf. [`graph/rapport_pyshacl.txt`](rapport_pyshacl.txt)).
+- **Raisonnement OWL 2 RL (`owlrl`) :** **0 incohérence logique** (`owl:Nothing = 0`) après expansion déductive sur `ontology/eliora_g4.ttl` (608 triplets inférés).
+- **Contrôle qSKOS (`thesaurus/rapport_qskos.md`) :** **110 concepts**, **0 orphelin**, **0 cycle hiérarchique**, **0 libellé préférentiel en double** dans une même langue.
 
 | Contrôle qualité | Statut | Commentaire |
 |---|:---:|---|
@@ -69,7 +72,5 @@ L'analyse des règles qSKOS / Skosify sur `thesaurus/thesaurus_g4.ttl` montre :
 ## 4. Plan d'Amélioration Continu
 
 1. **Extension du périmètre d'alignement manuel :** Élargir l'alignement vérifié par URI des 35 premiers concepts aux 100 termes complets du top 100, puis aux 200 mots-clés les plus fréquents.
-2. **Double annotation humaine indépendante :** Organiser une campagne d'évaluation avec un second annotateur humain pour calculer un Kappa de Cohen valide.
-3. **Résolution de l'année 2045 :** Consulter la fiche en ligne ProGRES ID 2374 pour rétablir l'année historique réelle de publication dès qu'un accès réseau est ouvert.
-4. **Enrichissement des affiliations :** Extraire les laboratoires et départements lorsque ProGRES les mettra à disposition de manière structurée.
+2. **Enrichissement des affiliations :** Extraire les laboratoires et départements lorsque ProGRES les mettra à disposition de manière structurée.
 

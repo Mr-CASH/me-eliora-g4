@@ -66,13 +66,13 @@ flowchart TD
 | **Graph Store Protocol** | API REST de chargement RDF | `http://localhost:3030/eliora/data` | W3C SPARQL 1.1 Graph Store |
 | **Skosmos** | Navigateur visuel du thésaurus SKOS | `http://localhost:9090/` | Skosmos 3.5 / Apache 2 |
 | **Skosmos REST API** | API REST pour les concepts SKOS | `http://localhost:9090/rest/v1/g4/` | JSON-LD / REST |
-| **VocBench 3** | Édition collaborative du vocabulaire | `http://localhost:1979/` | Semantic Turkey 15.2.0 |
+| **VocBench 3** | Édition collaborative du vocabulaire | `http://localhost:1979/vocbench3` | Semantic Turkey 15.2.0 |
 
 ### Espaces de Noms (Namespaces) Durables
 
 | Préfixe | URI Namespace | Description |
 |---|---|---|
-| `: / elthes:` | `https://data.ujkz.bf/eliora/thesaurus/` | Schéma du thésaurus SKOS institutionnel |
+| `:  elthes:` | `https://data.ujkz.bf/eliora/thesaurus/` | Schéma du thésaurus SKOS institutionnel |
 | `eldis:` | `https://data.ujkz.bf/eliora/thesaurus/discipline/` | Concepts disciplines G4 alignés OECD FORD |
 | `eltop:` | `https://data.ujkz.bf/eliora/thesaurus/topic/` | Concepts thématiques (mots-clés normalisés) |
 | `eliora:` | `https://data.ujkz.bf/ontology/eliora#` | Ontologie applicative OWL 2 |
@@ -172,7 +172,7 @@ La distribution `semanticturkey-15.2.0` étant déjà incluse dans `docker/vocbe
 ```bash
 docker compose --profile vocbench up -d vocbench
 ```
-Le serveur Semantic Turkey est accessible sur `http://localhost:1979/`.
+Le serveur Semantic Turkey est accessible sur `http://localhost:1979/vocbench3`.
 
 ---
 
@@ -185,7 +185,7 @@ Vous pouvez interroger l'endpoint Fuseki soit via l'interface web `http://localh
 ```bash
 # Exemple : Lancer la requête QC07 (inférence transitive sur les sous-concepts de l'IA)
 curl -s -G "http://localhost:3030/eliora/sparql" \
-     --data-urlencode "query=$(cat sparql/qc07_hierarchie_concepts.rq)" \
+     --data-urlencode "query=$(cat graph/sparql/qc07_hierarchie_concepts.rq)" \
      -H "Accept: application/sparql-results+json" | jq '.results.bindings[0..3]'
 ```
 
@@ -196,14 +196,21 @@ Pour régénérer `graph/graphe_g4.ttl` depuis les fichiers tabulaires nettoyés
 python3 scripts/generate_rdf_graph.py
 ```
 
-### Validation des Contraintes SHACL
+### Validation des Contraintes SHACL, Raisonnement OWL et Qualité qSKOS
 
-Pour exécuter la validation SHACL locale avec pySHACL :
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-pyshacl -s validation/shapes_g4.ttl -m -e ontology/eliora_g4.ttl graph/graphe_g4.ttl
+
+# 1. Validation SHACL (pySHACL -> graph/rapport_pyshacl.txt)
+pyshacl -s graph/shapes_g4.ttl -e ontology/eliora_g4.ttl -m -i rdfs graph/graphe_g4.ttl
+
+# 2. Contrôle qSKOS, alignements et couverture -> thesaurus/rapport_qskos.md
+python3 scripts/analyze_thesaurus_qskos.py
+
+# 3. Génération de la documentation HTML de l'ontologie (pyLODE -> ontology/doc/index.html)
+pylode ontology/eliora_g4.ttl -o ontology/doc/index.html
 ```
 
 ### Arrêt et Réinitialisation des Services
@@ -220,87 +227,95 @@ docker compose down -v
 
 ## 6. Structure Détaillée du Dépôt
 
+L'organisation du dépôt est strictement conforme au cahier des charges (`docs/SUJET_Mini-projet_M2-ILSII.pdf`) :
+
 ```text
 eliora_project_g4/
 ├── CHECKSUMS.sha256                 # Empreintes SHA256 de l'ensemble des livrables
 ├── MANIFEST_LIVRABLES.csv           # Matrice d'avancement et traçabilité des livrables
-├── README.md                        # Documentation et guide d'utilisation (ce document)
+├── README.md                        # Mode d'emploi, licence, ressources réutilisées
 ├── docker-compose.yml               # Définition des services Fuseki, Skosmos et VocBench
-├── requirements.txt                 # Dépendances Python (rdflib, pyshacl, jupyterlab, etc.)
+├── requirements.txt                 # Dépendances Python (rdflib, pyshacl, pylode, owlrl, etc.)
 │
-├── data/
-│   ├── discipline_mapping/          # Extraction source ProGRES des 45 thématiques (45 lignes)
-│   └── raw/                         # Emplacement local réservé au CSV brut non versionné
-│
-├── docker/
-│   ├── fuseki/                      # Dockerfile et entrypoint d'initialisation de Fuseki
-│   ├── skosmos/                     # config.ttl paramétrant le point SPARQL et le vocabulaire G4
-│   └── vocbench/                    # Dockerfile et distribution Semantic Turkey 15.2.0
-│
-├── docs/
-│   ├── FICHE_PROJET_ELIORA_G4.md    # Cahier des charges et spécifications académiques
-│   └── PROMPT_AGENT_CODE.md         # Consignes et règles strictes de conduite de projet
-│
-├── graph/
-│   └── graphe_g4.ttl                # Graphe de connaissances unifié (57 579 triplets RDF)
-│
-├── notebooks/
-│   └── 01_exploration_analyse_corpus_G4.ipynb # Notebook d'exploration initiale validé
-│
-├── ontology/
-│   ├── DIAGRAMME_ONTOLOGIE.md       # Diagramme Mermaid et dictionnaire des propriétés
-│   └── eliora_g4.ttl                # Ontologie applicative OWL 2 (DCTERMS, BIBO, FOAF, ORG)
-│
-├── outputs/
-│   ├── AUDIT_REPRISE_G4.md          # Rapport d'audit de reprise et résolution des anomalies
-│   ├── discipline_progres_to_oecd_ford.csv # Mapping formel des 45 thématiques ProGRES -> FORD
+├── data/                            # Corpus nettoyé (anonymisé) & tables de correspondance
+│   ├── publications_g4_nettoyees_anonymisees.csv # 1 835 notices (auteurs pseudonymisés)
+│   ├── mots_cles_publications_g4.csv             # 7 380 associations publication-mot-clé
+│   ├── top_100_mots_cles_g4.csv                  # 100 concepts scientifiques les plus fréquents
+│   ├── statistiques_disciplines_g4.csv           # Répartition par discipline du corpus G4
+│   ├── bilan_qualite_g4.csv                      # Bilan qualité et anomalies sources
+│   ├── questions_competence_g4.csv               # Liste des 10 questions de compétence
 │   ├── correspondance_disciplines_g4_validee.csv # 10 disciplines G4 validées
-│   ├── comparaison_vocabulaires_g4.csv # Évaluation de 10 vocabulaires externes
-│   ├── test_couverture_35_termes.csv # Test de couverture sur 35 termes pivots
-│   ├── publications_g4_nettoyees_anonymisees.csv # 1 835 notices avec auteurs pseudonymisés
-│   ├── mots_cles_publications_g4.csv # 4 645 associations mots-clés normalisées
-│   ├── top_100_mots_cles_g4.csv     # 100 concepts scientifiques les plus fréquents
-│   └── resultats_sparql/            # Sorties CSV des 10 questions de compétence
+│   ├── discipline_progres_to_oecd_ford.csv       # Mapping complet 45 thématiques -> OECD FORD
+│   ├── comparaison_vocabulaires_g4.csv           # Tableau comparatif de 10 vocabulaires
+│   ├── ANALYSE_INITIALE.md & AUDIT_REPRISE_G4.md # Rapports d'exploration et d'audit
+│   ├── discipline_mapping/                       # Extraction source ProGRES des 45 thématiques
+│   └── raw/                                      # Emplacement local réservé au CSV brut privé
 │
-├── publication/
-│   ├── article_scientifique_eliora_g4.md # Article de recherche format LNCS/CEUR (6-8 pages)
-│   ├── slides_presentation_eliora_g4.md  # Support de soutenance 15 min & script de démo
-│   ├── jsonld_5_publications.json   # 5 notices exemplaires enrichies Schema.org
-│   └── jsonld/                      # Notices JSON-LD individuelles
+├── ontology/                        # Ontologie OWL, modules extraits & documentation
+│   ├── eliora_g4.ttl                # Ontologie applicative OWL 2 (owl:imports + ajouts)
+│   ├── DIAGRAMME_ONTOLOGIE.md       # Diagramme Mermaid et dictionnaire des propriétés
+│   ├── README_REUTILISATIONS_ET_AJOUTS.md # Justification ressources (L2) & réutilisations (L3)
+│   ├── modules/chebi_qudt_g4_module.ttl   # Module extrait ChEBI & QUDT (méthode MIREOT)
+│   └── doc/index.html               # Documentation HTML générée via pyLODE
 │
-├── scripts/
-│   ├── generate_rdf_graph.py        # Pipeline de matérialisation du graphe RDF
-│   ├── load_fuseki.sh               # Script de chargement automatisé dans Fuseki
-│   ├── test_sparql_fuseki.py        # Suite de tests d'intégration SPARQL HTTP
-│   └── execute_competency_queries.py # Traitement tabulaire des questions de compétence
+├── thesaurus/                       # Export SKOS, alignements & rapport qSKOS
+│   ├── thesaurus_g4.ttl             # Thésaurus SKOS bilingue + métadonnées DCAT
+│   ├── alignements_g4.csv           # Alignements du Top 100 (URIs et relations SKOS)
+│   ├── tableau_couverture_g4.csv    # Taux de couverture par ressource, langue et relation
+│   ├── test_couverture_35_termes.csv # Test empirique sur 35 termes pivots
+│   ├── analyse_mots_cles_non_couverts.md # Analyse des 65 termes non couverts
+│   └── rapport_qskos.md             # Rapport de contrôle qualité SKOS (qSKOS)
 │
-├── sparql/
-│   ├── qc01_mathematiques.rq        # QC1 : Publications en Mathématiques et Statistiques
-│   ├── qc02_informatique_ia.rq      # QC2 : Publications en Informatique et IA
-│   ├── qc03_physique.rq             # QC3 : Publications en Sciences physiques
-│   ├── qc04_chimie.rq               # QC4 : Publications en Chimie et composés
-│   ├── qc05_sciences_terre.rq       # QC5 : Publications en Sciences de la Terre
-│   ├── qc06_genie_civil_electrique.rq # QC6 : Publications en Génie civil et électrique
-│   ├── qc07_hierarchie_concepts.rq  # QC7 : Inférence hiérarchique transitive (skos:broader*)
-│   ├── qc08_evolution_annuelle.rq   # QC8 : Évolution de la production par année (2014-2026)
-│   ├── qc09_lacunes_francais.rq     # QC9 : Mots-clés locaux sans alignement externe
-│   └── qc10_lacunes_anglais.rq      # QC10 : Concepts spécifiques nécessitant un exactMatch
+├── graph/                           # Données RDF, requêtes SPARQL, résultats & SHACL
+│   ├── graphe_g4.ttl                # Graphe de connaissances unifié (57k+ triplets RDF)
+│   ├── sparql/qc01_*.rq .. qc10_*.rq # 10 requêtes SPARQL (dont 2 hiérarchiques)
+│   ├── resultats_sparql/            # Résultats CSV/JSON des 10 questions de compétence
+│   ├── shapes_g4.ttl                # Contraintes structurelles SHACL
+│   ├── rapport_pyshacl.txt          # Rapport d'exécution pySHACL (Conforms: True)
+│   ├── RAPPORT_QUALITE_FAIR.md      # Évaluation FAIR (92 %) et qualité globale
+│   └── jsonld/                      # 5 notices exemplaires en JSON-LD (Schema.org)
 │
-├── thesaurus/
-│   └── thesaurus_g4.ttl             # Thésaurus SKOS bilingue (10 disciplines + 100 concepts)
+├── paper/                           # Article et support de soutenance
+│   ├── article_scientifique_eliora_g4.md # Article académique format LNCS/CEUR (6-8 pages)
+│   └── slides_presentation_eliora_g4.md  # Support de soutenance 15 min & script de démo
 │
-└── validation/
-    ├── shapes_g4.ttl                # Contraintes structurelles SHACL
-    └── RAPPORT_QUALITE_FAIR.md      # Évaluation FAIR (score 92 %) et conformité qSKOS
+├── docker/                          # Dockerfiles Fuseki, Skosmos, VocBench
+├── docs/                            # Cahier des charges PDF & consignes
+├── notebooks/                       # Notebook Python d'exploration du corpus (validé)
+└── scripts/                         # Scripts Python/Bash reproductibles
 ```
 
 ---
 
-## 7. Déontologie, Confidentialité et Reproductibilité
+## 7. Licence, Ressources Réutilisées et Déontologie
 
+### Licence du projet
+Les livrables produits par le groupe ÉLIORA-G4 (ontologie `eliora_g4.ttl`, thésaurus `thesaurus_g4.ttl`, graphe RDF, scripts et documentation) sont publiés sous licence **Creative Commons Attribution 4.0 International (CC BY 4.0)** (`https://creativecommons.org/licenses/by/4.0/`).
+
+### Liste des ressources externes réutilisées et leurs licences
+
+| Ressource / Vocabulaire | Rôle dans ÉLIORA-G4 | Licence |
+|---|---|---|
+| **W3C RDF / RDFS / OWL 2 / SKOS / SHACL / DCAT** | Langages de modélisation, thésaurus, validation et catalogue | W3C Software and Document License |
+| **Dublin Core Terms (`dcterms`)** | Métadonnées bibliographiques générales (titre, date, sujet, langue) | CC BY 4.0 |
+| **FOAF (`foaf`)** & **W3C ORG (`org`)** | Modélisation des personnes (pseudonymisées) et organisations/laboratoires | W3C / CC BY 1.0 |
+| **PROV-O (`prov`)** | Traçabilité de provenance et d'extraction | W3C Software and Document License |
+| **BIBO** & **FaBiO (SPAR)** | Typologie des articles scientifiques et identifiants bibliographiques | CC BY 4.0 / CC0 |
+| **Schema.org** | Balisage JSON-LD des 5 publications pour l'indexation web | CC BY-SA 3.0 |
+| **OECD FORD** | Classification internationale pivot des 45 thématiques ProGRES | Usage libre OCDE (citation requise) |
+| **MSC 2020** (AMS / zbMATH Open) | Alignement des concepts mathématiques | CC BY-NC-SA 4.0 |
+| **ACM CCS 2012** | Alignement des concepts informatiques et IA | Usage académique ouvert ACM |
+| **PhySH** (APS) | Alignement des concepts de physique | CC0 1.0 Universal (Domaine public) |
+| **ChEBI** (EMBL-EBI) | Alignement des entités chimiques (module extrait) | CC BY 4.0 |
+| **IUPAC Gold Book** | Alignement terminologique en chimie | CC BY-SA 4.0 |
+| **QUDT** | Alignement des grandeurs physiques (module extrait) | CC BY 4.0 |
+| **GeoNames** | Alignement des entités spatiales (Burkina Faso) | CC BY 4.0 |
+| **CGI / GeoSciML** | Alignement géoscientifique (*laterite*) | CC BY 4.0 (IUGS) |
+| **UNESCO Thesaurus** | Repli multilingue français/anglais | CC BY-SA 3.0 IGO |
+| **IEEE Thesaurus** | Alignements ponctuels en génie électrique / télécoms | Propriétaire IEEE (citation sans redistribution complète) |
+
+### Déontologie et reproductibilité
 1. **Protection de la vie privée des enseignants-chercheurs :**  
    Aucun nom d'auteur, matricule ou donnée identifiante n'est publié. Les auteurs sont représentés sous des pseudonymes opaques (`eg4aut:<ID>`).
 2. **Intégrité des données scientifiques :**  
    Les anomalies de catalogage (ex. article prospectif daté de 2045, titres répétés pour des publications distinctes) sont conservées et documentées sans falsification.
-3. **Pérennité et Traçabilité :**  
-   Tous les fichiers de code et données sont validés par empreintes cryptographiques dans `CHECKSUMS.sha256`.

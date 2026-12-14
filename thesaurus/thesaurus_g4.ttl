@@ -10,6 +10,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix qudt: <http://qudt.org/vocab/quantitykind/> .
 @prefix msc: <https://mathscinet.ams.org/msc/msc2020.html?t=> .
 @prefix acm: <http://dl.acm.org/ccs/ccs.cfm?id=> .
@@ -18,14 +19,20 @@
 @prefix gn: <https://sws.geonames.org/> .
 @prefix unesco: <http://vocabularies.unesco.org/thesaurus/> .
 
-<https://data.ujkz.bf/eliora/thesaurus> a owl:Ontology, skos:ConceptScheme ;
+<https://data.ujkz.bf/eliora/thesaurus> a owl:Ontology, skos:ConceptScheme, dcat:Dataset ;
     dc:title "Thésaurus ÉLIORA-G4 : Disciplines et vocabulaires contrôlés ProGRES"@fr ,
              "ELIORA-G4 Thesaurus: ProGRES disciplines and controlled vocabularies"@en ;
     dc:description "Thésaurus SKOS regroupant les 10 disciplines du Groupe 4 (Sciences exactes et ingénierie) de l'Université Joseph Ki-Zerbo alignées sur OECD FORD, ainsi que les 100 mots-clés scientifiques les plus fréquents alignés sur les classifications internationales (MSC2020, ACM CCS, PhySH, ChEBI, QUDT, GeoNames, etc.)."@fr ,
                    "SKOS thesaurus gathering the 10 disciplines of Group 4 (Exact sciences and engineering) mapped to OECD FORD, and the top 100 scientific keywords mapped to international vocabularies."@en ;
-    dc:creator "Porteur du projet ÉLIORA G4 (Université Joseph Ki-Zerbo)" ;
-    dc:publisher "Université Joseph Ki-Zerbo" ;
+    dc:creator "Membres du groupe4 du projet ÉLIORA (Université Joseph Ki-Zerbo)" ;
+    dcterms:creator "Membres du groupe 4 du projet ÉLIORA (Master 2 ILSII, Université Joseph Ki-Zerbo)" ;
+    dc:publisher "Université Joseph Ki-Zerbo — Master 2 ILSII" ;
     dcterms:created "2026-11-11"^^xsd:date ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    dcterms:conformsTo <http://www.w3.org/2004/02/skos/core> ,
+                       <https://data.ujkz.bf/ontology/eliora> ;
+    dcat:keyword "SKOS"@fr, "Sciences exactes"@fr, "Ingénierie"@fr, "OECD FORD"@en, "UJKZ"@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     skos:hasTopConcept eldis:sciences_physiques ,
                        eldis:mathematiques ,

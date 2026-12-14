@@ -31,14 +31,14 @@ def main():
     print("Chargement des données sources...")
     
     # 1. Charger les disciplines G4
-    with open('outputs/discipline_progres_to_oecd_ford.csv', 'r', encoding='utf-8-sig') as f:
+    with open('data/discipline_progres_to_oecd_ford.csv', 'r', encoding='utf-8-sig') as f:
         ford_all = list(csv.DictReader(f))
         disc_map = {r['thematique_progres']: r for r in ford_all}
 
     # 2. Charger les mots-clés par publication
     kw_by_pub = {}
     distinct_keywords = {}
-    with open('outputs/mots_cles_publications_g4.csv', 'r', encoding='utf-8-sig') as f:
+    with open('data/mots_cles_publications_g4.csv', 'r', encoding='utf-8-sig') as f:
         for r in csv.DictReader(f):
             pid = r['id_progres']
             kw_norm = r['mot_cle_normalise'].strip()
@@ -52,7 +52,7 @@ def main():
     print(f"Associations mots-clés chargées pour {len(kw_by_pub)} publications.")
 
     # 3. Charger les publications
-    with open('outputs/publications_g4_nettoyees_anonymisees.csv', 'r', encoding='utf-8-sig') as f:
+    with open('data/publications_g4_nettoyees_anonymisees.csv', 'r', encoding='utf-8-sig') as f:
         publications = list(csv.DictReader(f))
 
     print(f"Publications chargées : {len(publications)}")

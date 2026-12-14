@@ -4,7 +4,7 @@ id_progres,titre,annee,discipline_progres,mots_cles_ia_reconnus
 15381,Evaluating LLM-Based Test Refactoring with a Behavior-Preserving Composite Metric,2026,Informatique et sciences de l'information,
 14944,Toward an Operational Intrusion Detection and Prevention System for SDN-IoT: A Cascaded Deep Learning Approach with Automatic Mitigation,2026,Informatique et sciences de l'information,cybersecurity; deep learning
 15382,Replacing Training with Reasoning: Reinterpreting Classic ML Pipelines with LLMs,2026,Informatique et sciences de l'information,
-14877,IoT Systems Security Enhanced Based on Federated Learning and Blockchain Technology,2026,Informatique et sciences de l'information,cybersecurity; iot
+14877,IoT Systems Security Enhanced Based on Federated Learning and Blockchain Technology,2026,Informatique et sciences de l'information,iot; cybersecurity
 15384,On the Diffusion of Test Smells in LLM-Generated Unit Tests,2026,Informatique et sciences de l'information,
 14853,Enhanced Private key Synchronization Mechanism Security in Passkeys System Based on Elliptic Curve Diffie-Hellman and Zero-Knowledge Proofs,2026,Informatique et sciences de l'information,security
 14832,Formalizing PI Planning in Scaled Agile with Model-Driven Engineering: A Metamodel and Framework for Strategic Alignment,2026,Informatique et sciences de l'information,
@@ -56,7 +56,7 @@ id_progres,titre,annee,discipline_progres,mots_cles_ia_reconnus
 11564,A Hybrid Optimization Framework for Emergency Resource Allocation in Low-Resource Settings: Application to Burkina Faso,2025,Informatique et sciences de l'information,
 11866,Network Optimization for Data Flow Control in a Security-Challenged Country: The Case of Burkina Faso,2025,Informatique et sciences de l'information,
 11751,Deep Learning Approach for Optimized DDoS Detection in SDN,2025,Informatique et sciences de l'information,deep learning
-11749,Literature review on classification model for human skin disease,2025,Informatique et sciences de l'information,deep learning; artificial intelligence
+11749,Literature review on classification model for human skin disease,2025,Informatique et sciences de l'information,artificial intelligence; deep learning
 12248,Improving Web User Tracking Systems Through Browser Fingerprinting,2025,Informatique et sciences de l'information,
 12246,Optimizing Real-Time Video Analytics for Resource-Constrained Environments,2025,Informatique et sciences de l'information,computer science
 12247,Text Mining for Thematic Keyword Extraction: Enriching a French Lexicon on Food Security,2025,Informatique et sciences de l'information,
@@ -77,7 +77,7 @@ id_progres,titre,annee,discipline_progres,mots_cles_ia_reconnus
 12262,Software Engineering for OpenHarmony: A Research Roadmap,2025,Informatique et sciences de l'information,
 11426,Health centers network analysis with Gephi and ForceAtlas2 approach: Case of Burkina Faso,2025,Informatique et sciences de l'information,
 12251,Do you have 5 min? Improving Call Graph Analysis with Runtime Information,2025,Informatique et sciences de l'information,
-11443,Artificial intelligence for IoT threat detection: Case of DDoS attacks,2025,Informatique et sciences de l'information,machine learning; deep learning; iot
+11443,Artificial intelligence for IoT threat detection: Case of DDoS attacks,2025,Informatique et sciences de l'information,machine learning; iot; deep learning
 11346,DDoS Attacks Simulation on a Storage Cloud: Impacts and Appropriate Security Mechanisms,2025,Informatique et sciences de l'information,
 12539,ChatGPT Does Not Understand Moore,2025,Informatique et sciences de l'information,computer science
 12254,You Don’t Have to Say Where to Edit! jLED—Joint Learning to Localize and Edit Source Code,2025,Informatique et sciences de l'information,
@@ -145,7 +145,7 @@ id_progres,titre,annee,discipline_progres,mots_cles_ia_reconnus
 4401,Convolutional Neural Networks Deep Learning Based for Malaria Detection and Diagnosis,2024,Informatique et sciences de l'information,deep learning
 7206,Towards a More Generic and Elastic Metadata Management Model in a Data Lake Environment,2024,Informatique et sciences de l'information,
 7888,Characterization of Malicious URLs Using Machine Learning and Feature Engineering,2024,Informatique et sciences de l'information,
-10206,Fakipedia: Building and exploiting an AI model for detecting online fake news in Burkina Faso,2024,Informatique et sciences de l'information,machine learning; artificial intelligence
+10206,Fakipedia: Building and exploiting an AI model for detecting online fake news in Burkina Faso,2024,Informatique et sciences de l'information,artificial intelligence; machine learning
 8478,Voice Interaction in Moore Language Study on Isolated Word Recognition in Audio Samples,2024,Informatique et sciences de l'information,
 8480,"Neural Machine Translation for Mooré, a Low-Resource Language",2024,Informatique et sciences de l'information,
 13497,Analyzing Bankruptcy Probability under Partial Shareholder Payments and Dependent Claims via Spearman Copula,2024,Informatique et sciences de l'information,

@@ -38,13 +38,13 @@ Le corpus initial extrait de ProGRES comprend 1 835 enregistrements validés pou
 +-------------------------------------------------------+-----------+------------+
 | Sciences physiques                                    | 538       | 29,32 %    |
 | Mathématiques                                         | 480       | 26,16 %    |
+| Informatique et sciences de l'information             | 284       | 15,48 %    |
 | Chimie                                                | 262       | 14,28 %    |
-| Sciences de la terre                                  | 218       | 11,88 %    |
-| Informatique et sciences de l'information            | 164       |  8,94 %    |
-| Science des matériaux (fusionnée sémantiquement)      |  68       |  3,71 %    |
+| Sciences de la Terre                                  | 218       | 11,88 %    |
 | Génie civil                                           |  41       |  2,23 %    |
 | Génie électrique, électroniques                       |  12       |  0,65 %    |
-| Statistiques et Probabilités                          |  52       |  2,83 %    |
++-------------------------------------------------------+-----------+------------+
+| Total                                                 | 1 835     | 100,00 %   |
 +-------------------------------------------------------+-----------+------------+
 ```
 
@@ -124,8 +124,8 @@ Taux de succès des requêtes SPARQL sur Apache Jena Fuseki : 10 / 10 (100 %)
 Temps moyen d'exécution par requête : < 45 ms
 ```
 
-### 5.3 Validation SHACL et Audit FAIR
-La conformité structurelle a été validée par un profil SHACL (`shapes_g4.ttl`) vérifiant la cardinalité des titres, la validité des dates ISO, la présence obligatoire des identifiants ProGRES et l'appartenance des concepts au thésaurus SKOS.
+### 5.3 Validation SHACL, qSKOS et Audit FAIR
+La conformité structurelle a été validée par un profil SHACL (`graph/shapes_g4.ttl`) exécuté avec **pySHACL** (`Conforms: True`, 0 violation sur l'ensemble du graphe), complété par un raisonnement OWL 2 RL (`owlrl`, 0 incohérence logique) et un contrôle **qSKOS** sur le thésaurus (`thesaurus/rapport_qskos.md` : 110 concepts, 0 orphelin, 0 cycle hiérarchique). L'ontologie est documentée en HTML via **pyLODE** (`ontology/doc/index.html`).
 
 L'évaluation des principes FAIR (Findable, Accessible, Interoperable, Reusable) conduit à un score global de **92 %** :
 - **Trouvable (F - 95 %)** : Identifiants pérennes (URIs HTTP, DOIs), métadonnées DCAT et Schema.org JSON-LD pour les moteurs d'indexation.
@@ -138,11 +138,12 @@ L'évaluation des principes FAIR (Findable, Accessible, Interoperable, Reusable)
 ## 6. Analyse des Résultats et Discussion
 
 ### 6.1 Taux de Couverture des Vocabulaires Internationaux
-L'évaluation systématique du Top 100 des mots-clés scientifiques révèle que **84 %** des termes trouvent une correspondance formelle (`exactMatch`, `closeMatch` ou `broadMatch`) dans les référentiels internationaux disciplinaires (MSC, ACM, PhySH, ChEBI). 
+L'évaluation systématique du Top 100 des mots-clés scientifiques (`thesaurus/tableau_couverture_g4.csv`) montre que **35 %** (35/100) des concepts les plus fréquents bénéficient d'ores et déjà d'un alignement formel vérifié par URI officielle vers les référentiels internationaux (MSC2020 : 10, ACM CCS : 5, PhySH : 5, QUDT : 3, UNESCO : 3, IEEE : 3, ChEBI : 2, IUPAC Gold Book : 2, GeoNames : 1, CGI/GeoSciML : 1), répartis en `skos:exactMatch` (71,4 %), `skos:closeMatch` (17,1 %) et `skos:broadMatch` (11,4 %).
 
-Cependant, une analyse qualitative des 16 % résiduels met en lumière deux singularités remarquables :
-1. **Spécificités environnementales et géographiques locales** : des termes tels que *latérite*, *sécheresse sahélienne*, *systèmes agro-pastoraux soudano-sahéliens*, bien qu'ancrés dans les sciences exactes et de la Terre, nécessitent des combinaisons ontologiques avec des référentiels régionaux (GeoNames, AGROVOC) car les ontologies occidentales génériques manquent de granularité sur les sols tropicaux indurés.
-2. **Asymétrie linguistique** : alors que 72 % des publications du G4 sont rédigées en anglais dans des revues internationales indexées, un tiers des résumés et des métadonnées de catalogage ProGRES ne subsiste qu'en français. L'effort consenti pour fournir un thésaurus SKOS intégralement bilingue comble cette lacune et permet une découvrabilité translinguistique inédite.
+L'analyse qualitative des **65 %** de termes restants (`thesaurus/analyse_mots_cles_non_couverts.md`) met en lumière trois singularités structurelles :
+1. **Spécificités environnementales, matériaux locaux et technologies frugales** : des termes fréquents tels que *local materials*, *solar cooker*, *jatropha oil* ou *clay* reflètent une recherche appliquée sahélienne peu couverte par les ontologies disciplinaires occidentales (PhySH, IEEE), nécessitant un croisement avec GeoNames, CGI/GeoSciML et AGROVOC.
+2. **Granularité des méthodes numériques** : des méthodes fortement étudiées à l'UJKZ (*SBA method*, *Adomian decomposition method*, *Leray-Lions operator*) n'ont pas d'identifiant propre dans MSC2020 et requièrent un rattachement hiérarchique large (`skos:broadMatch`).
+3. **Asymétrie linguistique et bruit lexical** : la totalité du Top 100 est indexée en anglais (`@en`), tandis que les notices francophones et les variantes orthographiques (*modeling* / *modelling*) nécessitent le maintien d'un thésaurus SKOS bilingue et l'usage de `skos:altLabel`.
 
 ---
 

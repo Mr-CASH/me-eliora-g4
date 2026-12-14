@@ -2,7 +2,7 @@
 """
 Exécution et validation des 10 questions de compétence (QC1 à QC10)
 sur les données du graphe ÉLIORA G4.
-Génère les sorties tabulaires et statistiques correspondantes dans outputs/resultats_sparql/
+Génère les sorties tabulaires et statistiques correspondantes dans graph/resultats_sparql/
 """
 
 import csv
@@ -12,12 +12,12 @@ from collections import Counter, defaultdict
 def main():
     print("Chargement des données pour l'évaluation des requêtes SPARQL...")
     
-    with open('outputs/publications_g4_nettoyees_anonymisees.csv', 'r', encoding='utf-8-sig') as f:
+    with open('data/publications_g4_nettoyees_anonymisees.csv', 'r', encoding='utf-8-sig') as f:
         publications = list(csv.DictReader(f))
         
     kw_by_pub = defaultdict(list)
     pub_by_kw = defaultdict(list)
-    with open('outputs/mots_cles_publications_g4.csv', 'r', encoding='utf-8-sig') as f:
+    with open('data/mots_cles_publications_g4.csv', 'r', encoding='utf-8-sig') as f:
         for r in csv.DictReader(f):
             pid = r['id_progres']
             kw_norm = r['mot_cle_normalise'].strip()
@@ -26,7 +26,7 @@ def main():
 
     # QC1 : Mathématiques et sous-domaines (Mathématiques, Statistiques et Probabilités)
     qc1_pubs = [p for p in publications if p['discipline_progres'] in ['Mathématiques', 'Statistiques et Probabilités']]
-    with open('outputs/resultats_sparql/qc01_mathematiques.csv', 'w', encoding='utf-8', newline='') as f:
+    with open('graph/resultats_sparql/qc01_mathematiques.csv', 'w', encoding='utf-8', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=['id_progres', 'titre', 'annee', 'discipline_progres'])
         writer.writeheader()
         for p in qc1_pubs:
@@ -43,7 +43,7 @@ def main():
         if matched or p['discipline_progres'] == "Informatique et sciences de l'information":
             qc2_pubs.append((p, list(matched)))
             
-    with open('outputs/resultats_sparql/qc02_informatique_ia.csv', 'w', encoding='utf-8', newline='') as f:
+    with open('graph/resultats_sparql/qc02_informatique_ia.csv', 'w', encoding='utf-8', newline='') as f:
         writer = csv.writer(f)
         writer.writerow(['id_progres', 'titre', 'annee', 'discipline_progres', 'mots_cles_ia_reconnus'])
         for p, matched in qc2_pubs:
@@ -52,7 +52,7 @@ def main():
 
     # QC3 : Sciences physiques
     qc3_pubs = [p for p in publications if p['discipline_progres'] == 'Sciences physiques']
-    with open('outputs/resultats_sparql/qc03_physique.csv', 'w', encoding='utf-8', newline='') as f:
+    with open('graph/resultats_sparql/qc03_physique.csv', 'w', encoding='utf-8', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=['id_progres', 'titre', 'annee'])
         writer.writeheader()
         for p in qc3_pubs:
@@ -61,7 +61,7 @@ def main():
 
     # QC4 : Chimie et entités chimiques
     qc4_pubs = [p for p in publications if p['discipline_progres'] == 'Chimie']
-    with open('outputs/resultats_sparql/qc04_chimie.csv', 'w', encoding='utf-8', newline='') as f:
+    with open('graph/resultats_sparql/qc04_chimie.csv', 'w', encoding='utf-8', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=['id_progres', 'titre', 'annee'])
         writer.writeheader()
         for p in qc4_pubs:
@@ -70,7 +70,7 @@ def main():
 
     # QC5 : Sciences de la Terre
     qc5_pubs = [p for p in publications if p['discipline_progres'] == 'Sciences de la Terre']
-    with open('outputs/resultats_sparql/qc05_sciences_terre.csv', 'w', encoding='utf-8', newline='') as f:
+    with open('graph/resultats_sparql/qc05_sciences_terre.csv', 'w', encoding='utf-8', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=['id_progres', 'titre', 'annee'])
         writer.writeheader()
         for p in qc5_pubs:
@@ -79,7 +79,7 @@ def main():
 
     # QC6 : Génie civil et Génie électrique
     qc6_pubs = [p for p in publications if p['discipline_progres'] in ['Génie civil', 'Génie électrique, électroniques']]
-    with open('outputs/resultats_sparql/qc06_genie_civil_electrique.csv', 'w', encoding='utf-8', newline='') as f:
+    with open('graph/resultats_sparql/qc06_genie_civil_electrique.csv', 'w', encoding='utf-8', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=['id_progres', 'titre', 'discipline_progres', 'annee'])
         writer.writeheader()
         for p in qc6_pubs:
@@ -94,7 +94,7 @@ def main():
         if matched:
             qc7_matches.append((p['id_progres'], p['titre'], list(matched)))
             
-    with open('outputs/resultats_sparql/qc07_hierarchie_concepts.csv', 'w', encoding='utf-8', newline='') as f:
+    with open('graph/resultats_sparql/qc07_hierarchie_concepts.csv', 'w', encoding='utf-8', newline='') as f:
         writer = csv.writer(f)
         writer.writerow(['id_progres', 'titre', 'concepts_hierarchiques_touches'])
         for pid, t, m in qc7_matches:
@@ -108,7 +108,7 @@ def main():
         annee = p['annee']
         qc8_stats[disc][annee] += 1
         
-    with open('outputs/resultats_sparql/qc08_evolution_annuelle.csv', 'w', encoding='utf-8', newline='') as f:
+    with open('graph/resultats_sparql/qc08_evolution_annuelle.csv', 'w', encoding='utf-8', newline='') as f:
         writer = csv.writer(f)
         writer.writerow(['discipline_progres', 'annee', 'nombre_publications'])
         for disc in sorted(qc8_stats.keys()):
@@ -118,24 +118,24 @@ def main():
 
     # QC9 : Mots-clés sans alignement externe (lacunes terminologiques)
     # Comparé aux 35 termes alignés avec précision
-    with open('outputs/test_couverture_35_termes.csv', 'r', encoding='utf-8-sig') as f:
+    with open('thesaurus/test_couverture_35_termes.csv', 'r', encoding='utf-8-sig') as f:
         aligned_35 = {r['mot_cle_source'].lower().strip() for r in csv.DictReader(f)}
         
     top100_unaligned = []
-    with open('outputs/top_100_mots_cles_g4.csv', 'r', encoding='utf-8-sig') as f:
+    with open('data/top_100_mots_cles_g4.csv', 'r', encoding='utf-8-sig') as f:
         for r in csv.DictReader(f):
             term = r['mot_cle_normalise'].lower().strip()
             if term not in aligned_35:
                 top100_unaligned.append(r)
                 
-    with open('outputs/resultats_sparql/qc09_lacunes_top100.csv', 'w', encoding='utf-8', newline='') as f:
+    with open('graph/resultats_sparql/qc09_lacunes_top100.csv', 'w', encoding='utf-8', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=['mot_cle_normalise', 'mot_cle_affiche', 'frequence', 'nombre_publications'])
         writer.writeheader()
         writer.writerows(top100_unaligned)
     print(f"QC9 (Lacunes top 100 à aligner) : {len(top100_unaligned)} termes identifiés.")
 
     # QC10 : Distribution par niveau d'alignement
-    with open('outputs/resultats_sparql/qc10_synthese_alignements.json', 'w', encoding='utf-8') as f:
+    with open('graph/resultats_sparql/qc10_synthese_alignements.json', 'w', encoding='utf-8') as f:
         summary = {
             'total_publications': len(publications),
             'total_associations_kw': sum(len(v) for v in kw_by_pub.values()),

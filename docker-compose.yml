@@ -36,8 +36,6 @@ services:
       - ./docker/skosmos/config.ttl:/var/www/html/config.ttl:ro
     restart: unless-stopped
 
-  # VocBench est optionnel au premier démarrage, car le paquet complet
-  # VocBench 3 doit être téléchargé séparément et placé dans distribution/.
   vocbench:
     profiles: ["vocbench"]
     image: eliora-g4-vocbench:latest

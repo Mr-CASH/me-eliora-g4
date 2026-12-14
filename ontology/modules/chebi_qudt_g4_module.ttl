@@ -1,0 +1,57 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix qudt: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudtschema: <http://qudt.org/schema/qudt/> .
+
+<https://data.ujkz.bf/ontology/eliora/modules/chebi_qudt_g4> a owl:Ontology ;
+    dcterms:title "Module ontologique extrait ChEBI & QUDT pour ÉLIORA-G4"@fr ,
+                  "Extracted ChEBI & QUDT ontology module for ELIORA-G4"@en ;
+    dcterms:description "Sous-ensemble extrait selon la méthode MIREOT (équivalent ROBOT extract) regroupant exclusivement les classes ChEBI et grandeurs physiques QUDT utilisées dans le corpus G4 (Sciences exactes et ingénierie), afin d'éviter l'import complet d'ontologies volumineuses."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:created "2026-12-08"^^xsd:date ;
+    owl:versionInfo "1.0.0" .
+
+#################################################################
+#    Classes extraites de ChEBI (CC BY 4.0)
+#################################################################
+
+chebi:24431 a owl:Class ;
+    rdfs:label "chemical entity"@en , "entité chimique"@fr ;
+    obo:IAO_0000115 "A chemical entity is a physical entity of interest in chemistry including molecular entities, parts thereof, and chemical substances."@en ;
+    rdfs:isDefinedBy <http://purl.obolibrary.org/obo/chebi.owl> .
+
+chebi:47916 a owl:Class ;
+    rdfs:label "flavonoid"@en , "flavonoïde"@fr ;
+    rdfs:subClassOf chebi:24431 ;
+    obo:IAO_0000115 "Any member of a class of phenylchromane-based secondary plant metabolites."@en ;
+    rdfs:isDefinedBy <http://purl.obolibrary.org/obo/chebi.owl> .
+
+chebi:24513 a owl:Class ;
+    rdfs:label "heavy metal"@en , "métal lourd"@fr ;
+    rdfs:subClassOf chebi:24431 ;
+    obo:IAO_0000115 "Any metal or metalloid of relatively high atomic weight or density, often studied for environmental toxicity."@en ;
+    rdfs:isDefinedBy <http://purl.obolibrary.org/obo/chebi.owl> .
+
+#################################################################
+#    Grandeurs extraites de QUDT QuantityKind (CC BY 4.0)
+#################################################################
+
+qudt:ThermodynamicTemperature a qudtschema:QuantityKind ;
+    rdfs:label "Thermodynamic Temperature"@en , "Température thermodynamique"@fr ;
+    dcterms:description "Fundamental physical quantity expressing thermal state in Kelvin (SI)."@en ;
+    rdfs:isDefinedBy <http://qudt.org/vocab/quantitykind/> .
+
+qudt:Efficiency a qudtschema:QuantityKind ;
+    rdfs:label "Efficiency"@en , "Rendement / Efficacité"@fr ;
+    dcterms:description "Dimensionless ratio of useful output power or energy to total input."@en ;
+    rdfs:isDefinedBy <http://qudt.org/vocab/quantitykind/> .
+
+qudt:Energy a qudtschema:QuantityKind ;
+    rdfs:label "Energy"@en , "Énergie"@fr ;
+    dcterms:description "Physical quantity representing capacity to do work or transfer heat (Joule)."@en ;
+    rdfs:isDefinedBy <http://qudt.org/vocab/quantitykind/> .

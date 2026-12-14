@@ -47,7 +47,7 @@
   - **1 835** publications validées (2014–2026).
   - **207** enseignants-chercheurs impliqués.
   - **4 645** concepts thématiques distincts.
-- **Répartition :** Physique (29,3 %), Mathématiques (26,2 %), Chimie (14,3 %), Sciences de la Terre (11,9 %), Informatique (8,9 %), Matériaux (3,7 %), Génie civil (2,2 %), Génie électrique (0,7 %).
+- **Répartition :** Physique (29,3 %), Mathématiques (26,2 %), Informatique (15,5 %), Chimie (14,3 %), Sciences de la Terre (11,9 %), Génie civil (2,2 %), Génie électrique (0,7 %).
 - **Règle d'or de protection de la vie privée :**
   - Anonymisation stricte des auteurs : utilisation exclusive d'identifiants numériques abstraits (`eg4aut:<ID>`).
   - Aucun nom propre, matricule ou courriel exposé dans le graphe RDF.
@@ -114,9 +114,11 @@
 
 ---
 
-## Slide 8 : Contrôle Qualité, SHACL & Score FAIR (92 %)
-- **Validation SHACL (`shapes_g4.ttl`) :**
-  - Vérification de la conformité des types, cardinalités des titres et identifiants, et validité des formats de dates ISO.
+## Slide 8 : Contrôle Qualité, pySHACL, qSKOS & Score FAIR (92 %)
+- **Validation pySHACL (`graph/shapes_g4.ttl`) :**
+  - **`Conforms: True`** (0 violation sur l'ensemble des publications, auteurs, disciplines et concepts).
+- **Contrôle qSKOS (`thesaurus/rapport_qskos.md`) :**
+  - 110 concepts, **0 orphelin**, **0 cycle hiérarchique**, **0 libellé en double**.
 - **Audit FAIR : Score global de 92 %**
   - **F (Findable) : 95 %** (URIs persistantes, métadonnées riches, JSON-LD Schema.org).
   - **A (Accessible) : 90 %** (Endpoints ouverts HTTP, SPARQL standard, Skosmos).
@@ -149,12 +151,12 @@
 ---
 
 ## Slide 10 : Analyse Critique & Enseignements pour le Sahel
-- **Taux d'alignement international :** 84 % des concepts scientifiques du Top 100 trouvent une correspondance directe ou proche.
-- **Les 16 % de particularités sahéliennes :**
-  - Matériaux locaux : *latérite*, *terre stabilisée*.
-  - Climat et géophysique : *régime hydrologique sahélien*, *sols ferrugineux tropicaux*.
-  - Nécessité de référentiels hybrides intégrant les terminologies d'Afrique de l'Ouest.
-- **Bilinguisme :** Réconciliation des résumés francophones et des articles anglophones.
+- **Alignements vérifiés (Top 100) :** **35 %** (35/100) reliés par URI officielle à 10 référentiels (`exactMatch` 71,4 %, `closeMatch` 17,1 %, `broadMatch` 11,4 %).
+- **Analyse des 65 % restants (`thesaurus/analyse_mots_cles_non_couverts.md`) :**
+  - Matériaux locaux et technologies adaptées : *local materials*, *solar cooker*, *jatropha oil*, *clay*.
+  - Méthodes numériques spécifiques : *SBA method*, *Adomian decomposition method*, *Leray-Lions operator*.
+  - Termes méthodologiques génériques et variantes orthographiques (*modeling* / *modelling*).
+- **Bilinguisme :** Top 100 à 100 % en anglais (`@en`), disciplines bilingues FR/EN (`DisciplineScheme`).
 
 > **Notes pour l'orateur (12:30 - 13:45) :**  
 > *"L'analyse des lacunes d'alignement apporte une contribution scientifique précieuse : elle démontre que les ontologies globales doivent être enrichies de terminologies régionales sahéliennes pour refléter fidèlement les innovations locales (matériaux durables, hydrologie tropicale)."*

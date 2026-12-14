@@ -6,6 +6,13 @@ __pycache__/
 data/raw/*.csv
 # Exports et journaux locaux générés à l'exécution.
 outputs/notebook_execution/
+outputs/
 volumes/
 docker/vocbench/distribution/*
 !docker/vocbench/distribution/.gitkeep
+
+docs
+docs/*
+.vscode
+.DS_Store
+CHECKSUMS.sha256

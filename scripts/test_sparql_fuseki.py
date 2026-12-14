@@ -24,9 +24,9 @@ def main():
     print(f" Test d'exécution des requêtes SPARQL sur Fuseki : {FUSEKI_ENDPOINT}")
     print("=" * 60)
     
-    files = sorted(glob.glob("sparql/qc*.rq"))
+    files = sorted(glob.glob("graph/sparql/qc*.rq"))
     if not files:
-        print("Aucun fichier de requête trouvé dans sparql/")
+        print("Aucun fichier de requête trouvé dans graph/sparql/")
         return
 
     success_count = 0

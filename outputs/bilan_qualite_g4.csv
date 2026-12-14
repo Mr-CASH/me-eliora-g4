@@ -1,9 +1,0 @@
-﻿indicateur,valeur,interprétation
-Nombre de publications,1835,Information descriptive
-Identifiants ProGRES dupliqués,0,À examiner si non nul
-Titres répétés (lignes concernées),150,À vérifier ; ne pas supprimer automatiquement
-DOI manquants,768,Complétude
-Liens d'article manquants,495,Complétude
-Identifiants anonymes d'auteurs manquants,162,Ne pas reconstituer les identités
-Publications sans mot-clé exploitable,194,Qualité du scraping / source
-Années atypiques,1,Vérification manuelle

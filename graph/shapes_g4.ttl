@@ -51,12 +51,12 @@ eliora:PublicationShape a sh:NodeShape ;
         sh:message "L'année de publication doit être de type xsd:gYear."@fr ;
     ] ;
     
-    # 5. URL de fiche ProGRES valide
+    # 5. URL de fiche ProGRES valide (IRI)
     sh:property [
         sh:path eliora:progresRecordUrl ;
-        sh:datatype xsd:anyURI ;
+        sh:nodeKind sh:IRI ;
         sh:pattern "^https://progres\\.ujkz\\.gov\\.bf/publications/[0-9]+/details$" ;
-        sh:message "L'URL de la fiche ProGRES doit respecter le format officiel de l'université."@fr ;
+        sh:message "L'URL de la fiche ProGRES doit être une IRI respectant le format officiel de l'université."@fr ;
     ] .
 
 eliora:AuthorShape a sh:NodeShape ;

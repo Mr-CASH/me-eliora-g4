@@ -1,0 +1,101 @@
+concept_uri,mot_cle,langue,frequence,relation_skos,ressource_cible,uri_cible,statut
+https://data.ujkz.bf/eliora/thesaurus/topic/burkina_faso,Burkina faso,en,72,skos:exactMatch,GeoNames,https://sws.geonames.org/2361809/,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/entropy_solution,entropy solution,en,40,skos:broadMatch,MSC2020,https://mathscinet.ams.org/msc/msc2020.html?t=35L65,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/temperature,temperature,en,31,skos:exactMatch,QUDT,http://qudt.org/vocab/quantitykind/ThermodynamicTemperature,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/weak_solution,weak solution,en,26,skos:exactMatch,MSC2020,https://mathscinet.ams.org/msc/msc2020.html?t=35D30,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/variable_exponent,variable exponent,en,22,skos:broadMatch,MSC2020,https://mathscinet.ams.org/msc/msc2020.html?t=46E35,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/adsorption,Adsorption,en,19,skos:exactMatch,IUPAC Gold Book,https://doi.org/10.1351/goldbook.A00155,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/deep_learning,Deep Learning,en,19,skos:exactMatch,ACM CCS 2012,http://dl.acm.org/ccs/ccs.cfm?id=10010257,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/conversion_efficiency,Conversion efficiency,en,18,skos:closeMatch,PhySH,https://physh.aps.org/concepts/37e5c9f5-1c5c-4d8a-9861-f9fa31f13ceb,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/stability,Stability,en,18,skos:closeMatch,MSC2020,https://mathscinet.ams.org/msc/msc2020.html?t=37C75,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/simulation,simulation,en,18,skos:closeMatch,ACM CCS 2012,http://dl.acm.org/ccs/ccs.cfm?id=10010341,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/machine_learning,Machine Learning,en,17,skos:exactMatch,ACM CCS 2012,http://dl.acm.org/ccs/ccs.cfm?id=10010257,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/numerical_simulations,Numerical simulations,en,17,skos:broadMatch,MSC2020,https://mathscinet.ams.org/msc/msc2020.html?t=65,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/modeling,Modeling,en,16,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/plasma,plasma,en,16,skos:exactMatch,PhySH,https://physh.aps.org/concepts/5b8f60b6-1eb6-41e9-923f-e8b9ef77fa9c,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/solar_energy,solar energy,en,16,skos:exactMatch,UNESCO Thesaurus,http://vocabularies.unesco.org/thesaurus/concept564,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/characterization,Characterization,en,14,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/efficiency,Efficiency,en,14,skos:exactMatch,QUDT,http://qudt.org/vocab/quantitykind/Efficiency,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/energy,Energy,en,14,skos:exactMatch,QUDT,http://qudt.org/vocab/quantitykind/Energy,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/natural_convection,Natural Convection,en,14,skos:exactMatch,PhySH,https://physh.aps.org/concepts/f98ea3eb-e945-4203-a201-92b67f13c230,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/numerical_simulation,Numerical simulation,en,14,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/basic_reproduction_number,Basic reproduction number,en,13,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/fill_factor,Fill factor,en,13,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/optimal_control,Optimal Control,en,13,skos:exactMatch,MSC2020,https://mathscinet.ams.org/msc/msc2020.html?t=49,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/integro_differential_equation,integro-differential equation,en,13,skos:exactMatch,MSC2020,https://mathscinet.ams.org/msc/msc2020.html?t=45J05,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/maximal_monotone_graph,maximal monotone graph,en,13,skos:closeMatch,MSC2020,https://mathscinet.ams.org/msc/msc2020.html?t=47H05,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/performance,performance,en,13,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/lyapunov_function,Lyapunov function,en,12,skos:exactMatch,MSC2020,https://mathscinet.ams.org/msc/msc2020.html?t=34D20,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/magnetic_field,Magnetic Field,en,12,skos:exactMatch,PhySH,https://physh.aps.org/concepts/8eb5e1d4-8d99-4c1d-85fa-7f8a928e0766,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/pollution,Pollution,en,12,skos:exactMatch,UNESCO Thesaurus,http://vocabularies.unesco.org/thesaurus/concept507,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/optimization,optimization,en,12,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/crystal_structure,crystal structure,en,11,skos:exactMatch,IUPAC Gold Book,https://doi.org/10.1351/goldbook.C01429,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/renormalized_solution,renormalized solution,en,11,skos:broadMatch,MSC2020,https://mathscinet.ams.org/msc/msc2020.html?t=35D99,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/computer_science,Computer science,en,10,skos:closeMatch,ACM CCS 2012,http://dl.acm.org/ccs/ccs.cfm?id=10010787,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/diesel_engine,Diesel Engine,en,10,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/flavonoids,Flavonoids,en,10,skos:exactMatch,ChEBI,http://purl.obolibrary.org/obo/CHEBI_47916,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/security,Security,en,10,skos:exactMatch,ACM CCS 2012,http://dl.acm.org/ccs/ccs.cfm?id=10002978,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/solar_cell,Solar Cell,en,10,skos:exactMatch,PhySH,https://physh.aps.org/concepts/efd11d2e-071a-42c6-932f-4a34bcf84bdf,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/west_africa,West Africa,en,10,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/biomass,biomass,en,10,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/laterite,laterite,en,10,skos:exactMatch,CGI / GeoSciML,http://resource.geosciml.org/classifier/cgi/lithology/laterite,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/light_concentration,light concentration,en,10,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/modelling,modelling,en,10,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/corrosion,Corrosion,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/evaporation,Evaporation,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/generalized_lebesgue_sobolev_spaces,Generalized Lebesgue-Sobolev spaces,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/global_stability,Global Stability,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/heavy_metals,Heavy Metals,en,9,skos:exactMatch,ChEBI,http://purl.obolibrary.org/obo/CHEBI_24513,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/leray_lions_operator,Leray-Lions operator,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/peak_to_average_power_ratio_papr,Peak-to-Average Power Ratio (PAPR),en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/sba_method,SBA method,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/sensitivity_analysis,Sensitivity analysis,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/thermal,Thermal,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/combustion,combustion,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/copula,copula,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/groundwater,groundwater,en,9,skos:exactMatch,UNESCO Thesaurus,http://vocabularies.unesco.org/thesaurus/concept520,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/local_materials,local materials,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/mathematical_model,mathematical model,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/thermal_comfort,thermal comfort,en,9,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/aeronet,AERONET,en,8,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/anisotropic_sobolev_spaces,Anisotropic Sobolev spaces,en,8,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/gerber_shiu_functions,Gerber-Shiu Functions,en,8,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/electrorheological_fluids,electrorheological fluids,en,8,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/yield,yield,en,8,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/architecture,Architecture,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/cpc,CPC,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/concentration,Concentration,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/cybersecurity,Cybersecurity,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/dependence,Dependence,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/detection,Detection,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/experimental_study,Experimental Study,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/iaas,IAAS,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/kirchhoff_type_equation,Kirchhoff type equation,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/mapping,Mapping,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/orthogonal_frequency_division_multiplexing_ofdm,Orthogonal Frequency Division Multiplexing (OFDM),en,7,skos:exactMatch,IEEE Thesaurus,https://technav.ieee.org/tag/Orthogonal%20frequency%20division%20multiplexing,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/quality_of_service_qos,Quality of Service (QoS),en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/radon_measure,Radon measure,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/vaporization,Vaporization,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/vegetable_oil,Vegetable Oil,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/artificial_intelligence,artificial intelligence,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/clay,clay,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/critical_point,critical point,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/gasification,gasification,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/mild_solution,mild solution,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/non_local_boundary_conditions,non-local boundary conditions,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/reproduction_number,reproduction number,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/solar_cooker,solar cooker,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/thermal_performance,thermal performance,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/thermodynamic_properties,thermodynamic properties,en,7,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/5g_nr,5G-NR,en,6,skos:closeMatch,IEEE Thesaurus,https://technav.ieee.org/tag/5G%20mobile%20communication,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/adomian_decomposition_method,Adomian decomposition method,en,6,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/adomian_method,Adomian method,en,6,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/covid_19,COVID-19,en,6,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/cauchy_problem,Cauchy problem,en,6,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/circuit_breaker,Circuit Breaker,en,6,skos:exactMatch,IEEE Thesaurus,https://technav.ieee.org/tag/Circuit%20breakers,aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/design,Design,en,6,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/discrete_boundary_value_problem,Discrete boundary value problem,en,6,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/hirshfeld_surface_analysis,Hirshfeld surface analysis,en,6,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/iot,IoT,en,6,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/jatropha_oil,Jatropha Oil,en,6,,,,non_aligné
+https://data.ujkz.bf/eliora/thesaurus/topic/laplace_transform,Laplace transform,en,6,,,,non_aligné

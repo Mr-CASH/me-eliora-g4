@@ -22,7 +22,7 @@
 <https://data.ujkz.bf/eliora/g4> a schema:Dataset ;
     dcterms:title "Graphe RDF des publications ÉLIORA — Groupe 4 (Sciences exactes et ingénierie)"@fr ;
     dcterms:description "Données bibliographiques structurées des 1 835 publications du Groupe 4 de l'Université Joseph Ki-Zerbo extraites de ProGRES, enrichies d'alignements sémantiques vers OECD FORD et les thésaurus scientifiques."@fr ;
-    dcterms:publisher "Université Joseph Ki-Zerbo" ;
+    dcterms:publisher "Université Joseph Ki-Zerbo - Mster 2 ILSII" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:created "2026-11-11"^^xsd:date .
 

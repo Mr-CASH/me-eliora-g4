@@ -20,14 +20,21 @@
              "ELIORA-G4: Application ontology for Group 4 scientific publications (Exact sciences and engineering)"@en ;
     dc:description "Ontologie applicative développée dans le cadre du projet ÉLIORA pour l'Université Joseph Ki-Zerbo (Ouagadougou, Burkina Faso). Elle modélise les métadonnées bibliographiques, les disciplines académiques, les auteurs anonymisés et les concepts thématiques du dépôt institutionnel ProGRES pour les sciences exactes et l'ingénierie (G4)."@fr ,
                    "Application ontology developed within the ELIORA project for Joseph Ki-Zerbo University (Ouagadougou, Burkina Faso). It models bibliographic metadata, academic disciplines, anonymized authors and thematic concepts from the ProGRES institutional repository for exact sciences and engineering (G4)."@en ;
-    dc:creator "Porteur du projet ÉLIORA G4 (Université Joseph Ki-Zerbo)" ;
+    dc:creator "Membres du groupe4 du projet ÉLIORA (Université Joseph Ki-Zerbo)" ;
     dc:publisher "Université Joseph Ki-Zerbo — Master 2 ILSII" ;
     dcterms:created "2026-11-11"^^xsd:date ;
-    dcterms:modified "2026-11-11"^^xsd:date ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
     owl:versionInfo "1.0.0" ;
+    owl:versionIRI <https://data.ujkz.bf/ontology/eliora/1.0.0> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:conformsTo <http://www.w3.org/2004/02/skos/core> ,
                        <http://purl.org/ontology/bibo/> ;
+    owl:imports <http://www.w3.org/2004/02/skos/core> ,
+                <http://purl.org/dc/terms/> ,
+                <http://xmlns.com/foaf/0.1/> ,
+                <http://www.w3.org/ns/org#> ,
+                <http://www.w3.org/ns/prov-o#> ,
+                <http://purl.org/spar/fabio> ;
     rdfs:seeAlso <https://progres.ujkz.gov.bf/> .
 
 #################################################################
@@ -96,6 +103,13 @@ eliora:PhysicalQuantity a owl:Class ;
                  "Measurable physical quantity or modeled property in physics and engineering papers."@en ;
     rdfs:subClassOf qudt:QuantityKind .
 
+eliora:Language a owl:Class ;
+    rdfs:label "Langue du document ou du mot-clé"@fr ,
+               "Language of document or keyword"@en ;
+    rdfs:comment "Langue identifiée (français, anglais, etc.) conformément aux codes ISO 639-1 / ISO 639-3 (Lexvo)."@fr ,
+                 "Identified language (French, English, etc.) aligned with ISO 639-1 / ISO 639-3 (Lexvo)."@en ;
+    rdfs:subClassOf dcterms:LinguisticSystem .
+
 #################################################################
 #    Object Properties
 #################################################################
@@ -147,6 +161,14 @@ eliora:mappedToFord a owl:ObjectProperty ;
     rdfs:domain eliora:Discipline ;
     rdfs:range skos:Concept ;
     rdfs:subPropertyOf skos:mappingRelation .
+
+eliora:hasLanguage a owl:ObjectProperty ;
+    rdfs:label "a pour langue"@fr ,
+               "has language"@en ;
+    rdfs:comment "Relie une publication ou une notice à sa langue principale (ISO 639 / Lexvo)."@fr ;
+    rdfs:domain eliora:Publication ;
+    rdfs:range eliora:Language ;
+    rdfs:subPropertyOf dcterms:language .
 
 #################################################################
 #    Datatype Properties

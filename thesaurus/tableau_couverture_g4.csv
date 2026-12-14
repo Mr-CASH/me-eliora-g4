@@ -1,0 +1,17 @@
+dimension,categorie,nombre_concepts,total_base,taux_couverture_%
+Global Top 100,Concepts alignés (toutes relations),35,100,35.0
+Global Top 100,Concepts non alignés,65,100,65.0
+Par ressource,MSC2020,10,100,10.0
+Par ressource,ACM CCS 2012,5,100,5.0
+Par ressource,PhySH,5,100,5.0
+Par ressource,QUDT,3,100,3.0
+Par ressource,UNESCO Thesaurus,3,100,3.0
+Par ressource,IEEE Thesaurus,3,100,3.0
+Par ressource,IUPAC Gold Book,2,100,2.0
+Par ressource,ChEBI,2,100,2.0
+Par ressource,GeoNames,1,100,1.0
+Par ressource,CGI / GeoSciML,1,100,1.0
+Par relation SKOS,skos:exactMatch,25,35,71.43
+Par relation SKOS,skos:closeMatch,6,35,17.14
+Par relation SKOS,skos:broadMatch,4,35,11.43
+Par langue (auto),en,35,100,35.0

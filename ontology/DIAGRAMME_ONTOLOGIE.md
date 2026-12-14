@@ -70,21 +70,21 @@ classDiagram
     Laboratory --|> org_OrganizationalUnit : subClassOf
 
     %% Relations d'objet locales
-    Publication --> Discipline : eliora:hasDiscipline
-    Publication --> Topic : eliora:hasKeyword
-    Publication --> Author : eliora:hasAuthor
-    Publication --> SpatialEntity : eliora:hasSpatialCoverage
-    Author --> Laboratory : eliora:affiliatedWith
-    Laboratory --> Institution : org:unitOf
+    Publication --> Discipline : eliora_hasDiscipline
+    Publication --> Topic : eliora_hasKeyword
+    Publication --> Author : eliora_hasAuthor
+    Publication --> SpatialEntity : eliora_hasSpatialCoverage
+    Author --> Laboratory : eliora_affiliatedWith
+    Laboratory --> Institution : org_unitOf
 
     %% Mappings externes
-    Discipline --> OECD_FORD : skos:closeMatch / broadMatch
-    Topic --> MSC2020 : skos:exactMatch / broadMatch
-    Topic --> ACM_CCS : skos:exactMatch / closeMatch
-    Topic --> PhySH : skos:exactMatch / closeMatch
-    Topic --> ChEBI : skos:exactMatch
-    Topic --> QUDT : skos:exactMatch
-    Topic --> Topic : skos:broader / narrower
+    Discipline --> OECD_FORD : skos_closeMatch / broadMatch
+    Topic --> MSC2020 : skos_exactMatch / broadMatch
+    Topic --> ACM_CCS : skos_exactMatch / closeMatch
+    Topic --> PhySH : skos_exactMatch / closeMatch
+    Topic --> ChEBI : skos_exactMatch
+    Topic --> QUDT : skos_exactMatch
+    Topic --> Topic : skos_broader / narrower
 ```
 
 ---
